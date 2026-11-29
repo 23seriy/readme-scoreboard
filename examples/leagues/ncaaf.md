@@ -14,17 +14,15 @@ Southeastern Conference
 
 🏅 Standing: Southeastern Conference · 4
 
-📅 Next: vs AUB (Nov 29)
-
 📊 2026 Season: 9W
 
 **📅 Recent Games:**
 ```
+❌ L 23-30 @ AUB (Nov 28, 2026)
 ✅ W 47-0  @ UTC (Nov 21, 2026)
 ✅ W 21-6  @ VAN (Nov 14, 2026)
 ✅ W 31-13 @ LSU (Nov 7, 2026)
 ✅ W 31-20 @ TA&M (Oct 24, 2026)
-❌ L 10-26 @ TENN (Oct 17, 2026)
 ```
 
 ## Custom title
@@ -41,17 +39,15 @@ Southeastern Conference
 
 🏅 Standing: Southeastern Conference · 4
 
-📅 Next: vs AUB (Nov 29)
-
 📊 2026 Season: 9W
 
 **📅 Recent Games:**
 ```
+❌ L 23-30 @ AUB (Nov 28, 2026)
 ✅ W 47-0  @ UTC (Nov 21, 2026)
 ✅ W 21-6  @ VAN (Nov 14, 2026)
 ✅ W 31-13 @ LSU (Nov 7, 2026)
 ✅ W 31-20 @ TA&M (Oct 24, 2026)
-❌ L 10-26 @ TENN (Oct 17, 2026)
 ```
 
 ## Compact mode
@@ -66,8 +62,6 @@ Southeastern Conference
 🟢 Season in progress
 
 🏅 Standing: Southeastern Conference · 4
-
-📅 Next: vs AUB (Nov 29)
 
 📊 2026 Season: 9W
 

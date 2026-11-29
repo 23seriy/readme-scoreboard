@@ -12,19 +12,19 @@ Team: **INT** · Category: Soccer · Data source: ESPN public API
 2026-2027 Italian Serie A
 🟢 Season in progress
 
-🏅 Standing (2026): 2026-2027 Italian Serie A · 3
+🏅 Standing (2026): 2026-2027 Italian Serie A · 2
 
-📅 Next: vs GEN (Nov 28)
+📅 Next: @ FRO (Dec 5)
 
-📊 2026 Record: 9W - 1L - 2D  (29 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
+📊 2026 Record: 10W - 1L - 2D  (32 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████████▏░░░
 
 **📅 Recent Games:**
 ```
+✅ W 4-0 vs GEN   (Nov 28, 2026)
 🟡 D 4-4 @ ATA   (Nov 22, 2026)
 ✅ W 2-0 vs COMO  (Nov 8, 2026)
 ❌ L 1-3 @ MIL   (Oct 31, 2026)
 ✅ W 2-0 @ VEN   (Oct 28, 2026)
-✅ W 2-1 vs FIO   (Oct 25, 2026)
 ```
 
 ## Custom title
@@ -39,19 +39,19 @@ The `title:` input replaces the default heading.
 2026-2027 Italian Serie A
 🟢 Season in progress
 
-🏅 Standing (2026): 2026-2027 Italian Serie A · 3
+🏅 Standing (2026): 2026-2027 Italian Serie A · 2
 
-📅 Next: vs GEN (Nov 28)
+📅 Next: @ FRO (Dec 5)
 
-📊 2026 Record: 9W - 1L - 2D  (29 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
+📊 2026 Record: 10W - 1L - 2D  (32 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████████▏░░░
 
 **📅 Recent Games:**
 ```
+✅ W 4-0 vs GEN   (Nov 28, 2026)
 🟡 D 4-4 @ ATA   (Nov 22, 2026)
 ✅ W 2-0 vs COMO  (Nov 8, 2026)
 ❌ L 1-3 @ MIL   (Oct 31, 2026)
 ✅ W 2-0 @ VEN   (Oct 28, 2026)
-✅ W 2-1 vs FIO   (Oct 25, 2026)
 ```
 
 ## Compact mode
@@ -65,11 +65,11 @@ The `compact: true` input drops the logo and recent-game details.
 2026-2027 Italian Serie A
 🟢 Season in progress
 
-🏅 Standing (2026): 2026-2027 Italian Serie A · 3
+🏅 Standing (2026): 2026-2027 Italian Serie A · 2
 
-📅 Next: vs GEN (Nov 28)
+📅 Next: @ FRO (Dec 5)
 
-📊 2026 Record: 9W - 1L - 2D  (29 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
+📊 2026 Record: 10W - 1L - 2D  (32 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████████▏░░░
 
 
 
