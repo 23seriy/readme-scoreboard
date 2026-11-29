@@ -26,5 +26,5 @@ Big East Conference Conference
 
 **📅 Last Game:**
 ```
-5 PTS · 1 REB · 9 AST · 28 MIN vs Seton Hall Pirates (Nov 20, 2026)
+4 PTS · 3 REB · 6 AST · 35 MIN vs Duke Blue Devils (Nov 28, 2026)
 ```
