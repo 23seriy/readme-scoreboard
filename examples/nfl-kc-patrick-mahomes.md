@@ -6,7 +6,7 @@
 AFC · AFC West
 🟢 Season in progress
 
-🏅 Standing: AFC · 3
+🏅 Standing: AFC · 5
 
 📅 Next: @ LAR (Dec 4)
 
