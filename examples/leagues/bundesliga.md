@@ -14,17 +14,17 @@ Team: **B04** · Category: Soccer · Data source: ESPN public API
 
 🏅 Standing (2026): 2026-27 German Bundesliga · 5
 
-📅 Next: @ DOR (Nov 29)
+📅 Next: vs BMG (Dec 5)
 
-📊 2026 Record: 6W - 3L - 1D  (19 pts)<br>&nbsp;&nbsp;&nbsp;████████████████▎░░░░░░░░
+📊 2026 Record: 7W - 3L - 1D  (22 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████░░░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 2-1 @ DOR   (Nov 29, 2026)
 ✅ W 4-0 vs SCP   (Nov 21, 2026)
 ✅ W 2-1 @ KOE   (Nov 8, 2026)
 ❌ L 2-4 vs VFB   (Oct 31, 2026)
 ❌ L 0-3 @ TSG   (Oct 25, 2026)
-✅ W 2-1 vs SCF   (Oct 18, 2026)
 ```
 
 ## Custom title
@@ -41,17 +41,17 @@ The `title:` input replaces the default heading.
 
 🏅 Standing (2026): 2026-27 German Bundesliga · 5
 
-📅 Next: @ DOR (Nov 29)
+📅 Next: vs BMG (Dec 5)
 
-📊 2026 Record: 6W - 3L - 1D  (19 pts)<br>&nbsp;&nbsp;&nbsp;████████████████▎░░░░░░░░
+📊 2026 Record: 7W - 3L - 1D  (22 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████░░░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 2-1 @ DOR   (Nov 29, 2026)
 ✅ W 4-0 vs SCP   (Nov 21, 2026)
 ✅ W 2-1 @ KOE   (Nov 8, 2026)
 ❌ L 2-4 vs VFB   (Oct 31, 2026)
 ❌ L 0-3 @ TSG   (Oct 25, 2026)
-✅ W 2-1 vs SCF   (Oct 18, 2026)
 ```
 
 ## Compact mode
@@ -67,9 +67,9 @@ The `compact: true` input drops the logo and recent-game details.
 
 🏅 Standing (2026): 2026-27 German Bundesliga · 5
 
-📅 Next: @ DOR (Nov 29)
+📅 Next: vs BMG (Dec 5)
 
-📊 2026 Record: 6W - 3L - 1D  (19 pts)<br>&nbsp;&nbsp;&nbsp;████████████████▎░░░░░░░░
+📊 2026 Record: 7W - 3L - 1D  (22 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████░░░░░░░░
 
 
 

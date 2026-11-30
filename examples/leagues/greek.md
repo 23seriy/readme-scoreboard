@@ -14,17 +14,17 @@ Team: **AEK** · Category: Soccer · Data source: ESPN public API
 
 🏅 Standing (2026): 2026-27 Greek Super League · 3
 
-📅 Next: vs PAOK (Nov 29)
+📅 Next: vs VOL (Dec 13)
 
-📊 2026 Record: 7W - 1L - 2D  (23 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████░░░░░
+📊 2026 Record: 8W - 1L - 2D  (26 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▍░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 3-2 vs PAOK  (Nov 29, 2026)
 ✅ W 1-0 @ KAL   (Nov 21, 2026)
 ✅ W 2-1 vs LEV   (Nov 8, 2026)
 ❌ L 0-2 @ PAO   (Nov 1, 2026)
 ✅ W 5-0 vs PAN   (Oct 24, 2026)
-✅ W 3-0 vs OFI   (Oct 10, 2026)
 ```
 
 ## Custom title
@@ -41,17 +41,17 @@ The `title:` input replaces the default heading.
 
 🏅 Standing (2026): 2026-27 Greek Super League · 3
 
-📅 Next: vs PAOK (Nov 29)
+📅 Next: vs VOL (Dec 13)
 
-📊 2026 Record: 7W - 1L - 2D  (23 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████░░░░░
+📊 2026 Record: 8W - 1L - 2D  (26 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▍░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 3-2 vs PAOK  (Nov 29, 2026)
 ✅ W 1-0 @ KAL   (Nov 21, 2026)
 ✅ W 2-1 vs LEV   (Nov 8, 2026)
 ❌ L 0-2 @ PAO   (Nov 1, 2026)
 ✅ W 5-0 vs PAN   (Oct 24, 2026)
-✅ W 3-0 vs OFI   (Oct 10, 2026)
 ```
 
 ## Compact mode
@@ -67,9 +67,9 @@ The `compact: true` input drops the logo and recent-game details.
 
 🏅 Standing (2026): 2026-27 Greek Super League · 3
 
-📅 Next: vs PAOK (Nov 29)
+📅 Next: vs VOL (Dec 13)
 
-📊 2026 Record: 7W - 1L - 2D  (23 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████░░░░░
+📊 2026 Record: 8W - 1L - 2D  (26 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▍░░░░
 
 
 
