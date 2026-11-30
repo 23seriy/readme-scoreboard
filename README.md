@@ -62,17 +62,17 @@ Western Conference · Pacific Division
 
 🏅 Standing: Western · 2
 
-📅 Next: @ MEM (Nov 29)
+📅 Next: @ HOU (Dec 1)
 
-📊 2026-2027 Record: 15W - 4L (78.9%)<br>&nbsp;&nbsp;&nbsp;███████████████████▋░░░░░
+📊 2026-2027 Record: 16W - 4L (80.0%)<br>&nbsp;&nbsp;&nbsp;████████████████████░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 103-95  @ MEM (Nov 29, 2026)
 ❌ L  96-99  @ SA  (Nov 27, 2026)
 ✅ W 109-94  vs UTAH (Nov 23, 2026)
 ✅ W 106-104 vs SAC (Nov 20, 2026)
 ❌ L  97-109 vs UTAH (Nov 18, 2026)
-✅ W 118-114 vs CHA (Nov 17, 2026)
 ```
 <!-- preview:end -->
 
