@@ -35,7 +35,7 @@ Generated from the adapter registries. Use the abbreviation in the `team` input 
 | #26 | 🇲🇨 | Monaco | Valentin Vacherot | `VAC` | 9376 | 1,790 |
 | #27 | 🇮🇹 | Italy | Lorenzo Musetti | `MUS` | 3764 | 1,785 |
 | #31 | 🇨🇱 | Chile | Alejandro Tabilo | `TAB` | 2970 | 1,595 |
-| #33 | 🇵🇪 | Peru | Ignacio Buse | `BUS` | 11226 | 1,495 |
+| #32 | 🇵🇪 | Peru | Ignacio Buse | `BUS` | 11226 | 1,495 |
 | #46 | 🇧🇷 | Brazil | Joao Fonseca | `FON` | 11745 | 1,200 |
 | #57 | 🇫🇷 | France | Arthur Rinderknech | `RIN` | 3511 | 920 |
 
@@ -177,7 +177,7 @@ Generated from the adapter registries. Use the abbreviation in the `team` input 
 | #9 | 🇵🇱 | Poland | Iga Swiatek | `SWI` | 3730 | 4,188 |
 | #10 | 🇺🇦 | Ukraine | Marta Kostyuk | `KOS` | 3382 | 3,910 |
 | #11 | 🇷🇺 | Russia | Diana Shnaider | `SHN` | 8017 | 3,238 |
-| #12 | 🇵🇱 | Poland | Maja Chwalinska | `CHW` | 3417 | 3,004 |
+| #12 | 🇵🇱 | Poland | Maja Chwalinska | `CHW` | 3417 | 3,001 |
 | #13 | 🇺🇸 | United States | Iva Jovic | `JOV` | 14311 | 2,941 |
 | #14 | 🇧🇪 | Belgium | Elise Mertens | `MER` | 2221 | 2,540 |
 | #15 | 🇵🇭 | Philippines | Alexandra Eala | `EAL` | 7759 | 2,392 |
