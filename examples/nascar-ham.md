@@ -2,7 +2,7 @@
 
 ### 🏁 Denny Hamlin (HAM)
 NASCAR Cup Series · Driver Championship
-🟢 Season in progress
+🔴 Off-season · Next season starts February 4, 2027
 
 🏆 Championship position: 3
 📍 Points: 2445

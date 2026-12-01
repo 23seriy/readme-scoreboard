@@ -8,15 +8,15 @@ Eastern Conference · Metropolitan Division
 
 🏅 Standing (2026-27): Metropolitan · 4
 
-📅 Next: vs CAR (Dec 1)
+📅 Next: vs SJS (Dec 4)
 
-📊 2025-2026 Record: 14W - 12L (53.8%)<br>&nbsp;&nbsp;&nbsp;█████████████▍░░░░░░░░░░░
+📊 2025-2026 Record: 14W - 13L (51.9%)<br>&nbsp;&nbsp;&nbsp;████████████▉░░░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L   0-5   vs CAR (Nov 30, 2026)
 ✅ W   1-0   vs CGY (Nov 28, 2026)
 ❌ L   1-2   @ CHI (Nov 27, 2026)
 ❌ L   1-5   @ BUF (Nov 25, 2026)
 ❌ L   2-5   vs CAR (Nov 22, 2026)
-✅ W   3-1   vs MTL (Nov 16, 2026)
 ```
