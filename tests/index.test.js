@@ -26,7 +26,7 @@ describe("main", () => {
         users: { getAuthenticated: jest.fn().mockResolvedValue({ data: { login: "octocat" } }) },
       })),
     }));
-    jest.doMock("../src/updater", () => ({ updateReadme, updateReadmeLocal }));
+    jest.doMock("../src/updater", () => ({ ...jest.requireActual("../src/updater"), updateReadme, updateReadmeLocal }));
     jest.doMock("../src/renderers/markdown", () => ({ render: jest.fn(() => "scoreboard") }));
     jest.doMock("../src/adapters/nba", () => ({
       TEAM_EMOJI: {},
@@ -106,18 +106,50 @@ describe("main", () => {
   });
 
   it("accepts explicit dry-run boolean values and rejects typos", () => {
-    const { parseDryRun, parseCompact } = require("../src/index");
+    const { parseBoolean } = require("../src/index");
 
-    expect(parseDryRun("true")).toBe(true);
-    expect(parseDryRun("1")).toBe(true);
-    expect(parseDryRun("yes")).toBe(true);
-    expect(parseDryRun("false")).toBe(false);
-    expect(parseDryRun("0")).toBe(false);
-    expect(parseDryRun("no")).toBe(false);
-    expect(() => parseDryRun("tru")).toThrow(/DRY_RUN must be true or false/);
-    expect(parseCompact("yes")).toBe(true);
-    expect(parseCompact("0")).toBe(false);
-    expect(() => parseCompact("maybe")).toThrow(/COMPACT must be true or false/);
+    expect(parseBoolean("true", "DRY_RUN")).toBe(true);
+    expect(parseBoolean("1", "DRY_RUN")).toBe(true);
+    expect(parseBoolean("yes", "DRY_RUN")).toBe(true);
+    expect(parseBoolean("false", "DRY_RUN")).toBe(false);
+    expect(parseBoolean("0", "DRY_RUN")).toBe(false);
+    expect(parseBoolean("no", "DRY_RUN")).toBe(false);
+    expect(() => parseBoolean("tru", "DRY_RUN")).toThrow(/DRY_RUN must be true or false/);
+    expect(() => parseBoolean("maybe", "COMPACT")).toThrow(/COMPACT must be true or false/);
+  });
+
+  it("reports a bad input as a one-line error and exits 1", async () => {
+    process.env.RECENT_GAMES = "9";
+    const exitSpy = jest.spyOn(process, "exit").mockImplementation(() => { throw new Error("process.exit"); });
+    const errorSpy = jest.spyOn(console, "error").mockImplementation();
+    const { main } = require("../src/index");
+
+    await expect(main()).rejects.toThrow("process.exit");
+    expect(exitSpy).toHaveBeenCalledWith(1);
+    expect(errorSpy).toHaveBeenCalledWith(expect.stringContaining("RECENT_GAMES must be a whole number"));
+  });
+
+  it("still writes the step summary and outputs when the run fails", async () => {
+    const outputPath = path.join(os.tmpdir(), `readme-scoreboard-index-fail-output-${process.pid}`);
+    const summaryPath = path.join(os.tmpdir(), `readme-scoreboard-index-fail-summary-${process.pid}`);
+    process.env.GITHUB_OUTPUT = outputPath;
+    process.env.GITHUB_STEP_SUMMARY = summaryPath;
+    process.env.TARGET_REPO = "octocat/profile";
+    updateReadme.mockRejectedValue(new Error("Marker not found in README.md. Add these lines\n  <!-- x -->"));
+    jest.spyOn(process, "exit").mockImplementation(() => { throw new Error("process.exit"); });
+    jest.spyOn(console, "error").mockImplementation();
+    const { main } = require("../src/index");
+
+    try {
+      await expect(main()).rejects.toThrow("process.exit");
+      expect(fs.readFileSync(outputPath, "utf8")).toBe("updated=false\nmode=live\ntarget_repo=octocat/profile\n");
+      const summary = fs.readFileSync(summaryPath, "utf8");
+      expect(summary).toContain("| Result | ❌ Failed: Marker not found in README.md. Add these lines |");
+      expect(summary).toContain("| Team | LAL |");
+    } finally {
+      fs.rmSync(outputPath, { force: true });
+      fs.rmSync(summaryPath, { force: true });
+    }
   });
 });
 

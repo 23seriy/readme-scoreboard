@@ -1,45 +1,13 @@
 require("dotenv").config();
 const { Octokit } = require("@octokit/rest");
 const { render } = require("./renderers/markdown");
-const { updateReadme, updateReadmeLocal } = require("./updater");
+const { updateReadme, updateReadmeLocal, lastUpdatedLine } = require("./updater");
 const { LEAGUE_BY_KEY } = require("./config/leagues");
 const { validateInputs } = require("./validation");
 const { writeStepSummary, writeActionOutputs } = require("./action-summary");
 const { compactMarkdown } = require("./compact");
 
-const {
-  GH_TOKEN: githubToken,
-  SPORT: sport = "nba",
-  TEAM: teamAbbr,
-  TEAMS: teamsList,
-  ENTITY: entityInput,
-  TARGET_REPO: targetRepo,
-  GITHUB_WORKSPACE: githubWorkspace,
-  MARKER: markerName,
-  TITLE: title,
-  BADGE: badgeMode,
-  PLAYER: playerName,
-  LINK: linkInput,
-  RECENT_GAMES: recentGamesInput,
-} = process.env;
-
-const isDemo = process.argv.includes("--demo");
-
-function parseDryRun(value) {
-  const normalized = String(value ?? "").trim().toLowerCase();
-  if (["true", "1", "yes"].includes(normalized)) return true;
-  if (["", "false", "0", "no"].includes(normalized)) return false;
-  throw new Error(`DRY_RUN must be true or false; received "${value}"`);
-}
-
-function parseCompact(value) {
-  const normalized = String(value ?? "").trim().toLowerCase();
-  if (["true", "1", "yes"].includes(normalized)) return true;
-  if (["", "false", "0", "no"].includes(normalized)) return false;
-  throw new Error(`COMPACT must be true or false; received "${value}"`);
-}
-
-function parseBoolean(value, label = "BADGE") {
+function parseBoolean(value, label) {
   const normalized = String(value ?? "").trim().toLowerCase();
   if (["true", "1", "yes"].includes(normalized)) return true;
   if (["", "false", "0", "no"].includes(normalized)) return false;
@@ -94,27 +62,58 @@ function buildBadge(sportName, abbreviations) {
   return lines.join("\n");
 }
 
-// Read once at import time, but report a bad value as a one-line message: a
-// typo in a workflow input used to surface as a Node stack trace in the job log.
-function parseRuntimeOptions() {
+function readConfig(env = process.env, argv = process.argv) {
+  return {
+    githubToken: env.GH_TOKEN,
+    sportName: (env.SPORT || "nba").toLowerCase(),
+    teamAbbr: env.TEAM,
+    teamsList: env.TEAMS,
+    entityInput: env.ENTITY,
+    targetRepo: env.TARGET_REPO,
+    githubWorkspace: env.GITHUB_WORKSPACE,
+    markerName: env.MARKER,
+    title: env.TITLE,
+    playerName: env.PLAYER,
+    linkInput: env.LINK,
+    isDemo: argv.includes("--demo"),
+    isDryRun: parseBoolean(env.DRY_RUN, "DRY_RUN"),
+    isCompact: parseBoolean(env.COMPACT, "COMPACT"),
+    isBadge: parseBoolean(env.BADGE, "BADGE"),
+    recentGameCount: parseRecentGames(env.RECENT_GAMES),
+  };
+}
+
+function unsupportedSport(sportName) {
+  return new Error(`Unsupported sport: "${sportName}". Check the Supported Sports table for available options.`);
+}
+
+async function main() {
+  // Filled in as the run progresses so a failure can still write a step
+  // summary that says how far it got.
+  const run = { sport: (process.env.SPORT || "nba").toLowerCase(), team: process.env.TEAMS || process.env.TEAM || "", mode: "live", targetRepo: process.env.TARGET_REPO };
   try {
-    return {
-      isDryRun: parseDryRun(process.env.DRY_RUN),
-      isCompact: parseCompact(process.env.COMPACT),
-      isBadge: parseBoolean(badgeMode, "BADGE"),
-      recentGameCount: parseRecentGames(recentGamesInput),
-    };
+    return await execute(run);
   } catch (error) {
     console.error(error.message);
+    writeStepSummary({
+      sport: run.sport,
+      leagueName: LEAGUE_BY_KEY[run.sport]?.name,
+      team: run.team,
+      mode: run.mode,
+      result: `❌ Failed: ${error.message.split("\n")[0]}`,
+      targetRepo: run.targetRepo,
+      staleDataProtected: true,
+    });
+    writeActionOutputs({ updated: false, mode: run.mode, targetRepo: run.targetRepo });
     process.exit(1);
-    return {};
   }
 }
 
-const { isDryRun, isCompact, isBadge, recentGameCount } = parseRuntimeOptions();
-
-async function main() {
-  const sportName = (sport || "nba").toLowerCase();
+async function execute(run) {
+  const config = readConfig();
+  const { sportName, isDemo, isDryRun, isCompact, isBadge, playerName, linkInput, title, markerName, githubToken, githubWorkspace } = config;
+  run.sport = sportName;
+  run.mode = isDemo ? "preview" : isDryRun ? "dry-run" : "live";
 
   // Check the allowlist before requiring the adapter: the adapter path is
   // built from user input, so requiring first would execute any file the
@@ -122,55 +121,42 @@ async function main() {
   // script's top-level main(), including its git fetch). scripts/doctor.js
   // already does it in this order.
   const league = LEAGUE_BY_KEY[sportName];
-  if (!league) {
-    console.error(`Unsupported sport: "${sportName}". Check the Supported Sports table for available options.`);
-    process.exit(1);
-    return;
-  }
+  if (!league) throw unsupportedSport(sportName);
 
-  // Load the sport adapter
   let adapter;
   try {
     adapter = require(`./adapters/${sportName}`);
   } catch {
-    console.error(`Unsupported sport: "${sportName}". Check the Supported Sports table for available options.`);
-    process.exit(1);
-    return;
+    throw unsupportedSport(sportName);
   }
 
   // Entity type: explicit `entity` input, else inferred from the league's registry
   // entry. Team sports default to "team"; individual sports (tennis, F1) to "player".
-  const entity = parseEntity(entityInput) || league?.entity || "team";
+  const entity = parseEntity(config.entityInput) || league.entity || "team";
 
-  const teams = parseTeams(teamsList, teamAbbr || (isDemo ? "LAL" : ""));
-  if (teams.length === 0 || !teams[0]) {
-    console.error("TEAM environment variable is required. Set the team/player abbreviation, or run with --demo for a preview.");
-    process.exit(1);
+  const teams = parseTeams(config.teamsList, config.teamAbbr || (isDemo ? "LAL" : ""));
+  if (!teams[0]) {
+    throw new Error("TEAM environment variable is required. Set the team/player abbreviation, or run with --demo for a preview.");
   }
+  run.team = teams.join(", ");
 
   console.log(`🏆 ${isDemo ? "[DEMO] " : ""}readme-scoreboard — ${sportName.toUpperCase()} · ${teams.join(", ")} (${entity})`);
 
-  try {
-    validateInputs({
-      sport: sportName,
-      team: teams[0],
-      entity,
-      isDemo,
-      targetRepo,
-      adapter,
-      supportedSports: Object.keys(LEAGUE_BY_KEY),
-      player: playerName,
-      teamsCount: teams.length,
-      link: linkInput,
-    });
-  } catch (error) {
-    console.error(error.message);
-    process.exit(1);
-    return;
-  }
+  validateInputs({
+    sport: sportName,
+    team: teams[0],
+    entity,
+    isDemo,
+    targetRepo: config.targetRepo,
+    adapter,
+    supportedSports: Object.keys(LEAGUE_BY_KEY),
+    player: playerName,
+    teamsCount: teams.length,
+    link: linkInput,
+  });
 
   const generatedAt = new Date().toISOString();
-  const defaultEmoji = LEAGUE_BY_KEY[sportName]?.emoji || "🏀";
+  const defaultEmoji = league.emoji || "🏀";
   const blocks = [];
   const renderedAbbrs = [];
 
@@ -179,29 +165,22 @@ async function main() {
     if (isDemo) {
       data = adapter.getDemoData(team, playerName);
       if (!data || !data.team) {
-        console.error(`[DEMO] No demo data for ${sportName.toUpperCase()} ${entity} "${team}".`);
-        process.exit(1);
+        throw new Error(`[DEMO] No demo data for ${sportName.toUpperCase()} ${entity} "${team}".`);
       }
       console.log(`[DEMO] Using sample data for ${data.team.full_name}`);
     } else {
       data = await adapter.fetchData(team);
       if (!data) {
-        console.error(`Could not fetch ${entity} data for ${sportName.toUpperCase()} ${entity} "${team}". If the abbreviation is right, ESPN is likely refusing the request (HTTP 403 — bot-gating); the board keeps the last good version, and npm run doctor -- --demo previews it from sample data.`);
-        process.exit(1);
+        throw new Error(`Could not fetch ${entity} data for ${sportName.toUpperCase()} ${entity} "${team}". If the abbreviation is right, ESPN is likely refusing the request (HTTP 403 — bot-gating); the board keeps the last good version, and npm run doctor -- --demo previews it from sample data.`);
       }
       if (playerName) {
-        try {
-          data.spotlight = await adapter.fetchPlayerSpotlight(team, playerName);
-        } catch (error) {
-          console.error(error.message);
-          process.exit(1);
-        }
+        data.spotlight = await adapter.fetchPlayerSpotlight(team, playerName);
       }
     }
 
     const emoji = adapter.TEAM_EMOJI[data.team.abbreviation] || defaultEmoji;
     const teamLogoUrl = adapter.getLogoUrl(data.team.abbreviation);
-    const logoUrl = teamLogoUrl || LEAGUE_BY_KEY[sportName]?.logo?.light || "";
+    const logoUrl = teamLogoUrl || league.logo?.light || "";
     const renderData = {
       ...data,
       emoji,
@@ -210,7 +189,7 @@ async function main() {
       // Adapters fetch up to five results; the action's `recent_games` input
       // only ever trims that list, so the board never claims a count the feed
       // cannot supply.
-      recentGames: trimRecentGames(data.recentGames, recentGameCount),
+      recentGames: trimRecentGames(data.recentGames, config.recentGameCount),
     };
 
     const rendered = render(sportName, renderData, { title, compact: isCompact });
@@ -221,17 +200,15 @@ async function main() {
   const joined = blocks.join("\n\n---\n\n");
   const content = isBadge
     ? buildBadge(sportName, renderedAbbrs)
-    : `${joined}\n\n_Last updated: ${generatedAt}_`;
+    : `${joined}\n\n${lastUpdatedLine(generatedAt)}`;
 
   console.log("\n--- Preview ---");
   console.log(content);
   console.log("--- End Preview ---\n");
 
   // Update profile README (skip in demo and dry-run modes)
-  const mode = isDemo ? "preview" : isDryRun ? "dry-run" : "live";
   let updated = false;
   let summaryResult;
-  let summaryDestination = targetRepo;
   if (isDemo || isDryRun) {
     const modeLabel = isDemo ? "preview" : "dry run";
     console.log(`⚠️  Skipping README update (${modeLabel} only)`);
@@ -241,15 +218,15 @@ async function main() {
     // sets GITHUB_WORKSPACE, even when no repository has been checked out.
     const octokit = new Octokit({ auth: githubToken });
 
-    let repo = targetRepo;
+    let repo = config.targetRepo;
     if (!repo) {
       const { data: user } = await octokit.users.getAuthenticated();
       repo = `${user.login}/${user.login}`;
       console.log(`ℹ️  No TARGET_REPO set, using profile repo: ${repo}`);
     }
+    run.targetRepo = repo;
 
     updated = Boolean(await updateReadme(octokit, repo, content, markerName));
-    summaryDestination = repo;
     summaryResult = updated ? "✅ README updated" : "ℹ️ README unchanged";
   } else if (githubWorkspace) {
     // Running locally inside a checked-out repository — write to disk.
@@ -260,24 +237,25 @@ async function main() {
     summaryResult = "⏭️ README update skipped (no destination configured)";
   }
 
-  const dataSource = adapter.DATA_SOURCE || (LEAGUE_BY_KEY[sportName]?.endpointOverride ? "official league API" : "ESPN public API");
+  const dataSource = adapter.DATA_SOURCE || (league.endpointOverride ? "official league API" : "ESPN public API");
 
   writeStepSummary({
     sport: sportName,
-    leagueName: LEAGUE_BY_KEY[sportName]?.name,
-    team: teams.join(", "),
-    mode,
+    leagueName: league.name,
+    team: run.team,
+    mode: run.mode,
     result: summaryResult,
-    targetRepo: summaryDestination,
+    targetRepo: run.targetRepo,
     dataSource,
     generatedAt,
     staleDataProtected: true,
   });
-  writeActionOutputs({ updated, mode, targetRepo: summaryDestination });
+  writeActionOutputs({ updated, mode: run.mode, targetRepo: run.targetRepo });
+  return { updated, mode: run.mode };
 }
 
 if (require.main === module) {
   main();
 }
 
-module.exports = { main, parseDryRun, parseCompact, parseBoolean, parseTeams, parseRecentGames, trimRecentGames, compactMarkdown, buildBadge };
+module.exports = { main, readConfig, parseBoolean, parseTeams, parseRecentGames, trimRecentGames, compactMarkdown, buildBadge };
