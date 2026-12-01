@@ -2,8 +2,7 @@ const path = require("path");
 const fs = require("fs");
 const os = require("os");
 
-// injectContent is not exported, so we test through updateReadmeLocal
-const { updateReadme, updateReadmeLocal, parseTargetRepo } = require("../src/updater");
+const { updateReadme, updateReadmeLocal, parseTargetRepo, hasMeaningfulChange, lastUpdatedLine } = require("../src/updater");
 
 function makeReadme(markerName, inner = "") {
   const start = `<!-- ${markerName} start -->`;
@@ -71,19 +70,11 @@ describe("updateReadmeLocal / injectContent", () => {
     expect(result).toContain("old nhl");
   });
 
-  it("exits with error when markers are not found", () => {
+  it("throws when markers are not found", () => {
     const readmePath = path.join(tmpDir, "README.md");
     fs.writeFileSync(readmePath, "# No markers here\n");
 
-    const mockExit = jest.spyOn(process, "exit").mockImplementation(() => {
-      throw new Error("process.exit called");
-    });
-    const mockError = jest.spyOn(console, "error").mockImplementation();
-
-    expect(() => updateReadmeLocal(tmpDir, "content", "readme-scoreboard-mlb")).toThrow();
-    expect(mockError).toHaveBeenCalledWith(expect.stringContaining("Marker not found in README.md"));
-    mockError.mockRestore();
-    mockExit.mockRestore();
+    expect(() => updateReadmeLocal(tmpDir, "content", "readme-scoreboard-mlb")).toThrow(/Marker not found in README.md/);
   });
 
   it("skips write when content is unchanged", () => {
@@ -98,6 +89,36 @@ describe("updateReadmeLocal / injectContent", () => {
     // timing precision, so just verify the content is still valid
     const result = fs.readFileSync(readmePath, "utf-8");
     expect(result).toContain("same content");
+  });
+
+  it("skips the write when only the Last updated timestamp differs", () => {
+    const readmePath = path.join(tmpDir, "README.md");
+    const initial = makeReadme("readme-scoreboard", `board\n\n${lastUpdatedLine("2026-11-29T06:00:00.000Z")}`);
+    fs.writeFileSync(readmePath, initial);
+
+    expect(updateReadmeLocal(tmpDir, `board\n\n${lastUpdatedLine("2026-11-30T06:00:00.000Z")}`)).toBe(false);
+    expect(fs.readFileSync(readmePath, "utf-8")).toBe(initial);
+  });
+
+  it("writes the new timestamp when the board itself changed", () => {
+    const readmePath = path.join(tmpDir, "README.md");
+    fs.writeFileSync(readmePath, makeReadme("readme-scoreboard", `old board\n\n${lastUpdatedLine("2026-11-29T06:00:00.000Z")}`));
+
+    expect(updateReadmeLocal(tmpDir, `new board\n\n${lastUpdatedLine("2026-11-30T06:00:00.000Z")}`)).toBe(true);
+    const result = fs.readFileSync(readmePath, "utf-8");
+    expect(result).toContain("new board");
+    expect(result).toContain("2026-11-30T06:00:00.000Z");
+    expect(result).not.toContain("2026-11-29T06:00:00.000Z");
+  });
+});
+
+describe("hasMeaningfulChange", () => {
+  it("ignores the Last updated footer but not the board body", () => {
+    const at = (ts, body = "board") => `${body}\n\n${lastUpdatedLine(ts)}`;
+    expect(hasMeaningfulChange(at("2026-01-01T00:00:00.000Z"), at("2026-01-02T00:00:00.000Z"))).toBe(false);
+    expect(hasMeaningfulChange(at("2026-01-01T00:00:00.000Z"), at("2026-01-02T00:00:00.000Z", "other"))).toBe(true);
+    // A README gaining the footer for the first time is a real change.
+    expect(hasMeaningfulChange("board", at("2026-01-02T00:00:00.000Z"))).toBe(true);
   });
 });
 
@@ -125,41 +146,21 @@ describe("updateReadme target handling", () => {
     expect(createOrUpdateFileContents.mock.calls[1][0].sha).toBe("new-sha");
   });
 
-  it("exits with error when TARGET_REPO is malformed", async () => {
-    const mockExit = jest.spyOn(process, "exit").mockImplementation(() => {
-      throw new Error("process.exit called");
-    });
-    const mockError = jest.spyOn(console, "error").mockImplementation();
-
+  it("rejects when TARGET_REPO is malformed", async () => {
     await expect(updateReadme({ repos: {} }, "not-a-valid-target", "content")).rejects.toThrow(
-      "process.exit called",
+      "Invalid TARGET_REPO format",
     );
-    expect(mockError).toHaveBeenCalledWith(expect.stringContaining("Invalid TARGET_REPO format"));
-
-    mockError.mockRestore();
-    mockExit.mockRestore();
   });
 
-  it("exits with error when fetching the README fails", async () => {
+  it("throws when fetching the README fails", async () => {
     const getContent = jest.fn().mockRejectedValue(new Error("404 Not Found"));
     const octokit = { repos: { getContent } };
 
-    const mockExit = jest.spyOn(process, "exit").mockImplementation(() => {
-      throw new Error("process.exit called");
-    });
-    const mockError = jest.spyOn(console, "error").mockImplementation();
     const mockLog = jest.spyOn(console, "log").mockImplementation();
 
-    await expect(updateReadme(octokit, "owner/repo", "content")).rejects.toThrow(
-      "process.exit called",
-    );
-    expect(mockError).toHaveBeenCalledWith(
-      expect.stringContaining("Failed to fetch README.md from owner/repo"),
-    );
+    await expect(updateReadme(octokit, "owner/repo", "content")).rejects.toThrow("Failed to fetch README.md from owner/repo");
 
     mockLog.mockRestore();
-    mockError.mockRestore();
-    mockExit.mockRestore();
   });
 
   it("returns false when the README already contains the target content", async () => {
@@ -178,27 +179,18 @@ describe("updateReadme target handling", () => {
     mockLog.mockRestore();
   });
 
-  it("exits with error when the write fails with a non-conflict status", async () => {
+  it("throws when the write fails with a non-conflict status", async () => {
     const getContent = jest.fn().mockResolvedValue({
       data: { content: Buffer.from(makeReadme("readme-scoreboard")).toString("base64"), sha: "sha-1" },
     });
     const createOrUpdateFileContents = jest.fn().mockRejectedValue({ status: 500, message: "server error" });
     const octokit = { repos: { getContent, createOrUpdateFileContents } };
 
-    const mockExit = jest.spyOn(process, "exit").mockImplementation(() => {
-      throw new Error("process.exit called");
-    });
-    const mockError = jest.spyOn(console, "error").mockImplementation();
     const mockLog = jest.spyOn(console, "log").mockImplementation();
 
-    await expect(updateReadme(octokit, "owner/repo", "new content")).rejects.toThrow(
-      "process.exit called",
-    );
-    expect(mockError).toHaveBeenCalledWith(expect.stringContaining("Failed to update README.md"));
+    await expect(updateReadme(octokit, "owner/repo", "new content")).rejects.toThrow("Failed to update README.md");
 
     mockLog.mockRestore();
-    mockError.mockRestore();
-    mockExit.mockRestore();
   });
 
   it("skips the commit when a 409 retry finds the content already applied", async () => {
@@ -226,7 +218,7 @@ describe("updateReadme target handling", () => {
     mockLog.mockRestore();
   });
 
-  it("exits with error when the 409 retry also fails", async () => {
+  it("throws when the 409 retry also fails", async () => {
     const getContent = jest
       .fn()
       .mockResolvedValueOnce({
@@ -238,20 +230,11 @@ describe("updateReadme target handling", () => {
       .mockRejectedValueOnce({ status: 409, message: "sha conflict" });
     const octokit = { repos: { getContent, createOrUpdateFileContents } };
 
-    const mockExit = jest.spyOn(process, "exit").mockImplementation(() => {
-      throw new Error("process.exit called");
-    });
-    const mockError = jest.spyOn(console, "error").mockImplementation();
     const mockLog = jest.spyOn(console, "log").mockImplementation();
 
-    await expect(updateReadme(octokit, "owner/repo", "new content")).rejects.toThrow(
-      "process.exit called",
-    );
-    expect(mockError).toHaveBeenCalledWith(expect.stringContaining("Failed to update README.md"));
+    await expect(updateReadme(octokit, "owner/repo", "new content")).rejects.toThrow("Failed to update README.md");
 
     mockLog.mockRestore();
-    mockError.mockRestore();
-    mockExit.mockRestore();
   });
 });
 
@@ -266,41 +249,25 @@ describe("updateReadmeLocal error handling", () => {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   });
 
-  it("exits with error when README.md does not exist", () => {
-    const mockExit = jest.spyOn(process, "exit").mockImplementation(() => {
-      throw new Error("process.exit called");
-    });
-    const mockError = jest.spyOn(console, "error").mockImplementation();
+  it("throws when README.md does not exist", () => {
     const mockLog = jest.spyOn(console, "log").mockImplementation();
 
-    expect(() => updateReadmeLocal(tmpDir, "content")).toThrow("process.exit called");
-    expect(mockError).toHaveBeenCalledWith(expect.stringContaining("README.md not found at"));
+    expect(() => updateReadmeLocal(tmpDir, "content")).toThrow("README.md not found at");
 
     mockLog.mockRestore();
-    mockError.mockRestore();
-    mockExit.mockRestore();
   });
 
-  it("exits with error when the start marker appears after the end marker", () => {
+  it("throws when the start marker appears after the end marker", () => {
     const readmePath = path.join(tmpDir, "README.md");
     fs.writeFileSync(
       readmePath,
       "# Title\n<!-- readme-scoreboard end -->\nmiddle\n<!-- readme-scoreboard start -->\n",
     );
 
-    const mockExit = jest.spyOn(process, "exit").mockImplementation(() => {
-      throw new Error("process.exit called");
-    });
-    const mockError = jest.spyOn(console, "error").mockImplementation();
     const mockLog = jest.spyOn(console, "log").mockImplementation();
 
-    expect(() => updateReadmeLocal(tmpDir, "content")).toThrow("process.exit called");
-    expect(mockError).toHaveBeenCalledWith(
-      expect.stringContaining("Start marker must appear before end marker"),
-    );
+    expect(() => updateReadmeLocal(tmpDir, "content")).toThrow("Start marker must appear before end marker");
 
     mockLog.mockRestore();
-    mockError.mockRestore();
-    mockExit.mockRestore();
   });
 });

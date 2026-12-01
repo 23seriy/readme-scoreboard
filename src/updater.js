@@ -3,6 +3,23 @@ const path = require("path");
 
 const DEFAULT_MARKER = "readme-scoreboard";
 
+// The footer changes on every run, so README comparisons must ignore it: a
+// board whose data has not moved would otherwise be committed on every
+// scheduled run just to bump the timestamp.
+const LAST_UPDATED_PATTERN = /_Last updated: [^_\n]+_/g;
+
+function lastUpdatedLine(isoTimestamp) {
+  return `_Last updated: ${isoTimestamp}_`;
+}
+
+function withoutLastUpdated(text) {
+  return text.replace(LAST_UPDATED_PATTERN, "_Last updated_");
+}
+
+function hasMeaningfulChange(currentContent, newContent) {
+  return withoutLastUpdated(currentContent) !== withoutLastUpdated(newContent);
+}
+
 function getMarkers(markerName) {
   const name = markerName || DEFAULT_MARKER;
   return {
@@ -35,34 +52,26 @@ async function writeReadme(octokit, owner, repo, readmeData, content) {
   });
 }
 
+function decodeReadme(readmeData) {
+  return Buffer.from(readmeData.content, "base64").toString("utf-8");
+}
+
 async function updateReadme(octokit, targetRepo, content, markerName) {
-  let owner;
-  let repo;
-  try {
-    ({ owner, repo } = parseTargetRepo(targetRepo));
-  } catch (error) {
-    console.error(error.message);
-    process.exit(1);
-    return;
-  }
+  const { owner, repo } = parseTargetRepo(targetRepo);
 
   console.log(`📝 Updating README in ${owner}/${repo}...`);
 
-  // Fetch current README
   let readmeData;
   try {
     readmeData = await fetchReadme(octokit, owner, repo);
   } catch (error) {
-    console.error(`Failed to fetch README.md from ${owner}/${repo}: ${error.message}`);
-    process.exit(1);
-    return;
+    throw new Error(`Failed to fetch README.md from ${owner}/${repo}: ${error.message}`, { cause: error });
   }
 
-  const currentContent = Buffer.from(readmeData.content, "base64").toString("utf-8");
+  const currentContent = decodeReadme(readmeData);
   const newReadme = injectContent(currentContent, content, markerName);
 
-  // Check if content actually changed
-  if (newReadme === currentContent) {
+  if (!hasMeaningfulChange(currentContent, newReadme)) {
     console.log("ℹ️  No changes detected, skipping commit.");
     return false;
   }
@@ -73,33 +82,28 @@ async function updateReadme(octokit, targetRepo, content, markerName) {
     return true;
   } catch (error) {
     const status = error.status || error.response?.status;
-    if (status === 409) {
-      let retryError;
-      try {
-        const latestReadme = await fetchReadme(octokit, owner, repo);
-        const latestContent = Buffer.from(latestReadme.content, "base64").toString("utf-8");
-        const latestReadmeContent = injectContent(latestContent, content, markerName);
-
-        if (latestReadmeContent === latestContent) {
-          console.log("ℹ️  No changes detected after refreshing README, skipping commit.");
-          return false;
-        }
-
-        await writeReadme(octokit, owner, repo, latestReadme, latestReadmeContent);
-        console.log("✅ README.md updated successfully after refreshing its version!");
-        return true;
-      } catch (caughtError) {
-        retryError = caughtError;
-      }
-      if (retryError) {
-        console.error(`Failed to update README.md: ${retryError.message}`);
-        process.exit(1);
-        return;
-      }
+    if (status !== 409) {
+      throw new Error(`Failed to update README.md: ${error.message}`, { cause: error });
     }
-    console.error(`Failed to update README.md: ${error.message}`);
-    process.exit(1);
-    return;
+  }
+
+  // 409: the README moved between our read and write. Re-read it once and
+  // re-apply the board on top of the newer version.
+  try {
+    const latestReadme = await fetchReadme(octokit, owner, repo);
+    const latestContent = decodeReadme(latestReadme);
+    const latestReadmeContent = injectContent(latestContent, content, markerName);
+
+    if (!hasMeaningfulChange(latestContent, latestReadmeContent)) {
+      console.log("ℹ️  No changes detected after refreshing README, skipping commit.");
+      return false;
+    }
+
+    await writeReadme(octokit, owner, repo, latestReadme, latestReadmeContent);
+    console.log("✅ README.md updated successfully after refreshing its version!");
+    return true;
+  } catch (error) {
+    throw new Error(`Failed to update README.md: ${error.message}`, { cause: error });
   }
 }
 
@@ -109,17 +113,15 @@ function injectContent(currentContent, content, markerName) {
   const endIdx = currentContent.indexOf(end);
 
   if (startIdx === -1 || endIdx === -1) {
-    console.error(
+    throw new Error(
       `Marker not found in README.md. Add these lines where you want the stats:\n` +
       `  ${start}\n` +
       `  ${end}`
     );
-    process.exit(1);
   }
 
   if (startIdx >= endIdx) {
-    console.error("Start marker must appear before end marker in README.md");
-    process.exit(1);
+    throw new Error("Start marker must appear before end marker in README.md");
   }
 
   const before = currentContent.substring(0, startIdx + start.length);
@@ -132,14 +134,13 @@ function updateReadmeLocal(workspacePath, content, markerName) {
   console.log(`📝 Updating ${readmePath} (local file)...`);
 
   if (!fs.existsSync(readmePath)) {
-    console.error(`README.md not found at ${readmePath}`);
-    process.exit(1);
+    throw new Error(`README.md not found at ${readmePath}`);
   }
 
   const currentContent = fs.readFileSync(readmePath, "utf-8");
   const newReadme = injectContent(currentContent, content, markerName);
 
-  if (newReadme === currentContent) {
+  if (!hasMeaningfulChange(currentContent, newReadme)) {
     console.log("ℹ️  No changes detected, skipping write.");
     return false;
   }
@@ -149,4 +150,4 @@ function updateReadmeLocal(workspacePath, content, markerName) {
   return true;
 }
 
-module.exports = { updateReadme, updateReadmeLocal, parseTargetRepo };
+module.exports = { updateReadme, updateReadmeLocal, parseTargetRepo, injectContent, lastUpdatedLine, hasMeaningfulChange };

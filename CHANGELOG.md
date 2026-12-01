@@ -12,6 +12,14 @@ that would alter what appears in your README or require editing your workflow.
 
 ### Fixed
 
+- **Every scheduled run committed to your README, even when no score had changed.** The board ends
+  with a `_Last updated: <time>_` line, and that line was part of the "has the README changed?"
+  comparison, so it always looked changed. The timestamp is now ignored for that check: the README
+  is only rewritten, and the timestamp only moves, when the board itself has new content.
+- **A failed run left no step summary and no action outputs.** Errors such as a missing marker, a
+  bad input or an unreachable README used to exit the process from deep inside the updater, before
+  the summary was written. Every failure now goes through one handler that logs the message, writes
+  the summary with a `❌ Failed: …` result and sets `updated=false`, then exits with code 1.
 - **A refresh PR could be left blocked on a `Lint` check that never started.** The approve job asked
   GitHub for the parked runs of one commit with the `head_sha` query parameter; that lookup returned
   an empty list for a `Lint` run created seconds earlier, so the job reported success while the check
