@@ -60,19 +60,19 @@ lowered by one so it nests here):
 Western Conference · Pacific Division
 🟢 Season in progress
 
-🏅 Standing: Western · 2
+🏅 Standing: Western · 3
 
-📅 Next: @ HOU (Dec 1)
+📅 Next: @ NO (Dec 3)
 
-📊 2026-2027 Record: 16W - 4L (80.0%)<br>&nbsp;&nbsp;&nbsp;████████████████████░░░░░
+📊 2026-2027 Record: 16W - 5L (76.2%)<br>&nbsp;&nbsp;&nbsp;███████████████████░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L 105-110 @ HOU (Nov 30, 2026)
 ✅ W 103-95  @ MEM (Nov 29, 2026)
 ❌ L  96-99  @ SA  (Nov 27, 2026)
 ✅ W 109-94  vs UTAH (Nov 23, 2026)
 ✅ W 106-104 vs SAC (Nov 20, 2026)
-❌ L  97-109 vs UTAH (Nov 18, 2026)
 ```
 <!-- preview:end -->
 
