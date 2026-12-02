@@ -8,7 +8,7 @@ Player: **HAM** · Category: Racing · Data source: ESPN public API
 
 ### 🏁 Denny Hamlin (HAM)
 NASCAR Cup Series · Driver Championship
-🟢 Season in progress
+🔴 Off-season · Next season starts February 4, 2027
 
 🏆 Championship position: 3
 📍 Points: 2445
@@ -22,7 +22,7 @@ The `title:` input replaces the default heading.
 
 ### 🏁 Denny Hamlin (HAM)
 NASCAR Cup Series · Driver Championship
-🟢 Season in progress
+🔴 Off-season · Next season starts February 4, 2027
 
 🏆 Championship position: 3
 📍 Points: 2445
@@ -36,7 +36,7 @@ The `compact: true` input drops the logo and recent-game details.
 
 ### 🏁 Denny Hamlin (HAM)
 NASCAR Cup Series · Driver Championship
-🟢 Season in progress
+🔴 Off-season · Next season starts February 4, 2027
 
 🏆 Championship position: 3
 📍 Points: 2445
