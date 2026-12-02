@@ -10,7 +10,7 @@ Team: **BODO** · Category: Soccer · Data source: ESPN public API
 
 ### 🟡 Bodo/Glimt (BODO)
 2026 Norwegian Eliteserien
-🟢 Season in progress
+🔴 Off-season · Next season starts March 28, 2027
 
 🏅 Standing (2026): 2026 Norwegian Eliteserien · 1
 
@@ -37,7 +37,7 @@ The `title:` input replaces the default heading.
 
 ### 🟡 Bodo/Glimt (BODO)
 2026 Norwegian Eliteserien
-🟢 Season in progress
+🔴 Off-season · Next season starts March 28, 2027
 
 🏅 Standing (2026): 2026 Norwegian Eliteserien · 1
 
@@ -63,7 +63,7 @@ The `compact: true` input drops the logo and recent-game details.
 
 ### 🟡 Bodo/Glimt (BODO)
 2026 Norwegian Eliteserien
-🟢 Season in progress
+🔴 Off-season · Next season starts March 28, 2027
 
 🏅 Standing (2026): 2026 Norwegian Eliteserien · 1
 

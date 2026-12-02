@@ -14,17 +14,17 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing: Eastern · 5
 
-📅 Next: @ DAL (Dec 1)
+📅 Next: vs CHA (Dec 3)
 
-📊 2026-2027 Record: 12W - 8L (60.0%)<br>&nbsp;&nbsp;&nbsp;███████████████░░░░░░░░░░
+📊 2026-2027 Record: 13W - 8L (61.9%)<br>&nbsp;&nbsp;&nbsp;███████████████▍░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 125-101 @ DAL (Nov 30, 2026)
 ❌ L 105-126 @ SA  (Nov 29, 2026)
 ❌ L  86-87  vs ATL (Nov 27, 2026)
 ✅ W 131-116 @ WSH (Nov 24, 2026)
 ❌ L  87-88  @ GS  (Nov 22, 2026)
-❌ L  96-97  @ SAC (Nov 21, 2026)
 ```
 
 ## Custom title
@@ -41,17 +41,17 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing: Eastern · 5
 
-📅 Next: @ DAL (Dec 1)
+📅 Next: vs CHA (Dec 3)
 
-📊 2026-2027 Record: 12W - 8L (60.0%)<br>&nbsp;&nbsp;&nbsp;███████████████░░░░░░░░░░
+📊 2026-2027 Record: 13W - 8L (61.9%)<br>&nbsp;&nbsp;&nbsp;███████████████▍░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 125-101 @ DAL (Nov 30, 2026)
 ❌ L 105-126 @ SA  (Nov 29, 2026)
 ❌ L  86-87  vs ATL (Nov 27, 2026)
 ✅ W 131-116 @ WSH (Nov 24, 2026)
 ❌ L  87-88  @ GS  (Nov 22, 2026)
-❌ L  96-97  @ SAC (Nov 21, 2026)
 ```
 
 ## Compact mode
@@ -67,9 +67,9 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing: Eastern · 5
 
-📅 Next: @ DAL (Dec 1)
+📅 Next: vs CHA (Dec 3)
 
-📊 2026-2027 Record: 12W - 8L (60.0%)<br>&nbsp;&nbsp;&nbsp;███████████████░░░░░░░░░░
+📊 2026-2027 Record: 13W - 8L (61.9%)<br>&nbsp;&nbsp;&nbsp;███████████████▍░░░░░░░░░
 
 
 

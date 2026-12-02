@@ -12,7 +12,7 @@ Team: **BOS** · Category: Hockey · Data source: official league API
 Eastern Conference · Atlantic Division
 🟢 Season in progress
 
-🏅 Standing (2026-27): Atlantic · 3
+🏅 Standing (2026-27): Atlantic · 4
 
 📅 Next: vs COL (Dec 2)
 
@@ -39,7 +39,7 @@ The `title:` input replaces the default heading.
 Eastern Conference · Atlantic Division
 🟢 Season in progress
 
-🏅 Standing (2026-27): Atlantic · 3
+🏅 Standing (2026-27): Atlantic · 4
 
 📅 Next: vs COL (Dec 2)
 
@@ -65,7 +65,7 @@ The `compact: true` input drops the logo and recent-game details.
 Eastern Conference · Atlantic Division
 🟢 Season in progress
 
-🏅 Standing (2026-27): Atlantic · 3
+🏅 Standing (2026-27): Atlantic · 4
 
 📅 Next: vs COL (Dec 2)
 
