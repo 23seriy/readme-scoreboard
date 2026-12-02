@@ -26,5 +26,5 @@ Big 12 Conference Conference
 
 **📅 Last Game:**
 ```
-31 PTS · 17 REB · 2 AST · 35 MIN vs Ole Miss Rebels (Nov 25, 2026)
+20 PTS · 10 REB · 1 AST · 18 MIN vs LSU New Orleans Privateers (Dec 1, 2026)
 ```
