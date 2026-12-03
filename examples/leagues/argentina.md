@@ -14,7 +14,7 @@ Group A
 
 🏅 Standing (2026): Group A · 1
 
-📅 Next: @ ROS (Dec 6)
+📅 Next: @ ROS (Dec 7)
 
 📊 2026 Record: 9W - 1L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
 
@@ -41,7 +41,7 @@ Group A
 
 🏅 Standing (2026): Group A · 1
 
-📅 Next: @ ROS (Dec 6)
+📅 Next: @ ROS (Dec 7)
 
 📊 2026 Record: 9W - 1L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
 
@@ -67,7 +67,7 @@ Group A
 
 🏅 Standing (2026): Group A · 1
 
-📅 Next: @ ROS (Dec 6)
+📅 Next: @ ROS (Dec 7)
 
 📊 2026 Record: 9W - 1L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
 
