@@ -26,5 +26,5 @@ Big East Conference Conference
 
 **📅 Last Game:**
 ```
-4 PTS · 3 REB · 6 AST · 35 MIN vs Duke Blue Devils (Nov 28, 2026)
+6 PTS · 3 REB · 7 AST · 22 MIN vs UNLV Lady Rebels (Dec 2, 2026)
 ```
