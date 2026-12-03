@@ -24,7 +24,7 @@ Eastern Conference
 <img src="https://a.espncdn.com/i/headshots/soccer/players/full/48128.png" alt="Miguel Almirón headshot" height="72" align="right" />
 
 **🦅 Player Spotlight: Miguel Almirón**
-27 APP · 7 G · 7 A
+27 APP · 7 G · 8 A
 
 **📅 Last Game:**
 ```
