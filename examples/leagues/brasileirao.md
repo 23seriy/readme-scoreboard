@@ -10,21 +10,19 @@ Team: **COR** · Category: Soccer · Data source: ESPN public API
 
 ### ⚫ Corinthians (COR)
 Brasileirão
-🟢 Season in progress
+🔴 Off-season · Next season starts January 28, 2027
 
-🏅 Standing (2026): Brasileirão · 14
+🏅 Standing (2026): Brasileirão · 12
 
-📅 Next: @ REMO (Dec 3)
-
-📊 2026 Record: 11W - 15L - 11D  (44 pts)<br>&nbsp;&nbsp;&nbsp;███████████▏░░░░░░░░░░░░░
+📊 2026 Record: 12W - 15L - 11D  (47 pts)<br>&nbsp;&nbsp;&nbsp;███████████▌░░░░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 3-0 @ REMO  (Dec 2, 2026)
 ✅ W 3-1 vs GRE   (Nov 29, 2026)
 🟡 D 1-1 @ CAM   (Nov 25, 2026)
 ✅ W 4-0 vs BOT   (Nov 18, 2026)
 🟡 D 0-0 @ SAO   (Nov 4, 2026)
-✅ W 2-0 vs MIR   (Oct 30, 2026)
 ```
 
 ## Custom title
@@ -37,21 +35,19 @@ The `title:` input replaces the default heading.
 
 ### ⚫ Corinthians (COR)
 Brasileirão
-🟢 Season in progress
+🔴 Off-season · Next season starts January 28, 2027
 
-🏅 Standing (2026): Brasileirão · 14
+🏅 Standing (2026): Brasileirão · 12
 
-📅 Next: @ REMO (Dec 3)
-
-📊 2026 Record: 11W - 15L - 11D  (44 pts)<br>&nbsp;&nbsp;&nbsp;███████████▏░░░░░░░░░░░░░
+📊 2026 Record: 12W - 15L - 11D  (47 pts)<br>&nbsp;&nbsp;&nbsp;███████████▌░░░░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 3-0 @ REMO  (Dec 2, 2026)
 ✅ W 3-1 vs GRE   (Nov 29, 2026)
 🟡 D 1-1 @ CAM   (Nov 25, 2026)
 ✅ W 4-0 vs BOT   (Nov 18, 2026)
 🟡 D 0-0 @ SAO   (Nov 4, 2026)
-✅ W 2-0 vs MIR   (Oct 30, 2026)
 ```
 
 ## Compact mode
@@ -63,13 +59,11 @@ The `compact: true` input drops the logo and recent-game details.
 
 ### ⚫ Corinthians (COR)
 Brasileirão
-🟢 Season in progress
+🔴 Off-season · Next season starts January 28, 2027
 
-🏅 Standing (2026): Brasileirão · 14
+🏅 Standing (2026): Brasileirão · 12
 
-📅 Next: @ REMO (Dec 3)
-
-📊 2026 Record: 11W - 15L - 11D  (44 pts)<br>&nbsp;&nbsp;&nbsp;███████████▏░░░░░░░░░░░░░
+📊 2026 Record: 12W - 15L - 11D  (47 pts)<br>&nbsp;&nbsp;&nbsp;███████████▌░░░░░░░░░░░░░
 
 
 
