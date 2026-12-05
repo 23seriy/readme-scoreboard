@@ -12,7 +12,7 @@ Team: **BODO** · Category: Soccer · Data source: ESPN public API
 2026 Norwegian Eliteserien
 🔴 Off-season · Next season starts March 28, 2027
 
-🏅 Standing (2026): 2026 Norwegian Eliteserien · 1
+🏅 Standing (2026): 2026 Norwegian Eliteserien · 2
 
 📅 Next: @ AAL (Dec 5)
 
@@ -39,7 +39,7 @@ The `title:` input replaces the default heading.
 2026 Norwegian Eliteserien
 🔴 Off-season · Next season starts March 28, 2027
 
-🏅 Standing (2026): 2026 Norwegian Eliteserien · 1
+🏅 Standing (2026): 2026 Norwegian Eliteserien · 2
 
 📅 Next: @ AAL (Dec 5)
 
@@ -65,7 +65,7 @@ The `compact: true` input drops the logo and recent-game details.
 2026 Norwegian Eliteserien
 🔴 Off-season · Next season starts March 28, 2027
 
-🏅 Standing (2026): 2026 Norwegian Eliteserien · 1
+🏅 Standing (2026): 2026 Norwegian Eliteserien · 2
 
 📅 Next: @ AAL (Dec 5)
 
