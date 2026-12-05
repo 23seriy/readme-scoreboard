@@ -26,5 +26,5 @@ Big 12 Conference Conference
 
 **📅 Last Game:**
 ```
-20 PTS · 10 REB · 1 AST · 18 MIN vs LSU New Orleans Privateers (Dec 1, 2026)
+12 PTS · 10 REB · 3 AST · 31 MIN vs St. John's Red Storm (Dec 5, 2026)
 ```
