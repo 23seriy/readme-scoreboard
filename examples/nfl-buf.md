@@ -6,7 +6,7 @@
 AFC · AFC East
 🟢 Season in progress
 
-🏅 Standing: AFC · 1
+🏅 Standing: AFC · 2
 
 📅 Next: @ NE (Dec 6)
 
