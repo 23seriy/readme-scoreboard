@@ -12,19 +12,19 @@ Team: **AJA** · Category: Soccer · Data source: ESPN public API
 2026-2027 Dutch Eredivisie
 🟢 Season in progress
 
-🏅 Standing (2026): 2026-2027 Dutch Eredivisie · 3
+🏅 Standing (2026): 2026-2027 Dutch Eredivisie · 2
 
-📅 Next: vs UTR (Dec 6)
+📅 Next: vs CAM (Dec 13)
 
-📊 2026 Record: 8W - 1L - 5D  (29 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
+📊 2026 Record: 9W - 1L - 5D  (32 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▏░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 4-0 vs UTR   (Dec 6, 2026)
 🟡 D 1-1 @ FEY   (Nov 29, 2026)
 ✅ W 3-0 vs ADO   (Nov 22, 2026)
 🟡 D 2-2 @ TWE   (Nov 8, 2026)
 ✅ W 1-0 vs AZ    (Oct 31, 2026)
-✅ W 2-1 @ SPA   (Oct 25, 2026)
 ```
 
 ## Custom title
@@ -39,19 +39,19 @@ The `title:` input replaces the default heading.
 2026-2027 Dutch Eredivisie
 🟢 Season in progress
 
-🏅 Standing (2026): 2026-2027 Dutch Eredivisie · 3
+🏅 Standing (2026): 2026-2027 Dutch Eredivisie · 2
 
-📅 Next: vs UTR (Dec 6)
+📅 Next: vs CAM (Dec 13)
 
-📊 2026 Record: 8W - 1L - 5D  (29 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
+📊 2026 Record: 9W - 1L - 5D  (32 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▏░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 4-0 vs UTR   (Dec 6, 2026)
 🟡 D 1-1 @ FEY   (Nov 29, 2026)
 ✅ W 3-0 vs ADO   (Nov 22, 2026)
 🟡 D 2-2 @ TWE   (Nov 8, 2026)
 ✅ W 1-0 vs AZ    (Oct 31, 2026)
-✅ W 2-1 @ SPA   (Oct 25, 2026)
 ```
 
 ## Compact mode
@@ -65,11 +65,11 @@ The `compact: true` input drops the logo and recent-game details.
 2026-2027 Dutch Eredivisie
 🟢 Season in progress
 
-🏅 Standing (2026): 2026-2027 Dutch Eredivisie · 3
+🏅 Standing (2026): 2026-2027 Dutch Eredivisie · 2
 
-📅 Next: vs UTR (Dec 6)
+📅 Next: vs CAM (Dec 13)
 
-📊 2026 Record: 8W - 1L - 5D  (29 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
+📊 2026 Record: 9W - 1L - 5D  (32 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▏░░░░░
 
 
 

@@ -14,17 +14,17 @@ Team: **ATM** · Category: Soccer · Data source: ESPN public API
 
 🏅 Standing (2026): 2026-27 LALIGA · 3
 
-📅 Next: vs BET (Dec 6)
+📅 Next: vs VAL (Dec 13)
 
-📊 2026 Record: 11W - 3L - 1D  (34 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▏░░░░░
+📊 2026 Record: 11W - 4L - 1D  (34 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▉░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L 5-6 vs BET   (Dec 6, 2026)
 ❌ L 1-2 @ BAR   (Dec 2, 2026)
 ✅ W 3-2 @ ELC   (Nov 28, 2026)
 ✅ W 3-0 @ GET   (Nov 22, 2026)
 ❌ L 1-2 vs BAR   (Nov 8, 2026)
-✅ W 2-0 @ LEV   (Oct 31, 2026)
 ```
 
 ## Custom title
@@ -41,17 +41,17 @@ The `title:` input replaces the default heading.
 
 🏅 Standing (2026): 2026-27 LALIGA · 3
 
-📅 Next: vs BET (Dec 6)
+📅 Next: vs VAL (Dec 13)
 
-📊 2026 Record: 11W - 3L - 1D  (34 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▏░░░░░
+📊 2026 Record: 11W - 4L - 1D  (34 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▉░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L 5-6 vs BET   (Dec 6, 2026)
 ❌ L 1-2 @ BAR   (Dec 2, 2026)
 ✅ W 3-2 @ ELC   (Nov 28, 2026)
 ✅ W 3-0 @ GET   (Nov 22, 2026)
 ❌ L 1-2 vs BAR   (Nov 8, 2026)
-✅ W 2-0 @ LEV   (Oct 31, 2026)
 ```
 
 ## Compact mode
@@ -67,9 +67,9 @@ The `compact: true` input drops the logo and recent-game details.
 
 🏅 Standing (2026): 2026-27 LALIGA · 3
 
-📅 Next: vs BET (Dec 6)
+📅 Next: vs VAL (Dec 13)
 
-📊 2026 Record: 11W - 3L - 1D  (34 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▏░░░░░
+📊 2026 Record: 11W - 4L - 1D  (34 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▉░░░░░░░
 
 
 
