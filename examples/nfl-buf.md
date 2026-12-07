@@ -6,11 +6,11 @@
 AFC · AFC East
 🟢 Season in progress
 
-🏅 Standing: AFC · 2
+🏅 Standing: AFC · 3
 
 📅 Next: @ NE (Dec 6)
 
-📊 2026 Season: 10W - 1L (90.9%)<br>&nbsp;&nbsp;&nbsp;██████████████████████▋░░
+📊 2026 Season: 10W - 2L (83.3%)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 
 **📅 Recent Games:**
 ```
