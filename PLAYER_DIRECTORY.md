@@ -177,7 +177,7 @@ Generated from the adapter registries. Use the abbreviation in the `team` input 
 | #9 | 🇵🇱 | Poland | Iga Swiatek | `SWI` | 3730 | 4,188 |
 | #10 | 🇺🇦 | Ukraine | Marta Kostyuk | `KOS` | 3382 | 3,910 |
 | #11 | 🇷🇺 | Russia | Diana Shnaider | `SHN` | 8017 | 3,238 |
-| #12 | 🇵🇱 | Poland | Maja Chwalinska | `CHW` | 3417 | 3,001 |
+| #12 | 🇵🇱 | Poland | Maja Chwalinska | `CHW` | 3417 | 2,987 |
 | #13 | 🇺🇸 | United States | Iva Jovic | `JOV` | 14311 | 2,941 |
 | #14 | 🇧🇪 | Belgium | Elise Mertens | `MER` | 2221 | 2,540 |
 | #15 | 🇵🇭 | Philippines | Alexandra Eala | `EAL` | 7759 | 2,392 |
@@ -195,5 +195,5 @@ Generated from the adapter registries. Use the abbreviation in the `team` input 
 | #32 | 🇷🇺 | Russia | Ekaterina Alexandrova | `ALE` | 3182 | 1,641 |
 | #33 | 🇨🇿 | Czechia | Sara Bejlek | `BEJ` | 7819 | 1,614 |
 | #35 | 🇮🇹 | Italy | Jasmine Paolini | `PAO` | 2615 | 1,512 |
-| #49 | 🇨🇿 | Czechia | Barbora Krejcikova | `KRE` | 2042 | 1,133 |
+| #48 | 🇨🇿 | Czechia | Barbora Krejcikova | `KRE` | 2042 | 1,133 |
 
