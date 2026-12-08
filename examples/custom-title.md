@@ -6,7 +6,7 @@
 Eastern Conference · Atlantic Division
 🟢 Season in progress
 
-🏅 Standing: Eastern · 3
+🏅 Standing: Eastern · 2
 
 📅 Next: @ ATL (Dec 9)
 
