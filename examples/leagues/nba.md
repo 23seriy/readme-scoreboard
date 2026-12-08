@@ -12,7 +12,7 @@ Team: **BOS** · Category: Basketball · Data source: ESPN public API
 Eastern Conference · Atlantic Division
 🟢 Season in progress
 
-🏅 Standing: Eastern · 3
+🏅 Standing: Eastern · 2
 
 📅 Next: @ ATL (Dec 9)
 
@@ -39,7 +39,7 @@ The `title:` input replaces the default heading.
 Eastern Conference · Atlantic Division
 🟢 Season in progress
 
-🏅 Standing: Eastern · 3
+🏅 Standing: Eastern · 2
 
 📅 Next: @ ATL (Dec 9)
 
@@ -65,7 +65,7 @@ The `compact: true` input drops the logo and recent-game details.
 Eastern Conference · Atlantic Division
 🟢 Season in progress
 
-🏅 Standing: Eastern · 3
+🏅 Standing: Eastern · 2
 
 📅 Next: @ ATL (Dec 9)
 

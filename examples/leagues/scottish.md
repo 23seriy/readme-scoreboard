@@ -12,7 +12,7 @@ Team: **CEL** · Category: Soccer · Data source: ESPN public API
 First Phase
 🟢 Season in progress
 
-🏅 Standing (2026): First Phase · 1
+🏅 Standing (2026): First Phase · 2
 
 📅 Next: @ ABE (Dec 20)
 
@@ -39,7 +39,7 @@ The `title:` input replaces the default heading.
 First Phase
 🟢 Season in progress
 
-🏅 Standing (2026): First Phase · 1
+🏅 Standing (2026): First Phase · 2
 
 📅 Next: @ ABE (Dec 20)
 
@@ -65,7 +65,7 @@ The `compact: true` input drops the logo and recent-game details.
 First Phase
 🟢 Season in progress
 
-🏅 Standing (2026): First Phase · 1
+🏅 Standing (2026): First Phase · 2
 
 📅 Next: @ ABE (Dec 20)
 
