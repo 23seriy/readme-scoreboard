@@ -8,15 +8,15 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing: Eastern · 2
 
-📅 Next: @ ATL (Dec 9)
+📅 Next: @ BKN (Dec 13)
 
-📊 2026-2027 Record: 15W - 8L (65.2%)<br>&nbsp;&nbsp;&nbsp;████████████████▎░░░░░░░░
+📊 2026-2027 Record: 16W - 8L (66.7%)<br>&nbsp;&nbsp;&nbsp;████████████████▋░░░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 111-97  @ ATL (Dec 8, 2026)
 ✅ W 117-103 @ DET (Dec 5, 2026)
 ✅ W 105-99  vs CHA (Dec 2, 2026)
 ✅ W 125-101 @ DAL (Nov 30, 2026)
 ❌ L 105-126 @ SA  (Nov 29, 2026)
-❌ L  86-87  vs ATL (Nov 27, 2026)
 ```
