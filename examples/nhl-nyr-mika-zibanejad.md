@@ -8,17 +8,17 @@ Eastern Conference · Metropolitan Division
 
 🏅 Standing (2026-27): Metropolitan · 4
 
-📅 Next: @ CAR (Dec 9)
+📅 Next: @ DET (Dec 12)
 
-📊 2025-2026 Record: 15W - 15L (50.0%)<br>&nbsp;&nbsp;&nbsp;████████████▌░░░░░░░░░░░░
+📊 2025-2026 Record: 15W - 16L (48.4%)<br>&nbsp;&nbsp;&nbsp;████████████░░░░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L   0-6   @ CAR (Dec 8, 2026)
 ❌ L   2-9   vs NJD (Dec 7, 2026)
 ❌ L   3-4   vs COL (Dec 5, 2026)
 ✅ W  10-3   vs SJS (Dec 3, 2026)
 ❌ L   0-5   vs CAR (Nov 30, 2026)
-✅ W   1-0   vs CGY (Nov 28, 2026)
 ```
 
 <img src="https://assets.nhle.com/mugs/nhl/latest/8476459.png" alt="Mika Zibanejad headshot" height="72" align="right" />
