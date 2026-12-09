@@ -6,7 +6,7 @@
 League Phase
 🟢 Season in progress
 
-🏅 Standing (2026): League Phase · 1
+🏅 Standing (2026): League Phase · 2
 
 📅 Next: @ ARS (Dec 9)
 
