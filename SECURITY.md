@@ -75,25 +75,30 @@ re-enters scope.
 
 ## Transitive dependency overrides
 
-Two **dev-only** transitive packages are pinned above the ranges their
+Three **dev-only** transitive packages are pinned above the ranges their
 dependants declare, because no parent release accepts the fixed version yet:
 
-| Override                | Required by                                                      | Advisory fixed                                            |
-| ----------------------- | ---------------------------------------------------------------- | --------------------------------------------------------- |
-| `glob` → `^14.0.4`      | `@jest/reporters`, `jest-config`, `jest-runtime`, `test-exclude`  | GHSA-3g3m-2fjr-6pw4 (CVE-2026-118773), patched in 14.0.2 |
-| `minimatch` → `^11.0.5` | `glob`, `test-exclude`, `eslint`                                 | GHSA-g3hv-75wg-m249 (CVE-2026-118764), patched in 11.0.1  |
+| Override                   | Required by                                                     | Advisory fixed                                                                                       |
+| -------------------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `cross-spawn` → `^7.1.1`   | `eslint`, `execa`                                               | GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f (Windows argument/command injection), patched in 7.1.1 |
+| `glob` → `^14.0.6`         | `@jest/reporters`, `jest-config`, `jest-runtime`, `test-exclude` | GHSA-3g3m-2fjr-6pw4 (patched in 14.0.2), plus GHSA-qxr8-q827-836c and GHSA-c6wh-w8c3-cv3g (patched in 14.0.6) |
+| `minimatch` → `^11.0.8`    | `glob`, `test-exclude`, `eslint`                                | GHSA-g3hv-75wg-m249 (patched in 11.0.1), plus GHSA-cf2h-pxjq-68xw (11.0.7) and GHSA-c859-jr93-m5j4 (11.0.8) |
 
 - **Why overrides and not upgrades:** Jest 30.5.2 (the latest) still asks for
   `glob@^13` and `test-exclude@^7`, and `test-exclude@8` still asks for
-  `minimatch@^10`. Neither resolved tree clears the advisories, so the pinned
-  versions are lifted in `package.json` until those releases catch up.
+  `minimatch@^10`. ESLint's `eslint@^10.16.0` and Jest's `execa@5` still accept a
+  vulnerable `cross-spawn@7.0.6`. Neither resolved tree clears the advisories, so
+  the pinned versions are lifted in `package.json` until those releases catch up.
 - **Why they move together:** `glob@13` reads `Minimatch#set` entries as regular
   expressions, which `minimatch@11` no longer produces. Pinning `minimatch`
   alone breaks Jest's file walking, so `glob` must be on `14` whenever
   `minimatch` is on `11`.
-- **Why the exposure was limited anyway:** both advisories require
-  attacker-controlled patterns or cancellation signals; the only consumers here
-  are Jest's own test-file and coverage globs plus ESLint's config globs.
+- **Why the exposure was limited anyway:** the glob/minimatch advisories require
+  attacker-controlled patterns or cancellation signals — the only consumers here
+  are Jest's own test-file and coverage globs plus ESLint's config globs — and
+  the cross-spawn advisories need a Windows host spawning an untrusted command,
+  which never happens in this repo's scripts or CI (Linux runners).
 - **Revisit when:** Jest or ESLint ship dependency ranges that accept
-  `glob@>=14.0.2` and `minimatch@>=11.0.1`; then the overrides can be dropped.
-  `tests/scripts/dependency-advisories.test.js` fails if they are removed early.
+  `glob@>=14.0.6`, `minimatch@>=11.0.8` and `cross-spawn@>=7.1.1`; then the
+  overrides can be dropped. `tests/scripts/dependency-advisories.test.js` fails
+  if they are removed or lowered early.

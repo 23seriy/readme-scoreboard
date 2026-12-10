@@ -62,12 +62,15 @@ describe("deepmerge advisory (GHSA-gcqx-w48m-w2h4)", () => {
   });
 });
 
-// GHSA-g3hv-75wg-m249 (minimatch DoS) and GHSA-3g3m-2fjr-6pw4 (glob AbortSignal
-// bypass) both have fixes that no intermediate release accepts yet — Jest 30
-// still asks for glob@^13 and test-exclude@^8 still asks for minimatch@^10 — so
-// the resolved versions are lifted via `overrides`. Deleting an override, or a
-// lockfile refresh that reintroduces the vulnerable copies, must fail loudly.
-describe("transitive glob/minimatch advisories", () => {
+// GHSA-g3hv-75wg-m249, GHSA-cf2h-pxjq-68xw, GHSA-c859-jr93-m5j4 (minimatch),
+// GHSA-3g3m-2fjr-6pw4, GHSA-qxr8-q827-836c, GHSA-c6wh-w8c3-cv3g (glob) and
+// GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f (cross-spawn)
+// all have fixes that no intermediate release accepts yet — Jest 30 still asks
+// for glob@^13 and test-exclude@^8 still asks for minimatch@^10 — so the
+// resolved versions are lifted via `overrides`. Deleting an override, lowering
+// its floor, or a lockfile refresh that reintroduces the vulnerable copies, must
+// fail loudly.
+describe("transitive glob/minimatch/cross-spawn advisories", () => {
   const lock = require(path.join(ROOT, "package-lock.json"));
 
   const resolvedVersions = (name) =>
@@ -75,14 +78,18 @@ describe("transitive glob/minimatch advisories", () => {
       .filter(([entry]) => entry === `node_modules/${name}` || entry.endsWith(`/node_modules/${name}`))
       .map(([, meta]) => meta.version);
 
-  it("pins glob and minimatch above their patched versions", () => {
-    expect(pkg.overrides.glob).toBe("^14.0.4");
-    expect(pkg.overrides.minimatch).toBe("^11.0.5");
+  it("pins glob, minimatch and cross-spawn above their patched versions", () => {
+    // Compare the override floors, not exact strings: a later advisory that
+    // needs a newer patch must only raise the floor in package.json.
+    expect(atLeastVersion(pkg.overrides.glob, 14, 0, 6)).toBe(true);
+    expect(atLeastVersion(pkg.overrides.minimatch, 11, 0, 8)).toBe(true);
+    expect(atLeastVersion(pkg.overrides["cross-spawn"], 7, 1, 1)).toBe(true);
   });
 
   it.each([
-    ["glob", 14, 0, 2],
-    ["minimatch", 11, 0, 1],
+    ["glob", 14, 0, 6],
+    ["minimatch", 11, 0, 8],
+    ["cross-spawn", 7, 1, 1],
   ])("resolves every %s copy above the patched version", (name, major, minor, patch) => {
     const versions = resolvedVersions(name);
     expect(versions.length).toBeGreaterThan(0);
@@ -91,11 +98,16 @@ describe("transitive glob/minimatch advisories", () => {
     }
   });
 
-  it("documents both advisories and why the overrides must move together", () => {
+  it("documents the advisories behind each override", () => {
     expect(security).toContain("GHSA-g3hv-75wg-m249");
     expect(security).toContain("GHSA-3g3m-2fjr-6pw4");
+    expect(security).toContain("GHSA-ghv9-86vm-4v8m");
   });
 });
+
+function atLeastVersion(range, major, minor, patch) {
+  return isAtLeast(String(range ?? "").replace(/^[\^~>=v\s]+/, ""), major, minor, patch);
+}
 
 function isAtLeast(version, major, minor, patch) {
   const [actualMajor, actualMinor, actualPatch] = version.split("-")[0].split(".").map(Number);
