@@ -20,27 +20,28 @@ const teamDirWorkflow = fs.readFileSync(
 );
 
 describe("season status updater", () => {
-  it("serializes scheduled runs and protects the automation branch push", () => {
+  it("serializes scheduled runs and rebuilds the automation branch from current main", () => {
     expect(workflow).toContain("group: readme-maintenance");
     expect(workflow).toContain("cancel-in-progress: false");
-    expect(workflow).toContain("git push --force-with-lease=");
-    expect(workflow).toContain("git fetch origin automation/season-status");
-    expect(workflow).not.toContain("git fetch origin automation/season-status || true");
-    expect(workflow).not.toContain("git push --force origin automation/season-status");
+    // A PR that is only `BEHIND` main can never auto-merge under the strict
+    // ruleset, so every run rebuilds the branch from current main (#611).
+    expect(workflow).toContain("git fetch --quiet origin main");
+    expect(workflow).toContain("git switch -C automation/season-status origin/main");
+    expect(workflow).toContain("git push --force origin automation/season-status");
   });
 
-  it("gates the maintenance branch fetch so a first run can create the branch", () => {
-    const gate = workflow.indexOf("git ls-remote --exit-code --heads origin automation/season-status");
-    const fetch = workflow.indexOf("git fetch origin automation/season-status");
-
-    // `run:` steps execute under `bash -e`, so fetching a missing branch exits 128
-    // and aborts the step before the fallback push could create it. The fetch must
-    // therefore be gated on the branch existing remotely — and the gate must NOT
-    // swallow fetch errors, which would bypass the lease check above.
-    expect(gate).toBeGreaterThanOrEqual(0);
-    expect(fetch).toBeGreaterThan(gate);
-    expect(workflow).not.toContain("git fetch origin automation/season-status || true");
-    expect(workflow).toContain("git push origin automation/season-status");
+  it("arms auto-merge and approves the runs GitHub parks for a bot PR", () => {
+    // auto-merge.yml skips bot-authored PRs by design, so the generator must
+    // arm its own; without this #611 sat open with autoMergeRequest: null.
+    expect(workflow).toMatch(/gh pr merge "\$url" --squash --auto/);
+    // `github-actions[bot]` PRs park every run at `action_required` with zero
+    // jobs, so the required lint/demo/CodeQL checks never start until the
+    // workflow approves the commit it just pushed (#611).
+    expect(workflow).toContain('echo "head_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"');
+    expect(workflow).toContain("HEAD_SHA: ${{ needs.update.outputs.head_sha }}");
+    expect(workflow).toMatch(/\n {2}approve:\n/);
+    expect(workflow).toContain("actions: write");
+    expect(workflow).toMatch(/actions\/runs\/\$id\/approve/);
   });
 
   it("opens one season maintenance PR with the workflow token", () => {
@@ -49,9 +50,11 @@ describe("season status updater", () => {
     expect(workflow).toContain("if: steps.publish.outputs.changed == 'true'");
     expect(workflow).toContain("pull-requests: write");
     expect(workflow).toContain("GH_TOKEN: ${{ github.token }}");
-    expect(workflow).toContain("gh pr list");
     expect(workflow).toContain("gh pr create");
-    expect(workflow).toContain("--state open");
+    // Reuses the open PR instead of exiting, so auto-merge is armed on every
+    // refresh rather than only on the run that opened the PR.
+    expect(workflow).toMatch(/url=\$\(gh pr create/);
+    expect(workflow).toMatch(/gh pr view "\$branch"[^\n]*--json url/);
   });
 
   it("opens a team-directory maintenance PR with the workflow token", () => {

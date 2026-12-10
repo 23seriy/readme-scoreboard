@@ -71,6 +71,7 @@ describe("README maintenance workflow coordination", () => {
       ".github/workflows/update-examples.yml",
       ".github/workflows/update-league-showcase.yml",
       ".github/workflows/update-team-directory.yml",
+      ".github/workflows/update-season-status.yml",
     ];
 
     for (const file of workflows) {
@@ -190,6 +191,7 @@ describe("README maintenance workflow coordination", () => {
       ".github/workflows/update-examples.yml",
       ".github/workflows/update-team-directory.yml",
       ".github/workflows/update-league-showcase.yml",
+      ".github/workflows/update-season-status.yml",
     ];
 
     const slots = [];
@@ -223,6 +225,7 @@ describe("README maintenance workflow coordination", () => {
       ".github/workflows/update-examples.yml",
       ".github/workflows/update-league-showcase.yml",
       ".github/workflows/update-team-directory.yml",
+      ".github/workflows/update-season-status.yml",
     ]) {
       const workflow = fs.readFileSync(file, "utf8");
 
@@ -284,6 +287,7 @@ describe("README maintenance workflow coordination", () => {
       ".github/workflows/update-examples.yml",
       ".github/workflows/update-league-showcase.yml",
       ".github/workflows/update-team-directory.yml",
+      ".github/workflows/update-season-status.yml",
     ];
 
     for (const file of workflows) {
