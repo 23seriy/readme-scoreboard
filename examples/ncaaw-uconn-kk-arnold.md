@@ -26,5 +26,5 @@ Big East Conference Conference
 
 **📅 Last Game:**
 ```
-3 PTS · 5 REB · 3 AST · 31 MIN vs Maryland Terrapins (Dec 5, 2026)
+14 PTS · 2 REB · 5 AST · 39 MIN vs Notre Dame Fighting Irish (Dec 9, 2026)
 ```
