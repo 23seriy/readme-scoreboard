@@ -12,6 +12,8 @@ Team: **OSC** · Category: Basketball · Data source: ESPN public API
 South Division Conference
 🔴 Off-season · Next season starts December 19, 2026
 
+🏅 Standing: South Division · 2
+
 📅 Next: @ GRD (Dec 27)
 
 📊 2026-2027 Record: 8W - 2L (80.0%)<br>&nbsp;&nbsp;&nbsp;████████████████████░░░░░
@@ -30,6 +32,8 @@ The `title:` input replaces the default heading.
 South Division Conference
 🔴 Off-season · Next season starts December 19, 2026
 
+🏅 Standing: South Division · 2
+
 📅 Next: @ GRD (Dec 27)
 
 📊 2026-2027 Record: 8W - 2L (80.0%)<br>&nbsp;&nbsp;&nbsp;████████████████████░░░░░
@@ -46,6 +50,8 @@ The `compact: true` input drops the logo and recent-game details.
 ### ✨ Osceola Magic (OSC)
 South Division Conference
 🔴 Off-season · Next season starts December 19, 2026
+
+🏅 Standing: South Division · 2
 
 📅 Next: @ GRD (Dec 27)
 
