@@ -17,6 +17,8 @@ jobs:
   update:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
+    outputs:
+      head_sha: ${{ steps.publish.outputs.head_sha }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -36,36 +38,86 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -C automation/season-status
+          # Branch from CURRENT main — see update-league-showcase.yml. A PR that
+          # is only `BEHIND` can never auto-merge under the strict ruleset.
+          git fetch --quiet origin main
+          git switch -C automation/season-status origin/main
           git add README.md
           git commit -m "docs: update supported league seasons"
-          # Gate the fetch on the branch existing remotely. `run:` steps execute
-          # under `bash -e`, so fetching a missing branch exits 128 and aborts the
-          # step before the fallback below could create it — which made that
-          # fallback dead code. The gate still fails loudly when the fetch itself
-          # fails, so a real fetch error is never swallowed.
-          if git ls-remote --exit-code --heads origin automation/season-status >/dev/null; then
-            git fetch origin automation/season-status
-            git push --force-with-lease=refs/heads/automation/season-status:$(git rev-parse refs/remotes/origin/automation/season-status) origin automation/season-status
-          else
-            git push origin automation/season-status
-          fi
+          git push --force origin automation/season-status
+          # The approve job targets exactly this commit's runs.
+          echo "head_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           echo "changed=true" >> "$GITHUB_OUTPUT"
       - name: Open or update season status PR
         if: steps.publish.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          # Reuse the open PR when there is one, otherwise open it. A direct push
+          # to main is not possible here: the repository ruleset ("main branch")
+          # requires `lint`, `demo` and `CodeQL` to pass before a commit may
+          # land, and those checks run on a commit only AFTER it exists, so a
+          # push can never satisfy them.
           branch="automation/season-status"
-          existing_pr=$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$branch" --state open --json number --jq '.[0].number')
-          if [[ -n "$existing_pr" ]]; then
-            echo "Season status PR #$existing_pr already exists"
-            exit 0
-          fi
-          gh pr create \
+          reason=""
+          url=$(gh pr create \
             --repo "$GITHUB_REPOSITORY" \
             --base main \
             --head "$branch" \
             --title "docs: update supported league seasons" \
-            --body "Automated season-window refresh from the supported league APIs." \
-            || { echo "::error::Unable to create the maintenance PR. Enable GitHub Actions to create pull requests in repository settings."; exit 1; }
+            --body "Automated season-window refresh from the supported league APIs.") \
+            || reason=$url
+          if [ -z "$url" ] || [ -n "$reason" ]; then
+            url=$(gh pr view "$branch" --repo "$GITHUB_REPOSITORY" --json url --jq .url 2>/dev/null) \
+              || { echo "::error::Could not open a pull request: ${reason:-unknown error}"; exit 1; }
+          fi
+          echo "PR: $url"
+          # --auto waits for the required checks and for the branch to be up to
+          # date (`strict_required_status_checks_policy` is on), then merges.
+          if ! gh pr merge "$url" --squash --auto; then
+            echo "::warning::Auto-merge could not be enabled for $url; merge it by hand."
+          fi
+
+  # GitHub parks every run a `github-actions[bot]` pull request raises at
+  # `action_required` — with ZERO jobs — under the "first-time contributors"
+  # policy. The ruleset requires `lint`, `demo` and `CodeQL`, so a refresh PR
+  # could never auto-merge. Approving starts the checks; it does not bypass
+  # them, and the PR still has to pass all three. See update-examples.yml.
+  #
+  # Scoped to this run's own commit, so it can never approve a human's PR.
+  approve:
+    needs: update
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - name: Approve the refresh pull request's parked runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          HEAD_SHA: ${{ needs.update.outputs.head_sha }}
+        run: |
+          if [ -z "$HEAD_SHA" ]; then
+            echo "No refresh commit to approve."
+            exit 0
+          fi
+          # Workflow ids are resolved from the API, not hardcoded: the `Lint`
+          # workflow lives in ci.yml (so a name-based URL 404s), and CodeQL has
+          # moved between ids, which quietly left its parked run unapproved and
+          # the PR blocked on a missing CodeQL check.
+          ids=$(gh api "repos/$GH_REPO/actions/workflows?per_page=100" \
+            --jq '.workflows[] | select(.name == "Lint" or .name == "Demo smoke tests" or .name == "Code scanning") | .id')
+          # Filter by the commit HERE, not with the API's head_sha query
+          # parameter: that index is unreliable for runs created seconds
+          # earlier. See update-team-directory.yml and PR #583.
+          for wf in $ids; do
+            gh api "repos/$GH_REPO/actions/workflows/$wf/runs?per_page=30" \
+              --jq '.workflow_runs[] | "\(.head_sha) \(.conclusion) \(.id)"' \
+              | awk -v sha="$HEAD_SHA" '$1 == sha && $2 == "action_required" { print $3 }' \
+              | while read -r id; do
+                  echo "Approving $wf run $id for $HEAD_SHA"
+                  gh api -X POST "repos/$GH_REPO/actions/runs/$id/approve" || exit 1
+                done
+          done
