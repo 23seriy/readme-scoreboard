@@ -14,17 +14,17 @@ First Phase
 
 🏅 Standing (2026): First Phase · 2
 
-📅 Next: vs STJ (Dec 5)
+📅 Next: @ ABE (Dec 20)
 
-📊 2026 Record: 12W - 3L - 1D  (37 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▌░░░░░
+📊 2026 Record: 13W - 3L - 1D  (40 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▊░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 5-1 vs STJ   (Dec 5, 2026)
 ✅ W 3-1 @ DUN   (Dec 2, 2026)
 ❌ L 1-3 @ HOM   (Nov 29, 2026)
 ✅ W 4-1 vs STM   (Nov 21, 2026)
 ✅ W 1-0 vs KIL   (Nov 8, 2026)
-❌ L 0-2 @ FALK  (Nov 1, 2026)
 ```
 
 ## Custom title
@@ -41,17 +41,17 @@ First Phase
 
 🏅 Standing (2026): First Phase · 2
 
-📅 Next: vs STJ (Dec 5)
+📅 Next: @ ABE (Dec 20)
 
-📊 2026 Record: 12W - 3L - 1D  (37 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▌░░░░░
+📊 2026 Record: 13W - 3L - 1D  (40 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▊░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 5-1 vs STJ   (Dec 5, 2026)
 ✅ W 3-1 @ DUN   (Dec 2, 2026)
 ❌ L 1-3 @ HOM   (Nov 29, 2026)
 ✅ W 4-1 vs STM   (Nov 21, 2026)
 ✅ W 1-0 vs KIL   (Nov 8, 2026)
-❌ L 0-2 @ FALK  (Nov 1, 2026)
 ```
 
 ## Compact mode
@@ -67,9 +67,9 @@ First Phase
 
 🏅 Standing (2026): First Phase · 2
 
-📅 Next: vs STJ (Dec 5)
+📅 Next: @ ABE (Dec 20)
 
-📊 2026 Record: 12W - 3L - 1D  (37 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▌░░░░░
+📊 2026 Record: 13W - 3L - 1D  (40 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▊░░░░░
 
 
 

@@ -6,17 +6,17 @@
 AFC · AFC East
 🟢 Season in progress
 
-🏅 Standing: AFC · 1
+🏅 Standing: AFC · 4
 
-📅 Next: @ NE (Dec 6)
+📅 Next: @ GB (Dec 14)
 
-📊 2026 Season: 10W - 1L (90.9%)<br>&nbsp;&nbsp;&nbsp;██████████████████████▋░░
+📊 2026 Season: 10W - 2L (83.3%)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 
 **📅 Recent Games:**
 ```
+❌ L 24-26 @ NE  (Dec 6, 2026)
 ✅ W 13-10 vs KC  (Nov 27, 2026)
 ✅ W 26-9  vs MIA (Nov 22, 2026)
 ✅ W 31-12 @ NYJ (Nov 15, 2026)
 ✅ W 23-6  @ MIN (Nov 10, 2026)
-✅ W 36-10 vs BAL (Nov 1, 2026)
 ```

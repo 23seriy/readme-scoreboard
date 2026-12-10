@@ -8,25 +8,25 @@
 
 🏅 Standing (2026): 2026-27 LALIGA · 2
 
-📅 Next: @ ATH (Dec 6)
+📅 Next: vs OSA (Dec 13)
 
-📊 2026 Record: 12W - 3L - 0D  (36 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████░░░░░
+📊 2026 Record: 12W - 3L - 1D  (37 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▌░░░░░
 
 **📅 Recent Games:**
 ```
+🟡 D 1-1 @ ATH   (Dec 6, 2026)
 ✅ W 4-0 @ RSO   (Dec 2, 2026)
 ❌ L 1-2 vs ALA   (Nov 28, 2026)
 ✅ W 2-1 vs CEL   (Nov 21, 2026)
 ✅ W 3-0 @ VAL   (Nov 7, 2026)
-✅ W 3-0 @ RAC   (Nov 1, 2026)
 ```
 
 <img src="https://a.espncdn.com/i/headshots/soccer/players/full/231388.png" alt="Kylian Mbappé headshot" height="72" align="right" />
 
 **👑 Player Spotlight: Kylian Mbappé**
-15 APP · 14 G · 3 A
+16 APP · 14 G · 3 A
 
 **📅 Last Game:**
 ```
-0 G · 0 A vs RSO (Dec 2, 2026)
+0 G · 0 A vs ATH (Dec 6, 2026)
 ```

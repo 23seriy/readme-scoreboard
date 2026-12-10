@@ -14,17 +14,17 @@ Team: **ARS** · Category: Soccer · Data source: ESPN public API
 
 🏅 Standing (2026): 2026-27 English Premier League · 1
 
-📅 Next: @ TOT (Dec 6)
+📅 Next: vs BOU (Dec 13)
 
-📊 2026 Record: 9W - 1L - 3D  (30 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▏░░░░
+📊 2026 Record: 9W - 1L - 4D  (31 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▋░░░░░
 
 **📅 Recent Games:**
 ```
+🟡 D 1-1 @ TOT   (Dec 6, 2026)
 🟡 D 1-1 @ BRE   (Dec 2, 2026)
 🟡 D 2-2 vs MNC   (Nov 29, 2026)
 🟡 D 2-2 @ NEW   (Nov 21, 2026)
 ✅ W 1-0 vs HUL   (Nov 7, 2026)
-✅ W 1-0 @ LIV   (Nov 1, 2026)
 ```
 
 ## Custom title
@@ -41,17 +41,17 @@ The `title:` input replaces the default heading.
 
 🏅 Standing (2026): 2026-27 English Premier League · 1
 
-📅 Next: @ TOT (Dec 6)
+📅 Next: vs BOU (Dec 13)
 
-📊 2026 Record: 9W - 1L - 3D  (30 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▏░░░░
+📊 2026 Record: 9W - 1L - 4D  (31 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▋░░░░░
 
 **📅 Recent Games:**
 ```
+🟡 D 1-1 @ TOT   (Dec 6, 2026)
 🟡 D 1-1 @ BRE   (Dec 2, 2026)
 🟡 D 2-2 vs MNC   (Nov 29, 2026)
 🟡 D 2-2 @ NEW   (Nov 21, 2026)
 ✅ W 1-0 vs HUL   (Nov 7, 2026)
-✅ W 1-0 @ LIV   (Nov 1, 2026)
 ```
 
 ## Compact mode
@@ -67,9 +67,9 @@ The `compact: true` input drops the logo and recent-game details.
 
 🏅 Standing (2026): 2026-27 English Premier League · 1
 
-📅 Next: @ TOT (Dec 6)
+📅 Next: vs BOU (Dec 13)
 
-📊 2026 Record: 9W - 1L - 3D  (30 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▏░░░░
+📊 2026 Record: 9W - 1L - 4D  (31 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▋░░░░░
 
 
 

@@ -14,17 +14,15 @@ Group A
 
 🏅 Standing (2026): Group A · 1
 
-📅 Next: @ ROS (Dec 7)
-
 📊 2026 Record: 9W - 1L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L 0-2 @ ROS   (Dec 6, 2026)
 ✅ W 1-0 vs GLP   (Nov 29, 2026)
 ✅ W 2-0 vs RIV   (Nov 25, 2026)
 ✅ W 1-0 vs DYJ   (Nov 7, 2026)
 ✅ W 1-0 vs RIV   (Nov 1, 2026)
-✅ W 1-0 @ IND   (Oct 25, 2026)
 ```
 
 ## Custom title
@@ -41,17 +39,15 @@ Group A
 
 🏅 Standing (2026): Group A · 1
 
-📅 Next: @ ROS (Dec 7)
-
 📊 2026 Record: 9W - 1L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L 0-2 @ ROS   (Dec 6, 2026)
 ✅ W 1-0 vs GLP   (Nov 29, 2026)
 ✅ W 2-0 vs RIV   (Nov 25, 2026)
 ✅ W 1-0 vs DYJ   (Nov 7, 2026)
 ✅ W 1-0 vs RIV   (Nov 1, 2026)
-✅ W 1-0 @ IND   (Oct 25, 2026)
 ```
 
 ## Compact mode
@@ -66,8 +62,6 @@ Group A
 🟢 Season in progress
 
 🏅 Standing (2026): Group A · 1
-
-📅 Next: @ ROS (Dec 7)
 
 📊 2026 Record: 9W - 1L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
 

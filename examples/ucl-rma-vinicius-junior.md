@@ -8,25 +8,25 @@ League Phase
 
 🏅 Standing (2026): League Phase · 1
 
-📅 Next: @ ARS (Dec 9)
+📅 Next: vs LAS (Jan 19, 2027)
 
-📊 2026 Record: 5W - 0L - 0D  (15 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████████████
+📊 2026 Record: 6W - 0L - 0D  (18 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████████████
 
 **📅 Recent Games:**
 ```
+✅ W 4-2 @ ARS   (Dec 9, 2026)
 ✅ W 5-1 vs PSV   (Nov 24, 2026)
 ✅ W 3-2 @ AEK   (Nov 4, 2026)
 ✅ W 4-1 vs RBL   (Oct 21, 2026)
 ✅ W 4-3 @ ROMA  (Oct 14, 2026)
-✅ W 2-1 vs INT   (Sep 8, 2026)
 ```
 
 <img src="https://a.espncdn.com/i/headshots/soccer/players/full/252107.png" alt="Vinícius Júnior headshot" height="72" align="right" />
 
 **👑 Player Spotlight: Vinícius Júnior**
-11 APP · 2 G · 3 A
+12 APP · 2 G · 3 A
 
 **📅 Last Game:**
 ```
-1 G · 0 A vs RSO (Dec 2, 2026)
+0 G · 0 A vs ATH (Dec 6, 2026)
 ```
