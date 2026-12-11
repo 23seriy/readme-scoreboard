@@ -14,7 +14,7 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing: Eastern · 2
 
-📅 Next: vs SA (Dec 12)
+📅 Next: vs SA (Dec 11)
 
 📊 2026-2027 Record: 16W - 8L (66.7%)<br>&nbsp;&nbsp;&nbsp;████████████████▋░░░░░░░░
 
@@ -41,7 +41,7 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing: Eastern · 2
 
-📅 Next: vs SA (Dec 12)
+📅 Next: vs SA (Dec 11)
 
 📊 2026-2027 Record: 16W - 8L (66.7%)<br>&nbsp;&nbsp;&nbsp;████████████████▋░░░░░░░░
 
@@ -67,7 +67,7 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing: Eastern · 2
 
-📅 Next: vs SA (Dec 12)
+📅 Next: vs SA (Dec 11)
 
 📊 2026-2027 Record: 16W - 8L (66.7%)<br>&nbsp;&nbsp;&nbsp;████████████████▋░░░░░░░░
 

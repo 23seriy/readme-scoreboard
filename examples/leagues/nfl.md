@@ -14,7 +14,7 @@ AFC · AFC East
 
 🏅 Standing: AFC · 4
 
-📅 Next: @ GB (Dec 14)
+📅 Next: @ GB (Dec 13)
 
 📊 2026 Season: 10W - 2L (83.3%)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 
@@ -41,7 +41,7 @@ AFC · AFC East
 
 🏅 Standing: AFC · 4
 
-📅 Next: @ GB (Dec 14)
+📅 Next: @ GB (Dec 13)
 
 📊 2026 Season: 10W - 2L (83.3%)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 
@@ -67,7 +67,7 @@ AFC · AFC East
 
 🏅 Standing: AFC · 4
 
-📅 Next: @ GB (Dec 14)
+📅 Next: @ GB (Dec 13)
 
 📊 2026 Season: 10W - 2L (83.3%)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 

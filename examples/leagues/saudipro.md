@@ -14,17 +14,17 @@ Saudi Pro League
 
 🏅 Standing (2026): Saudi Pro League · 4
 
-📅 Next: @ ITT (Dec 11)
+📅 Next: vs ETT (Dec 15)
 
-📊 2026 Record: 10W - 4L - 0D  (30 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▊░░░░░░░
+📊 2026 Record: 10W - 4L - 1D  (31 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▌░░░░░░░
 
 **📅 Recent Games:**
 ```
+🟡 D 1-1 @ ITT   (Dec 11, 2026)
 ✅ W 2-1 vs ALF   (Dec 4, 2026)
 ✅ W 3-1 vs TAA   (Nov 28, 2026)
 ✅ W 3-1 vs NSR   (Nov 20, 2026)
 ❌ L 1-6 @ SHA   (Oct 30, 2026)
-✅ W 4-1 vs KHA   (Oct 23, 2026)
 ```
 
 ## Custom title
@@ -41,17 +41,17 @@ Saudi Pro League
 
 🏅 Standing (2026): Saudi Pro League · 4
 
-📅 Next: @ ITT (Dec 11)
+📅 Next: vs ETT (Dec 15)
 
-📊 2026 Record: 10W - 4L - 0D  (30 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▊░░░░░░░
+📊 2026 Record: 10W - 4L - 1D  (31 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▌░░░░░░░
 
 **📅 Recent Games:**
 ```
+🟡 D 1-1 @ ITT   (Dec 11, 2026)
 ✅ W 2-1 vs ALF   (Dec 4, 2026)
 ✅ W 3-1 vs TAA   (Nov 28, 2026)
 ✅ W 3-1 vs NSR   (Nov 20, 2026)
 ❌ L 1-6 @ SHA   (Oct 30, 2026)
-✅ W 4-1 vs KHA   (Oct 23, 2026)
 ```
 
 ## Compact mode
@@ -67,9 +67,9 @@ Saudi Pro League
 
 🏅 Standing (2026): Saudi Pro League · 4
 
-📅 Next: @ ITT (Dec 11)
+📅 Next: vs ETT (Dec 15)
 
-📊 2026 Record: 10W - 4L - 0D  (30 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▊░░░░░░░
+📊 2026 Record: 10W - 4L - 1D  (31 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▌░░░░░░░
 
 
 
