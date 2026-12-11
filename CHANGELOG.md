@@ -12,6 +12,10 @@ that would alter what appears in your README or require editing your workflow.
 
 ### Fixed
 
+- **A `📅 Next:` game was dated in UTC, so a late tip-off could appear a day late.** When an adapter
+  did not supply its own `timeZone`, the next fixture fell back to UTC: a Lakers home game at
+  10 PM ET (2026-12-15T03:00Z) printed as "Dec 15" instead of "Dec 14". It now falls back to the
+  sport's league timezone (`SPORT_TIMEZONES`), the same zone already used for recent results.
 - **Every scheduled run committed to your README, even when no score had changed.** The board ends
   with a `_Last updated: <time>_` line, and that line was part of the "has the README changed?"
   comparison, so it always looked changed. The timestamp is now ignored for that check: the README

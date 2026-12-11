@@ -8,7 +8,7 @@ Western Conference · Pacific Division
 
 🏅 Standing: Western · 3
 
-📅 Next: vs NO (Dec 15)
+📅 Next: vs NO (Dec 14)
 
 📊 2026-2027 Record: 18W - 6L (75.0%)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
 

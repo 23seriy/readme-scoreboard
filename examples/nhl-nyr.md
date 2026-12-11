@@ -8,7 +8,7 @@ Eastern Conference · Metropolitan Division
 
 🏅 Standing (2026-27): Metropolitan · 5
 
-📅 Next: @ DET (Dec 12)
+📅 Next: @ DET (Dec 11)
 
 📊 2025-2026 Record: 15W - 16L (48.4%)<br>&nbsp;&nbsp;&nbsp;████████████░░░░░░░░░░░░░
 
