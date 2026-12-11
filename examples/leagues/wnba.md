@@ -14,7 +14,7 @@ Western Conference
 
 🏅 Standing: Western · 4
 
-📅 Next: vs NY (Jul 17)
+📅 Next: vs NY (Jul 16)
 
 📊 2026 Record: 27W - 17L (61.4%)<br>&nbsp;&nbsp;&nbsp;███████████████▎░░░░░░░░░
 
@@ -41,7 +41,7 @@ Western Conference
 
 🏅 Standing: Western · 4
 
-📅 Next: vs NY (Jul 17)
+📅 Next: vs NY (Jul 16)
 
 📊 2026 Record: 27W - 17L (61.4%)<br>&nbsp;&nbsp;&nbsp;███████████████▎░░░░░░░░░
 
@@ -67,7 +67,7 @@ Western Conference
 
 🏅 Standing: Western · 4
 
-📅 Next: vs NY (Jul 17)
+📅 Next: vs NY (Jul 16)
 
 📊 2026 Record: 27W - 17L (61.4%)<br>&nbsp;&nbsp;&nbsp;███████████████▎░░░░░░░░░
 

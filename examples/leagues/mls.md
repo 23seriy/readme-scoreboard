@@ -10,11 +10,11 @@ Team: **ATL** · Category: Soccer · Data source: ESPN public API
 
 ### 🦅 Atlanta United FC (ATL)
 Eastern Conference
-🟢 Season in progress
+🔴 Off-season · Next season starts February 21, 2027
 
 🏅 Standing (2026): Eastern Conference · 12
 
-📅 Next: vs TOR (Feb 21, 2027)
+📅 Next: vs TOR (Feb 20, 2027)
 
 📊 2026 Record: 9W - 19L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;████████▊░░░░░░░░░░░░░░░░
 
@@ -37,11 +37,11 @@ The `title:` input replaces the default heading.
 
 ### 🦅 Atlanta United FC (ATL)
 Eastern Conference
-🟢 Season in progress
+🔴 Off-season · Next season starts February 21, 2027
 
 🏅 Standing (2026): Eastern Conference · 12
 
-📅 Next: vs TOR (Feb 21, 2027)
+📅 Next: vs TOR (Feb 20, 2027)
 
 📊 2026 Record: 9W - 19L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;████████▊░░░░░░░░░░░░░░░░
 
@@ -63,11 +63,11 @@ The `compact: true` input drops the logo and recent-game details.
 
 ### 🦅 Atlanta United FC (ATL)
 Eastern Conference
-🟢 Season in progress
+🔴 Off-season · Next season starts February 21, 2027
 
 🏅 Standing (2026): Eastern Conference · 12
 
-📅 Next: vs TOR (Feb 21, 2027)
+📅 Next: vs TOR (Feb 20, 2027)
 
 📊 2026 Record: 9W - 19L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;████████▊░░░░░░░░░░░░░░░░
 
