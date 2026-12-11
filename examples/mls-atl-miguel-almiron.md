@@ -4,7 +4,7 @@
 
 ### 🦅 Atlanta United FC (ATL)
 Eastern Conference
-🟢 Season in progress
+🔴 Off-season · Next season starts February 21, 2027
 
 🏅 Standing (2026): Eastern Conference · 12
 
