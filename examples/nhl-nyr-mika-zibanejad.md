@@ -6,7 +6,7 @@
 Eastern Conference · Metropolitan Division
 🟢 Season in progress
 
-🏅 Standing (2026-27): Metropolitan · 4
+🏅 Standing (2026-27): Metropolitan · 5
 
 📅 Next: @ DET (Dec 12)
 
