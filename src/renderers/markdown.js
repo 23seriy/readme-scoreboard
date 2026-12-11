@@ -116,7 +116,7 @@ function seasonStatusLine(sport) {
 // into the season status. The last-five `form` line is intentionally not
 // rendered here: the Recent Games list already shows the W/L/D sequence, so a
 // separate 🔥 Form line is redundant.
-function extraTeamLines(data) {
+function extraTeamLines(data, sport) {
   const lines = [];
   const { standing, nextGame } = data || {};
 
@@ -145,7 +145,7 @@ function extraTeamLines(data) {
     // generated in UTC elsewhere in this file, so a soccer board stays
     // internally consistent.
     const when = nextGame.date
-      ? formatNextGameDate(nextGame.date, nextGame.timeZone || "UTC")
+      ? formatNextGameDate(nextGame.date, nextGame.timeZone || SPORT_TIMEZONES[sport] || "UTC")
       : "next";
     const place = nextGame.isHome !== false ? "vs" : "@";
     lines.push(`📅 Next: ${place} ${nextGame.opponent} (${when})`);
@@ -297,7 +297,7 @@ function renderNba(data, sport = "nba", title, compact = false) {
       : `${team.conference} Conference`
   );
   lines.push(seasonStatusLine(sport));
-  lines.push(...extraTeamLines(data));
+  lines.push(...extraTeamLines(data, sport));
   lines.push("");
 
   const winPct =
@@ -479,7 +479,7 @@ function renderMlb(data, title) {
   lines.push(`### ${emoji} ${team.full_name} (${team.abbreviation})`);
   lines.push(`${team.league} · ${team.division}`);
   lines.push(seasonStatusLine("mlb"));
-  lines.push(...extraTeamLines(data));
+  lines.push(...extraTeamLines(data, "mlb"));
   lines.push("");
 
   const totalGames = record.wins + record.losses;
@@ -620,7 +620,7 @@ function renderNfl(data, sport = "nfl", title, compact = false) {
   // than left dangling.
   lines.push(team.division ? `${team.conference} · ${team.division}` : team.conference);
   lines.push(seasonStatusLine(sport));
-  lines.push(...extraTeamLines(data));
+  lines.push(...extraTeamLines(data, sport));
   lines.push("");
 
   // Some feeds publish only a win count (college football's conference
@@ -674,7 +674,7 @@ function renderNhl(data, sport = "nhl", title, compact = false) {
     ? `${team.conference} Conference · ${team.division} Division`
     : `${team.conference} Conference`);
   lines.push(seasonStatusLine(sport));
-  lines.push(...extraTeamLines(data));
+  lines.push(...extraTeamLines(data, sport));
   lines.push("");
 
   const winPct =
@@ -742,7 +742,7 @@ function renderSoccer(data, sport = "mls", fallbackLabel = "MLS", title, compact
   }
   lines.push(`${confLabel}`);
   lines.push(seasonStatusLine(sport));
-  lines.push(...extraTeamLines(data));
+  lines.push(...extraTeamLines(data, sport));
   lines.push("");
 
   const totalGames = record.wins + record.losses + record.draws;

@@ -181,29 +181,27 @@ describe("renderMlb / formatMlbGameResult", () => {
 
   it("renders the next game date in the sport's timezone, not the viewer's", () => {
     // A fixture is an instant, so an evening kick-off in the Americas falls on
-    // the next UTC day. Palmeiras v Bahia is 2026-10-09T00:30Z: the evening of
-    // October 8 in Brazil. Formatting in the host's zone made the SAME board
-    // print "Oct 9" on a UTC machine and "Oct 8" on a Brazilian one.
+    // the next UTC day. 2026-10-09T00:30Z is the evening of October 8 in New
+    // York, where MLB publishes its schedule. Without a pinned zone the same
+    // board printed "Oct 9" on a UTC machine and "Oct 8" on a US one.
     //
-    // The date is chosen so the assertion holds in EVERY host zone: 00:30Z is
-    // still Oct 9 from UTC eastward (so a Tokyo or UTC runner sees Oct 9 either
-    // way), and the pinned "Oct 9" only fails for a runner behind UTC if the
-    // zone is not pinned. Testing mid-UTC-day instead would go red only on some
-    // machines, which is how the original bug survived.
+    // The instant is chosen so the assertion holds in EVERY host zone: 00:30Z
+    // is still Oct 9 from UTC eastward, so a UTC runner is the one that catches
+    // an unpinned formatDate.
     const data = {
       ...BASE_MLB_DATA,
       recentGames: [],
       nextGame: { date: "2026-10-09T00:30:00Z", opponent: "PAL", isHome: false },
     };
     const output = render("mlb", data);
-    expect(output).toContain("📅 Next: @ PAL (Oct 9)");
+    expect(output).toContain("📅 Next: @ PAL (Oct 8)");
   });
 
   it("does not shift the next game date for a viewer behind UTC", () => {
     // Runs the renderer in a child process with TZ set. Doing it in-process
-    // does nothing: Node caches the timezone at startup. This is the assertion
-    // that actually catches an unpinned formatDate, because only a zone behind
-    // UTC lands on the previous calendar day.
+    // does nothing: Node caches the timezone at startup. 03:30Z is Oct 8 in New
+    // York but Oct 9 in Sao Paulo, so only an unpinned formatDate — which used
+    // the host zone — lands on Oct 9.
     const { execFileSync } = require("child_process");
     // The module path is injected so the child resolves the same copy under
     // test. Written with string concatenation rather than a template because
@@ -217,14 +215,33 @@ describe("renderMlb / formatMlbGameResult", () => {
       "  emoji: '\\u26be',",
       "  logoUrl: 'https://example.com/logo.png',",
       "  standing: null,",
-      "  nextGame: { date: '2026-10-09T00:30:00Z', opponent: 'PAL', isHome: false },",
+      "  nextGame: { date: '2026-10-09T03:30:00Z', opponent: 'PAL', isHome: false },",
       "}));",
     ].join("\n");
     const output = execFileSync(process.execPath, ["-e", script], {
       env: { ...process.env, TZ: "America/Sao_Paulo" },
       encoding: "utf8",
     });
-    expect(output).toContain("📅 Next: @ PAL (Oct 9)");
+    expect(output).toContain("📅 Next: @ PAL (Oct 8)");
+  });
+
+  it("renders an NBA next game on the date fans see, not the UTC day", () => {
+    // ESPN reports the Lakers' 10 PM ET home game as 2026-12-15T03:00Z. The
+    // board said "Dec 15" because the next game had no zone of its own, even
+    // though SPORT_TIMEZONES already knows NBA games are dated in New York.
+    jest.useFakeTimers();
+    jest.setSystemTime(new Date("2026-12-01T12:00:00Z"));
+    try {
+      const output = render("nba", {
+        ...BASE_NBA_DATA,
+        recentGames: [],
+        nextGame: { date: "2026-12-15T03:00:00Z", opponent: "NO", isHome: true },
+      });
+      expect(output).toContain("📅 Next: vs NO (Dec 14)");
+      expect(output).not.toContain("Dec 15");
+    } finally {
+      jest.useRealTimers();
+    }
   });
 
   it("honours an explicit timeZone on the next game", () => {
