@@ -12,19 +12,19 @@ Team: **BOS** · Category: Hockey · Data source: official league API
 Eastern Conference · Atlantic Division
 🟢 Season in progress
 
-🏅 Standing (2026-27): Atlantic · 4
+🏅 Standing (2026-27): Atlantic · 5
 
-📅 Next: vs NJD (Dec 12)
+📅 Next: @ CAR (Dec 13)
 
-📊 2025-2026 Record: 18W - 12L (60.0%)<br>&nbsp;&nbsp;&nbsp;███████████████░░░░░░░░░░
+📊 2025-2026 Record: 18W - 13L (58.1%)<br>&nbsp;&nbsp;&nbsp;██████████████▌░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L   3-5   vs NJD (Dec 12, 2026)
 ✅ W   5-1   @ TBL (Dec 10, 2026)
 ❌ L   3-7   @ FLA (Dec 8, 2026)
 ✅ W   6-3   vs DET (Dec 5, 2026)
 ❌ L   3-6   vs COL (Dec 1, 2026)
-✅ W   4-3   vs VAN (Nov 29, 2026)
 ```
 
 ## Custom title
@@ -39,19 +39,19 @@ The `title:` input replaces the default heading.
 Eastern Conference · Atlantic Division
 🟢 Season in progress
 
-🏅 Standing (2026-27): Atlantic · 4
+🏅 Standing (2026-27): Atlantic · 5
 
-📅 Next: vs NJD (Dec 12)
+📅 Next: @ CAR (Dec 13)
 
-📊 2025-2026 Record: 18W - 12L (60.0%)<br>&nbsp;&nbsp;&nbsp;███████████████░░░░░░░░░░
+📊 2025-2026 Record: 18W - 13L (58.1%)<br>&nbsp;&nbsp;&nbsp;██████████████▌░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L   3-5   vs NJD (Dec 12, 2026)
 ✅ W   5-1   @ TBL (Dec 10, 2026)
 ❌ L   3-7   @ FLA (Dec 8, 2026)
 ✅ W   6-3   vs DET (Dec 5, 2026)
 ❌ L   3-6   vs COL (Dec 1, 2026)
-✅ W   4-3   vs VAN (Nov 29, 2026)
 ```
 
 ## Compact mode
@@ -65,11 +65,11 @@ The `compact: true` input drops the logo and recent-game details.
 Eastern Conference · Atlantic Division
 🟢 Season in progress
 
-🏅 Standing (2026-27): Atlantic · 4
+🏅 Standing (2026-27): Atlantic · 5
 
-📅 Next: vs NJD (Dec 12)
+📅 Next: @ CAR (Dec 13)
 
-📊 2025-2026 Record: 18W - 12L (60.0%)<br>&nbsp;&nbsp;&nbsp;███████████████░░░░░░░░░░
+📊 2025-2026 Record: 18W - 13L (58.1%)<br>&nbsp;&nbsp;&nbsp;██████████████▌░░░░░░░░░░
 
 
 

@@ -10,15 +10,15 @@ Team: **VIE** · Category: Soccer · Data source: ESPN public API
 Austrian Bundesliga
 🟢 Season in progress
 
-📅 Next: vs SJR (Dec 12)
+📅 Next: @ HAR (Jan 23, 2027)
 
 **📅 Recent Games:**
 ```
+✅ W 4-0 vs SJR   (Dec 12, 2026)
 ❌ L 0-1 vs LAS   (Dec 5, 2026)
 ✅ W 3-2 @ ALU   (Nov 28, 2026)
 ✅ W 3-0 @ GRA   (Nov 21, 2026)
 ✅ W 6-0 vs WOL   (Nov 6, 2026)
-✅ W 2-0 @ VIE   (Nov 1, 2026)
 ```
 
 ## Custom title
@@ -31,15 +31,15 @@ The `title:` input replaces the default heading.
 Austrian Bundesliga
 🟢 Season in progress
 
-📅 Next: vs SJR (Dec 12)
+📅 Next: @ HAR (Jan 23, 2027)
 
 **📅 Recent Games:**
 ```
+✅ W 4-0 vs SJR   (Dec 12, 2026)
 ❌ L 0-1 vs LAS   (Dec 5, 2026)
 ✅ W 3-2 @ ALU   (Nov 28, 2026)
 ✅ W 3-0 @ GRA   (Nov 21, 2026)
 ✅ W 6-0 vs WOL   (Nov 6, 2026)
-✅ W 2-0 @ VIE   (Nov 1, 2026)
 ```
 
 ## Compact mode
@@ -52,7 +52,7 @@ The `compact: true` input drops the logo and recent-game details.
 Austrian Bundesliga
 🟢 Season in progress
 
-📅 Next: vs SJR (Dec 12)
+📅 Next: @ HAR (Jan 23, 2027)
 
 
 
