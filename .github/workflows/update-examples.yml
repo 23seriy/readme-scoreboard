@@ -85,6 +85,16 @@ jobs:
           # that disagree with the README.
           if git diff --quiet -- examples ':!examples/leagues' README.md; then
             echo "Example boards and the README preview are already current"
+            # An earlier run's refresh PR can be stranded: once `main` moves it
+            # is `BEHIND`, and the strict ruleset then blocks auto-merge. This
+            # early exit used to skip the branch entirely, so nothing ever
+            # re-based it and the PR sat open until the data changed again.
+            # Refresh the open PR instead of abandoning it. See PR #663.
+            pr_state=$(gh pr view automation/example-boards --json state --jq .state 2>/dev/null || true)
+            if [ "$pr_state" = "OPEN" ]; then
+              gh pr update-branch automation/example-boards || true
+              gh pr merge automation/example-boards --squash --auto || true
+            fi
             exit 0
           fi
           : "${GITHUB_OUTPUT:?}"

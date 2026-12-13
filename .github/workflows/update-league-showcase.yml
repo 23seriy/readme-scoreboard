@@ -59,6 +59,14 @@ jobs:
           fi
           if git diff --quiet -- examples/leagues; then
             echo "League showcase is already current"
+            # See update-examples.yml: a stranded PR is BEHIND and can never
+            # auto-merge under the strict ruleset, and this early exit used to
+            # skip the branch that would have fixed it.
+            pr_state=$(gh pr view automation/league-showcase --json state --jq .state 2>/dev/null || true)
+            if [ "$pr_state" = "OPEN" ]; then
+              gh pr update-branch automation/league-showcase || true
+              gh pr merge automation/league-showcase --squash --auto || true
+            fi
             exit 0
           fi
           git config user.name "github-actions[bot]"

@@ -30,9 +30,19 @@ jobs:
       - run: node scripts/update-season-status.js --strict
       - name: Publish season status branch
         id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet -- README.md; then
             echo "Season status is already current"
+            # See update-examples.yml: a stranded PR is BEHIND and can never
+            # auto-merge under the strict ruleset, and this early exit used to
+            # skip the branch that would have fixed it.
+            pr_state=$(gh pr view automation/season-status --json state --jq .state 2>/dev/null || true)
+            if [ "$pr_state" = "OPEN" ]; then
+              gh pr update-branch automation/season-status || true
+              gh pr merge automation/season-status --squash --auto || true
+            fi
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
