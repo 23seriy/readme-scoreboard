@@ -59,6 +59,15 @@ jobs:
           # one click and then merged unattended.
           if git diff --quiet -- team-directory.json TEAM_DIRECTORY.md player-directory.json PLAYER_DIRECTORY.md LEAGUE_WORKFLOW_EXAMPLES.md; then
             echo "Team and player directories are already current"
+            # See update-examples.yml: a stranded PR is BEHIND and can never
+            # auto-merge under the strict ruleset, and this early exit used to
+            # skip the branch that would have fixed it. That is how #663 sat
+            # open: main had moved on and nothing re-based the branch.
+            pr_state=$(gh pr view automation/team-directory --json state --jq .state 2>/dev/null || true)
+            if [ "$pr_state" = "OPEN" ]; then
+              gh pr update-branch automation/team-directory || true
+              gh pr merge automation/team-directory --squash --auto || true
+            fi
             exit 0
           fi
           git config user.name "github-actions[bot]"
