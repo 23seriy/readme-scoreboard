@@ -22,9 +22,9 @@ Big East Conference Conference
 <img src="https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5174491.png" alt="KK Arnold headshot" height="72" align="right" />
 
 **🏀 Player Spotlight: KK Arnold**
-7.2 PPG · 2.8 RPG · 5.3 APG
+6.7 PPG · 2.9 RPG · 5.1 APG
 
 **📅 Last Game:**
 ```
-14 PTS · 2 REB · 5 AST · 39 MIN vs Notre Dame Fighting Irish (Dec 9, 2026)
+4 PTS · 3 REB · 4 AST · 29 MIN vs Tennessee Lady Volunteers (Dec 12, 2026)
 ```

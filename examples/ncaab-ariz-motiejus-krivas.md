@@ -22,9 +22,9 @@ Big 12 Conference Conference
 <img src="https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174954.png" alt="Motiejus Krivas headshot" height="72" align="right" />
 
 **🐻 Player Spotlight: Motiejus Krivas**
-21.7 PPG · 9.7 RPG · 2.1 APG
+22.3 PPG · 9.8 RPG · 3.1 APG
 
 **📅 Last Game:**
 ```
-12 PTS · 10 REB · 3 AST · 31 MIN vs St. John's Red Storm (Dec 5, 2026)
+26 PTS · 10 REB · 10 AST · 27 MIN vs Tennessee Tech Golden Eagles (Dec 12, 2026)
 ```
