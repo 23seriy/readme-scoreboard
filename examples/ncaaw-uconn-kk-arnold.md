@@ -26,5 +26,5 @@ Big East Conference Conference
 
 **📅 Last Game:**
 ```
-14 PTS · 2 REB · 5 AST · 39 MIN vs Notre Dame Fighting Irish (Dec 9, 2026)
+4 PTS · 3 REB · 4 AST · 29 MIN vs Tennessee Lady Volunteers (Dec 12, 2026)
 ```
