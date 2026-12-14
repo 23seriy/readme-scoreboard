@@ -1,6 +1,6 @@
 {
   "generatedFrom": "src/config/leagues.js",
-  "generatedAt": "2026-12-13T20:37:50.294Z",
+  "generatedAt": "2026-12-14T23:54:52.449Z",
   "teams": [
     {
       "league": "nba",
@@ -2241,6 +2241,13 @@
       "abbreviation": "WSH",
       "name": "Washington Mystics",
       "id": 16
+    },
+    {
+      "league": "wnba",
+      "leagueName": "WNBA",
+      "abbreviation": "HOU",
+      "name": "Houston Comets",
+      "id": 4
     },
     {
       "league": "ligamx",
