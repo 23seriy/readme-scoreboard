@@ -8,15 +8,15 @@ AFC · AFC East
 
 🏅 Standing: AFC · 4
 
-📅 Next: @ GB (Dec 13)
+📅 Next: vs CHI (Dec 19)
 
-📊 2026 Season: 10W - 2L (83.3%)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
+📊 2026 Season: 11W - 2L (84.6%)<br>&nbsp;&nbsp;&nbsp;█████████████████████▏░░░
 
 **📅 Recent Games:**
 ```
+✅ W 40-37 @ GB  (Dec 14, 2026)
 ❌ L 24-26 @ NE  (Dec 6, 2026)
 ✅ W 13-10 vs KC  (Nov 27, 2026)
 ✅ W 26-9  vs MIA (Nov 22, 2026)
 ✅ W 31-12 @ NYJ (Nov 15, 2026)
-✅ W 23-6  @ MIN (Nov 10, 2026)
 ```
