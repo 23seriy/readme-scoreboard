@@ -14,17 +14,17 @@ French Ligue 1 2026-27
 
 🏅 Standing (2026): French Ligue 1 2026-27 · 5
 
-📅 Next: @ REN (Dec 13)
+📅 Next: vs NICE (Jan 2, 2027)
 
-📊 2026 Record: 6W - 2L - 5D  (23 pts)<br>&nbsp;&nbsp;&nbsp;████████████████▎░░░░░░░░
+📊 2026 Record: 6W - 3L - 5D  (23 pts)<br>&nbsp;&nbsp;&nbsp;███████████████▏░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L 2-4 @ REN   (Dec 13, 2026)
 ✅ W 2-1 vs ANG   (Dec 5, 2026)
 ✅ W 3-1 @ LYON  (Nov 29, 2026)
 🟡 D 1-1 vs AUX   (Nov 21, 2026)
 🟡 D 1-1 @ MNS   (Nov 8, 2026)
-❌ L 1-3 @ PAR   (Nov 1, 2026)
 ```
 
 ## Custom title
@@ -41,17 +41,17 @@ French Ligue 1 2026-27
 
 🏅 Standing (2026): French Ligue 1 2026-27 · 5
 
-📅 Next: @ REN (Dec 13)
+📅 Next: vs NICE (Jan 2, 2027)
 
-📊 2026 Record: 6W - 2L - 5D  (23 pts)<br>&nbsp;&nbsp;&nbsp;████████████████▎░░░░░░░░
+📊 2026 Record: 6W - 3L - 5D  (23 pts)<br>&nbsp;&nbsp;&nbsp;███████████████▏░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L 2-4 @ REN   (Dec 13, 2026)
 ✅ W 2-1 vs ANG   (Dec 5, 2026)
 ✅ W 3-1 @ LYON  (Nov 29, 2026)
 🟡 D 1-1 vs AUX   (Nov 21, 2026)
 🟡 D 1-1 @ MNS   (Nov 8, 2026)
-❌ L 1-3 @ PAR   (Nov 1, 2026)
 ```
 
 ## Compact mode
@@ -67,9 +67,9 @@ French Ligue 1 2026-27
 
 🏅 Standing (2026): French Ligue 1 2026-27 · 5
 
-📅 Next: @ REN (Dec 13)
+📅 Next: vs NICE (Jan 2, 2027)
 
-📊 2026 Record: 6W - 2L - 5D  (23 pts)<br>&nbsp;&nbsp;&nbsp;████████████████▎░░░░░░░░
+📊 2026 Record: 6W - 3L - 5D  (23 pts)<br>&nbsp;&nbsp;&nbsp;███████████████▏░░░░░░░░░
 
 
 

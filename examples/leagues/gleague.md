@@ -16,7 +16,7 @@ South Division Conference
 
 📅 Next: @ GRD (Dec 27)
 
-📊 2026-2027 Record: 9W - 2L (81.8%)<br>&nbsp;&nbsp;&nbsp;████████████████████▍░░░░
+📊 2026-2027 Record: 10W - 2L (83.3%)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 
 📅 No recent games found
 
@@ -36,7 +36,7 @@ South Division Conference
 
 📅 Next: @ GRD (Dec 27)
 
-📊 2026-2027 Record: 9W - 2L (81.8%)<br>&nbsp;&nbsp;&nbsp;████████████████████▍░░░░
+📊 2026-2027 Record: 10W - 2L (83.3%)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 
 📅 No recent games found
 
@@ -55,7 +55,7 @@ South Division Conference
 
 📅 Next: @ GRD (Dec 27)
 
-📊 2026-2027 Record: 9W - 2L (81.8%)<br>&nbsp;&nbsp;&nbsp;████████████████████▍░░░░
+📊 2026-2027 Record: 10W - 2L (83.3%)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 
 📅 No recent games found
 
