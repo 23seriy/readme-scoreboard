@@ -28,10 +28,15 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     # Drafts are not mergeable yet, and a fork's PR is never armed: the person
-    # who opened it cannot be assumed to have merge rights here.
+    # who opened it cannot be assumed to have merge rights here. Bot PRs are
+    # excluded at the job level (not just in the step): on a github-actions[bot]
+    # PR this run would be parked at `action_required` by the first-time
+    # contributor policy and hang around as an unapproved check suite. The
+    # refresh workflows arm their own PRs.
     if: >-
       github.event.pull_request.draft == false &&
-      github.event.pull_request.head.repo.full_name == github.repository
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.type != 'Bot'
     steps:
       - name: Enable auto-merge
         env:

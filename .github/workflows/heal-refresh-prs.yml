@@ -1,0 +1,106 @@
+name: Heal refresh pull requests
+
+# A refresh pull request goes `BEHIND` the moment anything else lands on `main`.
+# The ruleset sets `strict_required_status_checks_policy`, so auto-merge cannot
+# land it until the branch is updated — and the refresh workflows only re-base
+# their own branch when they next run. For the once-a-day jobs that can be most
+# of a day (and GitHub delays those crons further), so a stranded PR sits open
+# with green checks (#672 and #663 did exactly this). This workflow keeps every
+# open automation PR up to date, re-arms auto-merge and approves its parked
+# check runs, so it lands without a human click.
+#
+# Event-driven via `workflow_run` so it reacts immediately after a refresh run
+# (whichever workflow moved `main`), with a short schedule as a backstop.
+
+on:
+  schedule:
+    - cron: "*/20 * * * *"
+  workflow_run:
+    workflows:
+      - Update example boards
+      - Update league showcase
+      - Update team directory
+      - Update season status
+    types: [completed]
+  workflow_dispatch:
+
+concurrency:
+  group: heal-refresh-prs
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  heal:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion != 'cancelled'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Update stranded automation PRs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          : "${RUNNER_TEMP:?}"
+          shas="$RUNNER_TEMP/heal-shas"
+          : > "$shas"
+
+          for branch in automation/example-boards automation/league-showcase automation/team-directory automation/season-status; do
+            state=$(gh pr view "$branch" --repo "$GH_REPO" --json state --jq .state 2>/dev/null || true)
+            if [ "$state" != "OPEN" ]; then
+              continue
+            fi
+            # Only github-actions[bot]'s generated branches. A human PR is never
+            # touched, and is never approved on their behalf.
+            is_bot=$(gh pr view "$branch" --repo "$GH_REPO" --json author --jq .author.is_bot 2>/dev/null || true)
+            if [ "$is_bot" != "true" ]; then
+              echo "$branch: not a bot PR, skipping"
+              continue
+            fi
+
+            merge_state=$(gh pr view "$branch" --repo "$GH_REPO" --json mergeStateStatus --jq .mergeStateStatus 2>/dev/null || true)
+            if [ "$merge_state" = "BEHIND" ]; then
+              echo "$branch: BEHIND, updating"
+              gh pr update-branch "$branch" --repo "$GH_REPO" \
+                || echo "::warning::Could not update $branch"
+            fi
+
+            # Re-arm in case auto-merge was dropped when the branch moved.
+            gh pr merge "$branch" --repo "$GH_REPO" --squash --auto \
+              || echo "::warning::Auto-merge could not be enabled for $branch"
+
+            gh pr view "$branch" --repo "$GH_REPO" --json headRefOid --jq .headRefOid >> "$shas"
+          done
+
+          if [ ! -s "$shas" ]; then
+            exit 0
+          fi
+
+          # `gh pr update-branch` pushes with GITHUB_TOKEN, so the resulting
+          # runs on a github-actions[bot] PR are parked at `action_required` —
+          # exactly like the refresh workflows' own pushes. Approve them, or the
+          # required checks never run and auto-merge stalls. The runs are
+          # created asynchronously, so poll a few passes.
+          ids=$(gh api "repos/$GH_REPO/actions/workflows?per_page=100" \
+            --jq '.workflows[] | select(.name == "Lint" or .name == "Demo smoke tests" or .name == "Code scanning" or .name == "Auto-merge") | .id') || true
+          for _pass in 1 2 3; do
+            sleep 20
+            while read -r sha; do
+              [ -n "$sha" ] || continue
+              for wf in $ids; do
+                gh api "repos/$GH_REPO/actions/workflows/$wf/runs?per_page=30" \
+                  --jq '.workflow_runs[] | "\(.head_sha) \(.conclusion) \(.id)"' \
+                  | awk -v sha="$sha" '$1 == sha && $2 == "action_required" { print $3 }' \
+                  | while read -r id; do
+                      echo "Approving $wf run $id for $sha"
+                      gh api -X POST "repos/$GH_REPO/actions/runs/$id/approve" || true
+                    done
+              done
+            done < "$shas"
+          done

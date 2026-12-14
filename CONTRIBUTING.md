@@ -113,7 +113,9 @@ SPORT=nba TEAM=BOS node src/index.js --demo
 Pull requests opened from a branch in this repository arm auto-merge automatically (see
 `.github/workflows/auto-merge.yml`). Drafts, bot refreshes and fork PRs are left alone. Auto-merge
 still waits for the `main` ruleset's required checks — `lint`, `demo` and `CodeQL` — so a green PR
-lands without a manual click, while a red one stays open.
+lands without a manual click, while a red one stays open. Bot refresh PRs that fall `BEHIND` `main`
+are kept up to date, re-armed and approved by `.github/workflows/heal-refresh-prs.yml`, so they also
+land unattended.
 
 ## Quality Gates
 
