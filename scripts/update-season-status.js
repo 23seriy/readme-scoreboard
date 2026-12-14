@@ -174,17 +174,27 @@ function seasonRelativeStart(override, seasonStart, seasonEnd, now = new Date())
   return override.replace(/^\d{4}/, String(seasonYear));
 }
 
-function normalizeSeasonWindow(name, season, now = new Date()) {
+// The dated fallback is the season actually being played while `now` falls
+// inside it and ESPN has either rolled forward to the next season or back to
+// the ended one. Returning it from its own helper lets the season-date
+// validator ask whether that branch was taken, instead of inferring it from
+// dates that can coincide with an override's.
+function retainedFallbackWindow(name, season, now = new Date()) {
   const fallback = FALLBACK_WINDOWS[name];
-  if (fallback) {
-    const fallbackStart = new Date(fallback[0]);
-    const fallbackEnd = new Date(fallback[1]);
-    const apiStart = new Date(season.startDate);
-    const apiEnd = new Date(season.endDate);
-    if (now >= fallbackStart && now <= fallbackEnd && (apiStart > now || apiEnd < now)) {
-      return { startDate: fallback[0], endDate: fallback[1] };
-    }
+  if (!fallback) return null;
+  const fallbackStart = new Date(fallback[0]);
+  const fallbackEnd = new Date(fallback[1]);
+  const apiStart = new Date(season.startDate);
+  const apiEnd = new Date(season.endDate);
+  if (now >= fallbackStart && now <= fallbackEnd && (apiStart > now || apiEnd < now)) {
+    return { startDate: fallback[0], endDate: fallback[1] };
   }
+  return null;
+}
+
+function normalizeSeasonWindow(name, season, now = new Date()) {
+  const fallback = retainedFallbackWindow(name, season, now);
+  if (fallback) return fallback;
 
   const override = SEASON_START_OVERRIDES[name];
   const startDate = override
@@ -234,6 +244,7 @@ module.exports = {
   fetchSeason,
   formatSeasonCell,
   normalizeSeasonWindow,
+  retainedFallbackWindow,
   updateSupportedSportsTable,
   updateLeagueList,
   SEASON_START_OVERRIDES,

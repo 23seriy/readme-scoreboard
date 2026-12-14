@@ -1,6 +1,6 @@
 const { LEAGUES } = require("../src/config/leagues");
 const { get: httpGet } = require("../src/http");
-const { fetchSeason, normalizeSeasonWindow } = require("./update-season-status");
+const { fetchSeason, normalizeSeasonWindow, retainedFallbackWindow } = require("./update-season-status");
 
 function isoDate(value) {
   return new Date(value).toISOString().slice(0, 10);
@@ -26,7 +26,13 @@ function validateSeasonWindow(name, season, now = new Date()) {
   // opener's kick-off (2026-02-21T08:00Z) while the registry stores the day
   // (2026-02-21T00:00Z), so 13 leagues were reported as "before API season
   // start 2026-02-21" while quoting that same date on both sides.
-  if (isoDate(normalizedStart) < isoDate(apiStart)) {
+  //
+  // A retained fallback is exempt: the registry intentionally keeps the current
+  // season while ESPN has rolled to the next one (UFC on 2026-12-14 reported a
+  // 2027 season while the 2026 fallback still covered today). Ask whether the
+  // normalizer took that branch rather than matching its dates, which an
+  // override can reproduce.
+  if (!retainedFallbackWindow(name, season, now) && isoDate(normalizedStart) < isoDate(apiStart)) {
     failures.push(`${name}: normalized start ${isoDate(normalizedStart)} is before API season start ${isoDate(apiStart)}`);
   }
   if (now <= apiEnd && normalizedStart > apiEnd) {

@@ -54,6 +54,27 @@ describe("daily season-date verification", () => {
     }, new Date("2026-08-20T00:00:00Z"))).toEqual([]);
   });
 
+  it("accepts the retained fallback season when ESPN has rolled to the next one", () => {
+    // UFC's feed started reporting the 2027 season on 2026-12-14 while the
+    // registry fallback still covered the 2026 season. normalizeSeasonWindow
+    // intentionally keeps that fallback window (the same behaviour the
+    // Champions League rollover relies on), so its start is earlier than the
+    // future API season by design — not an override that drifted.
+    expect(validateSeasonWindow("UFC", {
+      startDate: "2027-01-01T08:00:00Z",
+      endDate: "2027-12-31T08:00:00Z",
+    }, new Date("2026-12-14T12:00:00Z"))).toEqual([]);
+  });
+
+  it("still reports an earlier override after the fallback window has passed", () => {
+    // Same earlier-than-API shape, but `now` is past the fallback window so it
+    // is not retained and the mismatch is a real override mistake.
+    expect(validateSeasonWindow("La Liga", {
+      startDate: "2027-08-20T00:00:00Z",
+      endDate: "2028-06-01T23:59:59Z",
+    }, new Date("2027-08-10T00:00:00Z"))).toEqual(["La Liga: normalized start 2027-08-15 is before API season start 2027-08-20"]);
+  });
+
   it("checks every registered league and collects request failures", async () => {
     const request = jest.fn(async (url) => {
       if (url.includes("soccer/esp.1")) throw new Error("upstream unavailable");
