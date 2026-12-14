@@ -402,6 +402,7 @@ Generated from the adapter registries. Use the abbreviation in the `team` input.
 | Connecticut Sun | `CON` | 18 |
 | Dallas Wings | `DAL` | 3 |
 | Golden State Valkyries | `GS` | 129689 |
+| Houston Comets | `HOU` | 4 |
 | Indiana Fever | `IND` | 5 |
 | Los Angeles Sparks | `LA` | 6 |
 | Las Vegas Aces | `LV` | 17 |
