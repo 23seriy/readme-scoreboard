@@ -481,7 +481,7 @@ For copy-ready workflow steps, see [league workflow examples](LEAGUE_WORKFLOW_EX
 
 For team setup, use the generated [team directory](TEAM_DIRECTORY.md) or its machine-readable counterpart [`team-directory.json`](team-directory.json) to look up a league, abbreviation, full name, and ID. For individual athletes, use the [player directory](PLAYER_DIRECTORY.md) or [`player-directory.json`](player-directory.json). A daily workflow keeps these files current.
 
-The **Season** column is refreshed daily by [`.github/workflows/update-season-status.yml`](.github/workflows/update-season-status.yml). It uses the league API's season window when available and falls back to the last known window during a temporary API outage. A separate [daily season-date verification workflow](.github/workflows/check-season-dates.yml) checks that normalized opening dates remain valid as leagues roll into new seasons; it reports drift without changing the README automatically.
+The **Season** column is refreshed four times a day by [`.github/workflows/update-season-status.yml`](.github/workflows/update-season-status.yml). It uses the league API's season window when available and falls back to the last known window during a temporary API outage. A separate [daily season-date verification workflow](.github/workflows/check-season-dates.yml) checks that normalized opening dates remain valid as leagues roll into new seasons; it reports drift without changing the README automatically.
 
 <!-- supported-sports:start -->
 | Sport | League | Key | Season | Endpoint |
