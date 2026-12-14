@@ -218,6 +218,11 @@ describe("README maintenance workflow coordination", () => {
     // than a stale one.
     const boards = slots.filter((slot) => slot.file.endsWith("update-examples.yml"));
     expect(boards.length).toBeGreaterThanOrEqual(6);
+
+    // Season status refreshes more than once a day too, so a season rolling
+    // over is reflected the same day.
+    const seasonStatus = slots.filter((slot) => slot.file.endsWith("update-season-status.yml"));
+    expect(seasonStatus.length).toBeGreaterThanOrEqual(4);
   });
 
   it("approves the refresh PR's parked runs so auto-merge can fire", () => {

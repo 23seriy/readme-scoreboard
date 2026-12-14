@@ -2,7 +2,17 @@ name: Update season status
 
 on:
   schedule:
+    # Four times a day, six hours apart. The season window only moves at a
+    # league's opener or finale, but a stale "In progress" row reads as wrong
+    # and the workflow exits early when the README is already current. Each
+    # slot stays at least 20 minutes clear of the other refresh crons (example
+    # boards 01:20/05:20/09:20/13:20/16:40/20:20, team directory 06:00, showcase
+    # 06:40): two refreshes landing together leave the second PR `BEHIND` under
+    # the strict ruleset (#535).
     - cron: "17 4 * * *"
+    - cron: "17 10 * * *"
+    - cron: "17 16 * * *"
+    - cron: "17 22 * * *"
   workflow_dispatch:
 
 concurrency:
