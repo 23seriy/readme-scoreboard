@@ -14,17 +14,17 @@ Pro League
 
 🏅 Standing (2026): Pro League · 5
 
-📅 Next: vs CHA (Dec 13)
+📅 Next: @ STL (Dec 20)
 
-📊 2026 Record: 8W - 3L - 2D  (26 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▎░░░░░░░
+📊 2026 Record: 9W - 3L - 2D  (29 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▊░░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 3-0 vs CHA   (Dec 13, 2026)
 ✅ W 1-0 @ ANT   (Nov 29, 2026)
 ✅ W 1-0 vs OHL   (Nov 22, 2026)
 🟡 D 1-1 @ BRU   (Nov 8, 2026)
 ✅ W 4-1 vs KVCW  (Oct 31, 2026)
-❌ L 0-4 @ GENT  (Oct 25, 2026)
 ```
 
 ## Custom title
@@ -41,17 +41,17 @@ Pro League
 
 🏅 Standing (2026): Pro League · 5
 
-📅 Next: vs CHA (Dec 13)
+📅 Next: @ STL (Dec 20)
 
-📊 2026 Record: 8W - 3L - 2D  (26 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▎░░░░░░░
+📊 2026 Record: 9W - 3L - 2D  (29 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▊░░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 3-0 vs CHA   (Dec 13, 2026)
 ✅ W 1-0 @ ANT   (Nov 29, 2026)
 ✅ W 1-0 vs OHL   (Nov 22, 2026)
 🟡 D 1-1 @ BRU   (Nov 8, 2026)
 ✅ W 4-1 vs KVCW  (Oct 31, 2026)
-❌ L 0-4 @ GENT  (Oct 25, 2026)
 ```
 
 ## Compact mode
@@ -67,9 +67,9 @@ Pro League
 
 🏅 Standing (2026): Pro League · 5
 
-📅 Next: vs CHA (Dec 13)
+📅 Next: @ STL (Dec 20)
 
-📊 2026 Record: 8W - 3L - 2D  (26 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▎░░░░░░░
+📊 2026 Record: 9W - 3L - 2D  (29 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▊░░░░░░░
 
 
 

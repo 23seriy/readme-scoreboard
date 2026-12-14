@@ -12,19 +12,19 @@ Team: **B04** · Category: Soccer · Data source: ESPN public API
 2026-27 German Bundesliga
 🟢 Season in progress
 
-🏅 Standing (2026): 2026-27 German Bundesliga · 3
+🏅 Standing (2026): 2026-27 German Bundesliga · 2
 
-📅 Next: @ SVW (Dec 13)
+📅 Next: vs SGE (Dec 19)
 
-📊 2026 Record: 8W - 3L - 1D  (25 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▋░░░░░░░
+📊 2026 Record: 9W - 3L - 1D  (28 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▎░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 3-0 @ SVW   (Dec 13, 2026)
 ✅ W 3-1 vs BMG   (Dec 5, 2026)
 ✅ W 2-1 @ DOR   (Nov 29, 2026)
 ✅ W 4-0 vs SCP   (Nov 21, 2026)
 ✅ W 2-1 @ KOE   (Nov 8, 2026)
-❌ L 2-4 vs VFB   (Oct 31, 2026)
 ```
 
 ## Custom title
@@ -39,19 +39,19 @@ The `title:` input replaces the default heading.
 2026-27 German Bundesliga
 🟢 Season in progress
 
-🏅 Standing (2026): 2026-27 German Bundesliga · 3
+🏅 Standing (2026): 2026-27 German Bundesliga · 2
 
-📅 Next: @ SVW (Dec 13)
+📅 Next: vs SGE (Dec 19)
 
-📊 2026 Record: 8W - 3L - 1D  (25 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▋░░░░░░░
+📊 2026 Record: 9W - 3L - 1D  (28 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▎░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 3-0 @ SVW   (Dec 13, 2026)
 ✅ W 3-1 vs BMG   (Dec 5, 2026)
 ✅ W 2-1 @ DOR   (Nov 29, 2026)
 ✅ W 4-0 vs SCP   (Nov 21, 2026)
 ✅ W 2-1 @ KOE   (Nov 8, 2026)
-❌ L 2-4 vs VFB   (Oct 31, 2026)
 ```
 
 ## Compact mode
@@ -65,11 +65,11 @@ The `compact: true` input drops the logo and recent-game details.
 2026-27 German Bundesliga
 🟢 Season in progress
 
-🏅 Standing (2026): 2026-27 German Bundesliga · 3
+🏅 Standing (2026): 2026-27 German Bundesliga · 2
 
-📅 Next: @ SVW (Dec 13)
+📅 Next: vs SGE (Dec 19)
 
-📊 2026 Record: 8W - 3L - 1D  (25 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▋░░░░░░░
+📊 2026 Record: 9W - 3L - 1D  (28 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▎░░░░░░
 
 
 
