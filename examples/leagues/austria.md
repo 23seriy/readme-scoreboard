@@ -10,7 +10,7 @@ Team: **VIE** · Category: Soccer · Data source: ESPN public API
 Austrian Bundesliga
 🟢 Season in progress
 
-📅 Next: @ HAR (Jan 23, 2027)
+📅 Next: @ HAR (Jan 24, 2027)
 
 **📅 Recent Games:**
 ```
@@ -31,7 +31,7 @@ The `title:` input replaces the default heading.
 Austrian Bundesliga
 🟢 Season in progress
 
-📅 Next: @ HAR (Jan 23, 2027)
+📅 Next: @ HAR (Jan 24, 2027)
 
 **📅 Recent Games:**
 ```
@@ -52,7 +52,7 @@ The `compact: true` input drops the logo and recent-game details.
 Austrian Bundesliga
 🟢 Season in progress
 
-📅 Next: @ HAR (Jan 23, 2027)
+📅 Next: @ HAR (Jan 24, 2027)
 
 
 
