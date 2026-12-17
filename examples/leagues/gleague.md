@@ -14,9 +14,9 @@ South Division Conference
 
 🏅 Standing: South Division · 2
 
-📅 Next: @ GRD (Dec 27)
+📅 Next: vs MNE (Dec 19)
 
-📊 2026-2027 Record: 11W - 2L (84.6%)<br>&nbsp;&nbsp;&nbsp;█████████████████████▏░░░
+📊 2026-2027 Record: 11W - 3L (78.6%)<br>&nbsp;&nbsp;&nbsp;███████████████████▋░░░░░
 
 📅 No recent games found
 
@@ -34,9 +34,9 @@ South Division Conference
 
 🏅 Standing: South Division · 2
 
-📅 Next: @ GRD (Dec 27)
+📅 Next: vs MNE (Dec 19)
 
-📊 2026-2027 Record: 11W - 2L (84.6%)<br>&nbsp;&nbsp;&nbsp;█████████████████████▏░░░
+📊 2026-2027 Record: 11W - 3L (78.6%)<br>&nbsp;&nbsp;&nbsp;███████████████████▋░░░░░
 
 📅 No recent games found
 
@@ -53,9 +53,9 @@ South Division Conference
 
 🏅 Standing: South Division · 2
 
-📅 Next: @ GRD (Dec 27)
+📅 Next: vs MNE (Dec 19)
 
-📊 2026-2027 Record: 11W - 2L (84.6%)<br>&nbsp;&nbsp;&nbsp;█████████████████████▏░░░
+📊 2026-2027 Record: 11W - 3L (78.6%)<br>&nbsp;&nbsp;&nbsp;███████████████████▋░░░░░
 
 📅 No recent games found
 
