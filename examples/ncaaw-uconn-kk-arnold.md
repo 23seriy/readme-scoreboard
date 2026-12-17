@@ -22,7 +22,7 @@ Big East Conference Conference
 <img src="https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5174491.png" alt="KK Arnold headshot" height="72" align="right" />
 
 **🏀 Player Spotlight: KK Arnold**
-6.7 PPG · 2.9 RPG · 5.1 APG
+6.8 PPG · 3.0 RPG · 4.9 APG
 
 **📅 Last Game:**
 ```
