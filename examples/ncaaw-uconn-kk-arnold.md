@@ -26,5 +26,5 @@ Big East Conference Conference
 
 **📅 Last Game:**
 ```
-4 PTS · 3 REB · 4 AST · 29 MIN vs Tennessee Lady Volunteers (Dec 12, 2026)
+7 PTS · 4 REB · 3 AST · 17 MIN vs Creighton Bluejays (Dec 16, 2026)
 ```

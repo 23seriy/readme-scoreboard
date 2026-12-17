@@ -7,8 +7,8 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing: Eastern · 1
 
-📅 Next: vs WSH (Dec 16)
+📅 Next: vs UTAH (Dec 18)
 
-📊 2026-2027 Record: 18W - 8L (69.2%)<br>&nbsp;&nbsp;&nbsp;█████████████████▎░░░░░░░
+📊 2026-2027 Record: 19W - 8L (70.4%)<br>&nbsp;&nbsp;&nbsp;█████████████████▌░░░░░░░
 
 

@@ -8,15 +8,15 @@ Eastern Conference · Metropolitan Division
 
 🏅 Standing (2026-27): Metropolitan · 3
 
-📅 Next: @ PHI (Dec 16)
+📅 Next: vs NSH (Dec 18)
 
-📊 2025-2026 Record: 18W - 16L (52.9%)<br>&nbsp;&nbsp;&nbsp;█████████████▏░░░░░░░░░░░
+📊 2025-2026 Record: 18W - 17L (51.4%)<br>&nbsp;&nbsp;&nbsp;████████████▊░░░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L   2-4   @ PHI (Dec 16, 2026)
 ✅ W   3-2   @ NJD (Dec 15, 2026)
 ✅ W   2-1   vs CBJ (Dec 13, 2026)
 ✅ W   5-4   @ DET (Dec 11, 2026)
 ❌ L   0-6   @ CAR (Dec 8, 2026)
-❌ L   2-9   vs NJD (Dec 7, 2026)
 ```
