@@ -24,7 +24,7 @@ Western Conference · Pacific Division
 <img src="https://a.espncdn.com/i/headshots/nba/players/full/3945274.png" alt="Luka Doncic headshot" height="72" align="right" />
 
 **👑 Player Spotlight: Luka Doncic**
-35.9 PPG · 6.8 RPG · 7.9 APG
+36.1 PPG · 6.6 RPG · 7.7 APG
 
 **📅 Last Game:**
 ```
