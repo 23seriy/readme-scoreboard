@@ -8,25 +8,25 @@ Eastern Conference · Metropolitan Division
 
 🏅 Standing (2026-27): Metropolitan · 3
 
-📅 Next: @ PHI (Dec 16)
+📅 Next: vs NSH (Dec 18)
 
-📊 2025-2026 Record: 18W - 16L (52.9%)<br>&nbsp;&nbsp;&nbsp;█████████████▏░░░░░░░░░░░
+📊 2025-2026 Record: 18W - 17L (51.4%)<br>&nbsp;&nbsp;&nbsp;████████████▊░░░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L   2-4   @ PHI (Dec 16, 2026)
 ✅ W   3-2   @ NJD (Dec 15, 2026)
 ✅ W   2-1   vs CBJ (Dec 13, 2026)
 ✅ W   5-4   @ DET (Dec 11, 2026)
 ❌ L   0-6   @ CAR (Dec 8, 2026)
-❌ L   2-9   vs NJD (Dec 7, 2026)
 ```
 
 <img src="https://assets.nhle.com/mugs/nhl/latest/8476459.png" alt="Mika Zibanejad headshot" height="72" align="right" />
 
 **🦢 Player Spotlight: Mika Zibanejad**
-11 G · 19 A · 30 PTS
+11 G · 20 A · 31 PTS
 
 **📅 Last Game:**
 ```
-1 G · 1 A · 2 P vs NJD (Dec 15, 2026)
+0 G · 1 A · 1 P vs PHI (Dec 16, 2026)
 ```
