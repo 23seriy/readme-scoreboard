@@ -14,7 +14,7 @@ Regular Season
 
 🏅 Standing (2026): Regular Season · 5
 
-📅 Next: @ LBK (Feb 21, 2027)
+📅 Next: @ LBK (Feb 22, 2027)
 
 📊 2026 Record: 7W - 7L - 3D  (24 pts)<br>&nbsp;&nbsp;&nbsp;████████████▌░░░░░░░░░░░░
 
@@ -41,7 +41,7 @@ Regular Season
 
 🏅 Standing (2026): Regular Season · 5
 
-📅 Next: @ LBK (Feb 21, 2027)
+📅 Next: @ LBK (Feb 22, 2027)
 
 📊 2026 Record: 7W - 7L - 3D  (24 pts)<br>&nbsp;&nbsp;&nbsp;████████████▌░░░░░░░░░░░░
 
@@ -67,7 +67,7 @@ Regular Season
 
 🏅 Standing (2026): Regular Season · 5
 
-📅 Next: @ LBK (Feb 21, 2027)
+📅 Next: @ LBK (Feb 22, 2027)
 
 📊 2026 Record: 7W - 7L - 3D  (24 pts)<br>&nbsp;&nbsp;&nbsp;████████████▌░░░░░░░░░░░░
 
