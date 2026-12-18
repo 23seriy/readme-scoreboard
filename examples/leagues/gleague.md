@@ -9,14 +9,10 @@ Team: **OSC** · Category: Basketball · Data source: ESPN public API
 <img src="https://a.espncdn.com/i/teamlogos/nba-development/500/osc.png" alt="Osceola Magic logo" width="72" align="right" />
 
 ### ✨ Osceola Magic (OSC)
-South Division Conference
+Eastern Conference
 🔴 Off-season · Next season starts December 19, 2026
 
-🏅 Standing: South Division · 2
-
 📅 Next: vs MNE (Dec 19)
-
-📊 2026-2027 Record: 11W - 3L (78.6%)<br>&nbsp;&nbsp;&nbsp;███████████████████▋░░░░░
 
 📅 No recent games found
 
@@ -29,14 +25,10 @@ The `title:` input replaces the default heading.
 <img src="https://a.espncdn.com/i/teamlogos/nba-development/500/osc.png" alt="Osceola Magic logo" width="72" align="right" />
 
 ### ✨ Osceola Magic (OSC)
-South Division Conference
+Eastern Conference
 🔴 Off-season · Next season starts December 19, 2026
 
-🏅 Standing: South Division · 2
-
 📅 Next: vs MNE (Dec 19)
-
-📊 2026-2027 Record: 11W - 3L (78.6%)<br>&nbsp;&nbsp;&nbsp;███████████████████▋░░░░░
 
 📅 No recent games found
 
@@ -48,14 +40,10 @@ The `compact: true` input drops the logo and recent-game details.
 
 
 ### ✨ Osceola Magic (OSC)
-South Division Conference
+Eastern Conference
 🔴 Off-season · Next season starts December 19, 2026
 
-🏅 Standing: South Division · 2
-
 📅 Next: vs MNE (Dec 19)
-
-📊 2026-2027 Record: 11W - 3L (78.6%)<br>&nbsp;&nbsp;&nbsp;███████████████████▋░░░░░
 
 📅 No recent games found
 
