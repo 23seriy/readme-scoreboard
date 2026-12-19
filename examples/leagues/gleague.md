@@ -10,7 +10,7 @@ Team: **OSC** · Category: Basketball · Data source: ESPN public API
 
 ### ✨ Osceola Magic (OSC)
 Eastern Conference
-🔴 Off-season · Next season starts December 19, 2026
+🟢 Season in progress
 
 📅 Next: vs MNE (Dec 19)
 
@@ -26,7 +26,7 @@ The `title:` input replaces the default heading.
 
 ### ✨ Osceola Magic (OSC)
 Eastern Conference
-🔴 Off-season · Next season starts December 19, 2026
+🟢 Season in progress
 
 📅 Next: vs MNE (Dec 19)
 
@@ -41,7 +41,7 @@ The `compact: true` input drops the logo and recent-game details.
 
 ### ✨ Osceola Magic (OSC)
 Eastern Conference
-🔴 Off-season · Next season starts December 19, 2026
+🟢 Season in progress
 
 📅 Next: vs MNE (Dec 19)
 
