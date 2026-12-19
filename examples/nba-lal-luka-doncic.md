@@ -28,5 +28,5 @@ Western Conference · Pacific Division
 
 **📅 Last Game:**
 ```
-42 PTS · 7 REB · 11 AST · 37 MIN vs Minnesota Timberwolves (Dec 18, 2026)
+42 PTS · 8 REB · 11 AST · 37 MIN vs Minnesota Timberwolves (Dec 18, 2026)
 ```
