@@ -1710,7 +1710,7 @@ Generated from the adapter registries. Use the abbreviation in the `team` input.
 | Eastern Michigan Eagles | `EMU` | 2199 |
 | Endicott Gulls | `ENDC` | 452 |
 | Eastern New Mexico Greyhounds | `ENMU` | 2201 |
-| Eastern Oregon | `EORE` | 2202 |
+| EASTERN OREGON | `EOU` | 2202 |
 | Eureka Red Devils | `ERKA` | 101 |
 | Erskine Flying Fleet | `ERSK` | 101784 |
 | East Stroudsburg Warriors | `ESU` | 2188 |

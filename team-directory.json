@@ -1,6 +1,6 @@
 {
   "generatedFrom": "src/config/leagues.js",
-  "generatedAt": "2026-12-19T11:14:05.162Z",
+  "generatedAt": "2026-12-20T11:23:22.767Z",
   "teams": [
     {
       "league": "nba",
@@ -10603,6 +10603,13 @@
     {
       "league": "ncaaf",
       "leagueName": "College Football",
+      "abbreviation": "EOU",
+      "name": "EASTERN OREGON",
+      "id": 2202
+    },
+    {
+      "league": "ncaaf",
+      "leagueName": "College Football",
       "abbreviation": "ECU",
       "name": "East Carolina Pirates",
       "id": 151
@@ -10676,13 +10683,6 @@
       "abbreviation": "ENMU",
       "name": "Eastern New Mexico Greyhounds",
       "id": 2201
-    },
-    {
-      "league": "ncaaf",
-      "leagueName": "College Football",
-      "abbreviation": "EORE",
-      "name": "Eastern Oregon",
-      "id": 2202
     },
     {
       "league": "ncaaf",
