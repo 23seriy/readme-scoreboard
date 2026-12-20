@@ -26,5 +26,5 @@ Big East Conference Conference
 
 **📅 Last Game:**
 ```
-7 PTS · 4 REB · 3 AST · 17 MIN vs Creighton Bluejays (Dec 16, 2026)
+11 PTS · 0 REB · 2 AST · 34 MIN vs LSU Tigers (Dec 20, 2026)
 ```

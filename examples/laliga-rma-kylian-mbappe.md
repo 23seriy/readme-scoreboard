@@ -8,25 +8,25 @@
 
 🏅 Standing (2026): 2026-27 LALIGA · 2
 
-📅 Next: @ DEP (Dec 20)
+📅 Next: vs GET (Jan 3, 2027)
 
-📊 2026 Record: 13W - 3L - 1D  (40 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▊░░░░░
+📊 2026 Record: 14W - 3L - 1D  (43 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▏░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 3-0 @ DEP   (Dec 20, 2026)
 ✅ W 5-0 vs OSA   (Dec 13, 2026)
 🟡 D 1-1 @ ATH   (Dec 6, 2026)
 ✅ W 4-0 @ RSO   (Dec 2, 2026)
 ❌ L 1-2 vs ALA   (Nov 28, 2026)
-✅ W 2-1 vs CEL   (Nov 21, 2026)
 ```
 
 <img src="https://a.espncdn.com/i/headshots/soccer/players/full/231388.png" alt="Kylian Mbappé headshot" height="72" align="right" />
 
 **👑 Player Spotlight: Kylian Mbappé**
-17 APP · 15 G · 3 A
+18 APP · 17 G · 4 A
 
 **📅 Last Game:**
 ```
-1 G · 0 A vs OSA (Dec 13, 2026)
+2 G · 1 A vs DEP (Dec 20, 2026)
 ```

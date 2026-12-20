@@ -6,7 +6,7 @@
 AFC · AFC West
 🟢 Season in progress
 
-🏅 Standing: AFC · 8
+🏅 Standing: AFC · 9
 
 📅 Next: vs NE (Dec 21)
 
