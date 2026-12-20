@@ -14,17 +14,17 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing (2026-27): Atlantic · 5
 
-📅 Next: @ NJD (Dec 19)
+📅 Next: vs PHI (Dec 20)
 
-📊 2025-2026 Record: 19W - 15L (55.9%)<br>&nbsp;&nbsp;&nbsp;█████████████▉░░░░░░░░░░░
+📊 2025-2026 Record: 19W - 16L (54.3%)<br>&nbsp;&nbsp;&nbsp;█████████████▌░░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L   2-5   @ NJD (Dec 19, 2026)
 ❌ L   3-5   vs STL (Dec 17, 2026)
 ✅ W   4-3   vs FLA (Dec 15, 2026)
 ❌ L   1-4   @ CAR (Dec 13, 2026)
 ❌ L   3-5   vs NJD (Dec 12, 2026)
-✅ W   5-1   @ TBL (Dec 10, 2026)
 ```
 
 ## Custom title
@@ -41,17 +41,17 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing (2026-27): Atlantic · 5
 
-📅 Next: @ NJD (Dec 19)
+📅 Next: vs PHI (Dec 20)
 
-📊 2025-2026 Record: 19W - 15L (55.9%)<br>&nbsp;&nbsp;&nbsp;█████████████▉░░░░░░░░░░░
+📊 2025-2026 Record: 19W - 16L (54.3%)<br>&nbsp;&nbsp;&nbsp;█████████████▌░░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L   2-5   @ NJD (Dec 19, 2026)
 ❌ L   3-5   vs STL (Dec 17, 2026)
 ✅ W   4-3   vs FLA (Dec 15, 2026)
 ❌ L   1-4   @ CAR (Dec 13, 2026)
 ❌ L   3-5   vs NJD (Dec 12, 2026)
-✅ W   5-1   @ TBL (Dec 10, 2026)
 ```
 
 ## Compact mode
@@ -67,9 +67,9 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing (2026-27): Atlantic · 5
 
-📅 Next: @ NJD (Dec 19)
+📅 Next: vs PHI (Dec 20)
 
-📊 2025-2026 Record: 19W - 15L (55.9%)<br>&nbsp;&nbsp;&nbsp;█████████████▉░░░░░░░░░░░
+📊 2025-2026 Record: 19W - 16L (54.3%)<br>&nbsp;&nbsp;&nbsp;█████████████▌░░░░░░░░░░░
 
 
 
