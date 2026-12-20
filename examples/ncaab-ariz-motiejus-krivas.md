@@ -26,5 +26,5 @@ Big 12 Conference Conference
 
 **📅 Last Game:**
 ```
-26 PTS · 10 REB · 10 AST · 27 MIN vs Tennessee Tech Golden Eagles (Dec 12, 2026)
+32 PTS · 16 REB · 1 AST · 36 MIN vs Arkansas Razorbacks (Dec 19, 2026)
 ```
