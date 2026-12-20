@@ -8,15 +8,15 @@
 
 🏅 Standing (2026): 2026-27 English Premier League · 1
 
-📅 Next: vs MAN (Dec 20)
+📅 Next: @ CRY (Dec 27)
 
-📊 2026 Record: 10W - 1L - 4D  (34 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████░░░░░
+📊 2026 Record: 11W - 1L - 4D  (37 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▎░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 3-2 vs MAN   (Dec 20, 2026)
 ✅ W 4-1 vs BOU   (Dec 13, 2026)
 🟡 D 1-1 @ TOT   (Dec 6, 2026)
 🟡 D 1-1 @ BRE   (Dec 2, 2026)
 🟡 D 2-2 vs MNC   (Nov 29, 2026)
-🟡 D 2-2 @ NEW   (Nov 21, 2026)
 ```
