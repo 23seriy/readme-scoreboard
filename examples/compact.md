@@ -7,8 +7,8 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing: Eastern · 1
 
-📅 Next: vs DET (Dec 20)
+📅 Next: vs POR (Dec 23)
 
-📊 2026-2027 Record: 20W - 8L (71.4%)<br>&nbsp;&nbsp;&nbsp;█████████████████▊░░░░░░░
+📊 2026-2027 Record: 21W - 8L (72.4%)<br>&nbsp;&nbsp;&nbsp;██████████████████░░░░░░░
 
 

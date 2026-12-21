@@ -24,9 +24,9 @@ League Phase
 <img src="https://a.espncdn.com/i/headshots/soccer/players/full/252107.png" alt="Vinícius Júnior headshot" height="72" align="right" />
 
 **👑 Player Spotlight: Vinícius Júnior**
-13 APP · 3 G · 3 A
+14 APP · 3 G · 3 A
 
 **📅 Last Game:**
 ```
-1 G · 0 A vs OSA (Dec 13, 2026)
+0 G · 0 A vs DEP (Dec 20, 2026)
 ```
