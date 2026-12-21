@@ -12,19 +12,19 @@ Team: **AND** · Category: Soccer · Data source: ESPN public API
 Pro League
 🟢 Season in progress
 
-🏅 Standing (2026): Pro League · 5
+🏅 Standing (2026): Pro League · 3
 
-📅 Next: @ STL (Dec 20)
+📅 Next: vs STVV (Dec 27)
 
-📊 2026 Record: 9W - 3L - 2D  (29 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▊░░░░░░░
+📊 2026 Record: 10W - 3L - 2D  (32 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▎░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 2-0 @ STL   (Dec 20, 2026)
 ✅ W 3-0 vs CHA   (Dec 13, 2026)
 ✅ W 1-0 @ ANT   (Nov 29, 2026)
 ✅ W 1-0 vs OHL   (Nov 22, 2026)
 🟡 D 1-1 @ BRU   (Nov 8, 2026)
-✅ W 4-1 vs KVCW  (Oct 31, 2026)
 ```
 
 ## Custom title
@@ -39,19 +39,19 @@ The `title:` input replaces the default heading.
 Pro League
 🟢 Season in progress
 
-🏅 Standing (2026): Pro League · 5
+🏅 Standing (2026): Pro League · 3
 
-📅 Next: @ STL (Dec 20)
+📅 Next: vs STVV (Dec 27)
 
-📊 2026 Record: 9W - 3L - 2D  (29 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▊░░░░░░░
+📊 2026 Record: 10W - 3L - 2D  (32 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▎░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 2-0 @ STL   (Dec 20, 2026)
 ✅ W 3-0 vs CHA   (Dec 13, 2026)
 ✅ W 1-0 @ ANT   (Nov 29, 2026)
 ✅ W 1-0 vs OHL   (Nov 22, 2026)
 🟡 D 1-1 @ BRU   (Nov 8, 2026)
-✅ W 4-1 vs KVCW  (Oct 31, 2026)
 ```
 
 ## Compact mode
@@ -65,11 +65,11 @@ The `compact: true` input drops the logo and recent-game details.
 Pro League
 🟢 Season in progress
 
-🏅 Standing (2026): Pro League · 5
+🏅 Standing (2026): Pro League · 3
 
-📅 Next: @ STL (Dec 20)
+📅 Next: vs STVV (Dec 27)
 
-📊 2026 Record: 9W - 3L - 2D  (29 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▊░░░░░░░
+📊 2026 Record: 10W - 3L - 2D  (32 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▎░░░░░░
 
 
 
