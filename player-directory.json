@@ -1,6 +1,6 @@
 {
   "generatedFrom": "src/config/leagues.js",
-  "generatedAt": "2026-12-20T11:23:23.125Z",
+  "generatedAt": "2026-12-21T13:49:31.317Z",
   "players": [
     {
       "league": "atp",
@@ -1440,8 +1440,8 @@
       "id": "3182",
       "flag": "🇷🇺",
       "country": "Russia",
-      "rank": 32,
-      "points": 1641
+      "rank": 31,
+      "points": 1706
     },
     {
       "league": "wta",
@@ -1451,7 +1451,7 @@
       "id": "3380",
       "flag": "🇺🇸",
       "country": "United States",
-      "rank": 31,
+      "rank": 32,
       "points": 1681
     },
     {

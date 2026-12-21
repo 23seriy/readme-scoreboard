@@ -191,8 +191,8 @@ Generated from the adapter registries. Use the abbreviation in the `team` input 
 | #26 | 🇷🇺 | Russia | Anna Kalinskaya | `KAL` | 2977 | 1,913 |
 | #27 | 🇺🇸 | United States | Emma Navarro | `NAV` | 3785 | 1,819 |
 | #28 | 🇷🇺 | Russia | Anastasia Potapova | `POT` | 2971 | 1,814 |
-| #31 | 🇺🇸 | United States | Ann Li | `ALI` | 3380 | 1,681 |
-| #32 | 🇷🇺 | Russia | Ekaterina Alexandrova | `ALE` | 3182 | 1,641 |
+| #31 | 🇷🇺 | Russia | Ekaterina Alexandrova | `ALE` | 3182 | 1,706 |
+| #32 | 🇺🇸 | United States | Ann Li | `ALI` | 3380 | 1,681 |
 | #33 | 🇨🇿 | Czechia | Sara Bejlek | `BEJ` | 7819 | 1,614 |
 | #35 | 🇮🇹 | Italy | Jasmine Paolini | `PAO` | 2615 | 1,512 |
 | #48 | 🇨🇿 | Czechia | Barbora Krejcikova | `KRE` | 2042 | 1,133 |
