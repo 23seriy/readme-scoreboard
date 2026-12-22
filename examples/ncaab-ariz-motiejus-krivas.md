@@ -22,7 +22,7 @@ Big 12 Conference Conference
 <img src="https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174954.png" alt="Motiejus Krivas headshot" height="72" align="right" />
 
 **🐻 Player Spotlight: Motiejus Krivas**
-23.3 PPG · 10.4 RPG · 2.9 APG
+24.1 PPG · 10.7 RPG · 2.9 APG
 
 **📅 Last Game:**
 ```
