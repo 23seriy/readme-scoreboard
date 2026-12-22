@@ -12,14 +12,15 @@ Team: **OSC** · Category: Basketball · Data source: ESPN public API
 Eastern Conference
 🟢 Season in progress
 
-🏅 Standing: Eastern · 13
+🏅 Standing: Eastern · 16
 
-📅 Next: @ AUS (Dec 21)
+📅 Next: @ GRD (Dec 27)
 
-📊 2026-2027 Record: 0W - 1L (0.0%)<br>&nbsp;&nbsp;&nbsp;░░░░░░░░░░░░░░░░░░░░░░░░░
+📊 2026-2027 Record: 0W - 2L (0.0%)<br>&nbsp;&nbsp;&nbsp;░░░░░░░░░░░░░░░░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L  93-111 @ AUS (Dec 21, 2026)
 ❌ L  93-105 vs MNE (Dec 19, 2026)
 ```
 
@@ -35,14 +36,15 @@ The `title:` input replaces the default heading.
 Eastern Conference
 🟢 Season in progress
 
-🏅 Standing: Eastern · 13
+🏅 Standing: Eastern · 16
 
-📅 Next: @ AUS (Dec 21)
+📅 Next: @ GRD (Dec 27)
 
-📊 2026-2027 Record: 0W - 1L (0.0%)<br>&nbsp;&nbsp;&nbsp;░░░░░░░░░░░░░░░░░░░░░░░░░
+📊 2026-2027 Record: 0W - 2L (0.0%)<br>&nbsp;&nbsp;&nbsp;░░░░░░░░░░░░░░░░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L  93-111 @ AUS (Dec 21, 2026)
 ❌ L  93-105 vs MNE (Dec 19, 2026)
 ```
 
@@ -57,11 +59,11 @@ The `compact: true` input drops the logo and recent-game details.
 Eastern Conference
 🟢 Season in progress
 
-🏅 Standing: Eastern · 13
+🏅 Standing: Eastern · 16
 
-📅 Next: @ AUS (Dec 21)
+📅 Next: @ GRD (Dec 27)
 
-📊 2026-2027 Record: 0W - 1L (0.0%)<br>&nbsp;&nbsp;&nbsp;░░░░░░░░░░░░░░░░░░░░░░░░░
+📊 2026-2027 Record: 0W - 2L (0.0%)<br>&nbsp;&nbsp;&nbsp;░░░░░░░░░░░░░░░░░░░░░░░░░
 
 
 
