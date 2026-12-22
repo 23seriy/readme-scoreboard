@@ -26,5 +26,5 @@ Big 12 Conference Conference
 
 **📅 Last Game:**
 ```
-32 PTS · 16 REB · 1 AST · 36 MIN vs Arkansas Razorbacks (Dec 19, 2026)
+31 PTS · 13 REB · 3 AST · 28 MIN vs Northern Illinois Huskies (Dec 21, 2026)
 ```
