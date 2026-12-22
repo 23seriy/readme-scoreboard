@@ -6,19 +6,19 @@
 AFC · AFC West
 🟢 Season in progress
 
-🏅 Standing: AFC · 9
+🏅 Standing: AFC · 13
 
-📅 Next: vs NE (Dec 21)
+📅 Next: vs SF (Dec 27)
 
-📊 2026 Season: 9W - 4L (69.2%)<br>&nbsp;&nbsp;&nbsp;█████████████████▎░░░░░░░
+📊 2026 Season: 9W - 5L (64.3%)<br>&nbsp;&nbsp;&nbsp;████████████████░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L 20-23 vs NE  (Dec 22, 2026)
 ❌ L 20-30 @ CIN (Dec 13, 2026)
 ✅ W 17-10 @ LAR (Dec 4, 2026)
 ❌ L 10-13 @ BUF (Nov 27, 2026)
 ✅ W 34-7  vs ARI (Nov 22, 2026)
-✅ W 35-13 @ ATL (Nov 15, 2026)
 ```
 
 <img src="https://a.espncdn.com/i/headshots/nfl/players/full/3139477.png" alt="Patrick Mahomes headshot" height="72" align="right" />
@@ -28,5 +28,5 @@ AFC · AFC West
 
 **📅 Last Game:**
 ```
-No stats recorded vs CIN (Dec 13, 2026)
+No stats recorded vs NE (Dec 21, 2026)
 ```
