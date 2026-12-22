@@ -14,17 +14,17 @@ Team: **BFC** · Category: Soccer · Data source: ESPN public API
 
 🏅 Standing (2026): 2026-27 ISL · 1
 
-📅 Next: vs PFC (Dec 22)
+📅 Next: vs KER (Jan 3, 2027)
 
-📊 2026 Record: 6W - 0L - 2D  (20 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████████▉░░░
+📊 2026 Record: 6W - 0L - 3D  (21 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 
 **📅 Recent Games:**
 ```
+🟡 D 0-0 vs PFC   (Dec 22, 2026)
 🟡 D 3-3 vs EBFC  (Dec 17, 2026)
 ✅ W 1-0 @ MBSG  (Dec 9, 2026)
 ✅ W 2-1 @ OFC   (Dec 4, 2026)
 ✅ W 2-0 vs MCFC  (Nov 20, 2026)
-✅ W 2-1 @ FC Goa (Nov 6, 2026)
 ```
 
 ## Custom title
@@ -41,17 +41,17 @@ The `title:` input replaces the default heading.
 
 🏅 Standing (2026): 2026-27 ISL · 1
 
-📅 Next: vs PFC (Dec 22)
+📅 Next: vs KER (Jan 3, 2027)
 
-📊 2026 Record: 6W - 0L - 2D  (20 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████████▉░░░
+📊 2026 Record: 6W - 0L - 3D  (21 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 
 **📅 Recent Games:**
 ```
+🟡 D 0-0 vs PFC   (Dec 22, 2026)
 🟡 D 3-3 vs EBFC  (Dec 17, 2026)
 ✅ W 1-0 @ MBSG  (Dec 9, 2026)
 ✅ W 2-1 @ OFC   (Dec 4, 2026)
 ✅ W 2-0 vs MCFC  (Nov 20, 2026)
-✅ W 2-1 @ FC Goa (Nov 6, 2026)
 ```
 
 ## Compact mode
@@ -67,9 +67,9 @@ The `compact: true` input drops the logo and recent-game details.
 
 🏅 Standing (2026): 2026-27 ISL · 1
 
-📅 Next: vs PFC (Dec 22)
+📅 Next: vs KER (Jan 3, 2027)
 
-📊 2026 Record: 6W - 0L - 2D  (20 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████████▉░░░
+📊 2026 Record: 6W - 0L - 3D  (21 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 
 
 
