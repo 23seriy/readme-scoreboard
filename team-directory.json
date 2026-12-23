@@ -1,6 +1,6 @@
 {
   "generatedFrom": "src/config/leagues.js",
-  "generatedAt": "2026-12-22T13:11:55.022Z",
+  "generatedAt": "2026-12-23T12:53:15.847Z",
   "teams": [
     {
       "league": "nba",
@@ -16528,6 +16528,20 @@
       "abbreviation": "VAS",
       "name": "Västerås SK",
       "id": 22163
+    },
+    {
+      "league": "sweden",
+      "leagueName": "Swedish Allsvenskan",
+      "abbreviation": "FAL",
+      "name": "Falkenbergs FF",
+      "id": 3630
+    },
+    {
+      "league": "sweden",
+      "leagueName": "Swedish Allsvenskan",
+      "abbreviation": "NOR",
+      "name": "IFK Norrköping",
+      "id": 8544
     }
   ]
 }
