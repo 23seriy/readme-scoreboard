@@ -2618,6 +2618,7 @@ Generated from the adapter registries. Use the abbreviation in the `team` input.
 | Degerfors IF | `DEG` | 20856 |
 | Djurgården | `DJU` | 2339 |
 | IF Elfsborg | `ELF` | 529 |
+| Falkenbergs FF | `FAL` | 3630 |
 | GAIS | `GAIS` | 8222 |
 | IFK Göteborg | `GOT` | 2556 |
 | Hammarby IF | `HAM` | 2495 |
@@ -2625,6 +2626,7 @@ Generated from the adapter registries. Use the abbreviation in the `team` input.
 | Kalmar FF | `KFF` | 3052 |
 | Malmö FF | `MAL` | 2720 |
 | Mjällby AIF | `MJA` | 20301 |
+| IFK Norrköping | `NOR` | 8544 |
 | Örgryte IS | `ORG` | 131552 |
 | IK Sirius | `SIR` | 8547 |
 | Västerås SK | `VAS` | 22163 |
