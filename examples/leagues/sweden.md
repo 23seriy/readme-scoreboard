@@ -14,6 +14,8 @@ Team: **AIK** · Category: Soccer · Data source: ESPN public API
 
 🏅 Standing (2026): 2026 Swedish Allsvenskan · 9
 
+📅 Next: vs FAL (Apr 4, 2027)
+
 📊 2026 Record: 11W - 10L - 9D  (42 pts)<br>&nbsp;&nbsp;&nbsp;████████████▉░░░░░░░░░░░░
 
 **📅 Recent Games:**
@@ -39,6 +41,8 @@ The `title:` input replaces the default heading.
 
 🏅 Standing (2026): 2026 Swedish Allsvenskan · 9
 
+📅 Next: vs FAL (Apr 4, 2027)
+
 📊 2026 Record: 11W - 10L - 9D  (42 pts)<br>&nbsp;&nbsp;&nbsp;████████████▉░░░░░░░░░░░░
 
 **📅 Recent Games:**
@@ -62,6 +66,8 @@ The `compact: true` input drops the logo and recent-game details.
 🔴 Off-season · Next season starts March 28, 2027
 
 🏅 Standing (2026): 2026 Swedish Allsvenskan · 9
+
+📅 Next: vs FAL (Apr 4, 2027)
 
 📊 2026 Record: 11W - 10L - 9D  (42 pts)<br>&nbsp;&nbsp;&nbsp;████████████▉░░░░░░░░░░░░
 
