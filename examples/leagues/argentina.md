@@ -14,6 +14,8 @@ Group A
 
 🏅 Standing (2026): Group A · 1
 
+📅 Next: @ EST (Jan 24, 2027)
+
 📊 2026 Record: 9W - 1L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
 
 **📅 Recent Games:**
@@ -39,6 +41,8 @@ Group A
 
 🏅 Standing (2026): Group A · 1
 
+📅 Next: @ EST (Jan 24, 2027)
+
 📊 2026 Record: 9W - 1L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
 
 **📅 Recent Games:**
@@ -62,6 +66,8 @@ Group A
 🟢 Season in progress
 
 🏅 Standing (2026): Group A · 1
+
+📅 Next: @ EST (Jan 24, 2027)
 
 📊 2026 Record: 9W - 1L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
 

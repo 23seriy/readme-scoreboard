@@ -12,7 +12,7 @@ Team: **OSC** · Category: Basketball · Data source: ESPN public API
 Eastern Conference
 🟢 Season in progress
 
-🏅 Standing: Eastern · 16
+🏅 Standing: Eastern · 14
 
 📅 Next: @ GRD (Dec 27)
 
@@ -36,7 +36,7 @@ The `title:` input replaces the default heading.
 Eastern Conference
 🟢 Season in progress
 
-🏅 Standing: Eastern · 16
+🏅 Standing: Eastern · 14
 
 📅 Next: @ GRD (Dec 27)
 
@@ -59,7 +59,7 @@ The `compact: true` input drops the logo and recent-game details.
 Eastern Conference
 🟢 Season in progress
 
-🏅 Standing: Eastern · 16
+🏅 Standing: Eastern · 14
 
 📅 Next: @ GRD (Dec 27)
 
