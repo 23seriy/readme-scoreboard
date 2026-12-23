@@ -26,5 +26,5 @@ Big East Conference Conference
 
 **📅 Last Game:**
 ```
-11 PTS · 0 REB · 2 AST · 34 MIN vs LSU Tigers (Dec 20, 2026)
+4 PTS · 1 REB · 4 AST · 28 MIN vs Villanova Wildcats (Dec 23, 2026)
 ```
