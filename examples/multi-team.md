@@ -7,17 +7,17 @@ Western Conference · Pacific Division
 
 🏅 Standing: Western · 2
 
-📅 Next: vs DEN (Dec 23)
+📅 Next: vs PHI (Dec 25)
 
-📊 2026-2027 Record: 23W - 6L (79.3%)<br>&nbsp;&nbsp;&nbsp;███████████████████▊░░░░░
+📊 2026-2027 Record: 23W - 7L (76.7%)<br>&nbsp;&nbsp;&nbsp;███████████████████▏░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L 110-132 vs DEN (Dec 23, 2026)
 ✅ W 109-108 vs IND (Dec 21, 2026)
 ✅ W 114-106 @ DEN (Dec 19, 2026)
 ✅ W 131-116 @ MIN (Dec 18, 2026)
 ✅ W 121-118 @ MIN (Dec 16, 2026)
-✅ W 111-103 vs NO  (Dec 14, 2026)
 ```
 
 
