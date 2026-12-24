@@ -14,17 +14,17 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing: Eastern · 1
 
-📅 Next: vs POR (Dec 23)
+📅 Next: vs MIA (Dec 25)
 
-📊 2026-2027 Record: 21W - 8L (72.4%)<br>&nbsp;&nbsp;&nbsp;██████████████████░░░░░░░
+📊 2026-2027 Record: 22W - 8L (73.3%)<br>&nbsp;&nbsp;&nbsp;██████████████████▎░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 107-104 vs POR (Dec 23, 2026)
 ✅ W 118-115 vs DET (Dec 20, 2026)
 ✅ W 144-129 vs UTAH (Dec 18, 2026)
 ✅ W 119-114 vs WSH (Dec 16, 2026)
 ✅ W 134-103 vs WSH (Dec 14, 2026)
-✅ W 115-105 @ BKN (Dec 13, 2026)
 ```
 
 ## Custom title
@@ -41,17 +41,17 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing: Eastern · 1
 
-📅 Next: vs POR (Dec 23)
+📅 Next: vs MIA (Dec 25)
 
-📊 2026-2027 Record: 21W - 8L (72.4%)<br>&nbsp;&nbsp;&nbsp;██████████████████░░░░░░░
+📊 2026-2027 Record: 22W - 8L (73.3%)<br>&nbsp;&nbsp;&nbsp;██████████████████▎░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 107-104 vs POR (Dec 23, 2026)
 ✅ W 118-115 vs DET (Dec 20, 2026)
 ✅ W 144-129 vs UTAH (Dec 18, 2026)
 ✅ W 119-114 vs WSH (Dec 16, 2026)
 ✅ W 134-103 vs WSH (Dec 14, 2026)
-✅ W 115-105 @ BKN (Dec 13, 2026)
 ```
 
 ## Compact mode
@@ -67,9 +67,9 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing: Eastern · 1
 
-📅 Next: vs POR (Dec 23)
+📅 Next: vs MIA (Dec 25)
 
-📊 2026-2027 Record: 21W - 8L (72.4%)<br>&nbsp;&nbsp;&nbsp;██████████████████░░░░░░░
+📊 2026-2027 Record: 22W - 8L (73.3%)<br>&nbsp;&nbsp;&nbsp;██████████████████▎░░░░░░
 
 
 
