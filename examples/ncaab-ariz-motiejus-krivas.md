@@ -26,5 +26,5 @@ Big 12 Conference Conference
 
 **📅 Last Game:**
 ```
-31 PTS · 13 REB · 3 AST · 28 MIN vs Northern Illinois Huskies (Dec 21, 2026)
+17 PTS · 9 REB · 2 AST · 22 MIN vs Incarnate Word Cardinals (Dec 28, 2026)
 ```
