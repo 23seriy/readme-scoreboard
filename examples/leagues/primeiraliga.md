@@ -14,17 +14,17 @@ Team: **FCP** · Category: Soccer · Data source: ESPN public API
 
 🏅 Standing (2026): 2026-2027 Portuguese Liga · 1
 
-📅 Next: vs CDN (Dec 28)
+📅 Next: @ SCB (Jan 10, 2027)
 
-📊 2026 Record: 14W - 0L - 1D  (43 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████████▏
+📊 2026 Record: 15W - 0L - 1D  (46 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████████▏
 
 **📅 Recent Games:**
 ```
+✅ W 3-1 vs CDN   (Dec 28, 2026)
 ✅ W 4-3 @ FCF   (Dec 21, 2026)
 ✅ W 3-2 vs EST   (Dec 13, 2026)
 🟡 D 2-2 @ CDSC  (Dec 5, 2026)
 ✅ W 2-0 vs SCP   (Nov 29, 2026)
-✅ W 2-1 @ VSC   (Nov 8, 2026)
 ```
 
 ## Custom title
@@ -41,17 +41,17 @@ The `title:` input replaces the default heading.
 
 🏅 Standing (2026): 2026-2027 Portuguese Liga · 1
 
-📅 Next: vs CDN (Dec 28)
+📅 Next: @ SCB (Jan 10, 2027)
 
-📊 2026 Record: 14W - 0L - 1D  (43 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████████▏
+📊 2026 Record: 15W - 0L - 1D  (46 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████████▏
 
 **📅 Recent Games:**
 ```
+✅ W 3-1 vs CDN   (Dec 28, 2026)
 ✅ W 4-3 @ FCF   (Dec 21, 2026)
 ✅ W 3-2 vs EST   (Dec 13, 2026)
 🟡 D 2-2 @ CDSC  (Dec 5, 2026)
 ✅ W 2-0 vs SCP   (Nov 29, 2026)
-✅ W 2-1 @ VSC   (Nov 8, 2026)
 ```
 
 ## Compact mode
@@ -67,9 +67,9 @@ The `compact: true` input drops the logo and recent-game details.
 
 🏅 Standing (2026): 2026-2027 Portuguese Liga · 1
 
-📅 Next: vs CDN (Dec 28)
+📅 Next: @ SCB (Jan 10, 2027)
 
-📊 2026 Record: 14W - 0L - 1D  (43 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████████▏
+📊 2026 Record: 15W - 0L - 1D  (46 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████████▏
 
 
 
