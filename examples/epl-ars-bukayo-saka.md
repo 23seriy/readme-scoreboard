@@ -8,17 +8,17 @@
 
 🏅 Standing (2026): 2026-27 English Premier League · 1
 
-📅 Next: @ FUL (Dec 30)
+📅 Next: vs IPS (Jan 2, 2027)
 
-📊 2026 Record: 11W - 1L - 5D  (38 pts)<br>&nbsp;&nbsp;&nbsp;███████████████████▊░░░░░
+📊 2026 Record: 12W - 1L - 5D  (41 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▏░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 2-1 @ FUL   (Dec 30, 2026)
 🟡 D 1-1 @ CRY   (Dec 27, 2026)
 ✅ W 3-2 vs MAN   (Dec 20, 2026)
 ✅ W 4-1 vs BOU   (Dec 13, 2026)
 🟡 D 1-1 @ TOT   (Dec 6, 2026)
-🟡 D 1-1 @ BRE   (Dec 2, 2026)
 ```
 
 <img src="https://a.espncdn.com/i/headshots/soccer/players/full/280555.png" alt="Bukayo Saka headshot" height="72" align="right" />
