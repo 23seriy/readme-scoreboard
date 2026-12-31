@@ -7,8 +7,8 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing: Eastern · 1
 
-📅 Next: @ CHI (Dec 30)
+📅 Next: @ UTAH (Jan 1, 2027)
 
-📊 2026-2027 Record: 24W - 8L (75.0%)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
+📊 2026-2027 Record: 25W - 8L (75.8%)<br>&nbsp;&nbsp;&nbsp;██████████████████▉░░░░░░
 
 
