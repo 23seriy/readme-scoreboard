@@ -9,14 +9,10 @@ Team: **AME** · Category: Soccer · Data source: ESPN public API
 <img src="https://a.espncdn.com/i/teamlogos/soccer/500/227.png" alt="América logo" width="72" align="right" />
 
 ### 🦅 América (AME)
-2026 Torneo Apertura
+2026 Torneo Clausura
 🟢 Season in progress
 
-🏅 Standing (2026): 2026 Torneo Apertura · 3
-
 📅 Next: vs NCX (Jan 9, 2027)
-
-📊 2026 Record: 8W - 3L - 6D  (30 pts)<br>&nbsp;&nbsp;&nbsp;████████████████▏░░░░░░░░
 
 **📅 Recent Games:**
 ```
@@ -36,14 +32,10 @@ The `title:` input replaces the default heading.
 <img src="https://a.espncdn.com/i/teamlogos/soccer/500/227.png" alt="América logo" width="72" align="right" />
 
 ### 🦅 América (AME)
-2026 Torneo Apertura
+2026 Torneo Clausura
 🟢 Season in progress
 
-🏅 Standing (2026): 2026 Torneo Apertura · 3
-
 📅 Next: vs NCX (Jan 9, 2027)
-
-📊 2026 Record: 8W - 3L - 6D  (30 pts)<br>&nbsp;&nbsp;&nbsp;████████████████▏░░░░░░░░
 
 **📅 Recent Games:**
 ```
@@ -62,14 +54,10 @@ The `compact: true` input drops the logo and recent-game details.
 
 
 ### 🦅 América (AME)
-2026 Torneo Apertura
+2026 Torneo Clausura
 🟢 Season in progress
 
-🏅 Standing (2026): 2026 Torneo Apertura · 3
-
 📅 Next: vs NCX (Jan 9, 2027)
-
-📊 2026 Record: 8W - 3L - 6D  (30 pts)<br>&nbsp;&nbsp;&nbsp;████████████████▏░░░░░░░░
 
 
 
