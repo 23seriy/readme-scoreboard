@@ -14,12 +14,13 @@ Eastern Conference
 
 🏅 Standing: Eastern · 13
 
-📅 Next: @ WES (Jan 1, 2027)
+📅 Next: @ WES (Jan 3)
 
-📊 2026-2027 Record: 1W - 2L (33.3%)<br>&nbsp;&nbsp;&nbsp;████████▎░░░░░░░░░░░░░░░░
+📊 2026-2027 Record: 1W - 3L (25.0%)<br>&nbsp;&nbsp;&nbsp;██████▎░░░░░░░░░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L 116-123 @ WES (Jan 1, 2027)
 ✅ W 113-104 @ GRD (Dec 27, 2026)
 ❌ L  93-111 @ AUS (Dec 21, 2026)
 ❌ L  93-105 vs MNE (Dec 19, 2026)
@@ -39,12 +40,13 @@ Eastern Conference
 
 🏅 Standing: Eastern · 13
 
-📅 Next: @ WES (Jan 1, 2027)
+📅 Next: @ WES (Jan 3)
 
-📊 2026-2027 Record: 1W - 2L (33.3%)<br>&nbsp;&nbsp;&nbsp;████████▎░░░░░░░░░░░░░░░░
+📊 2026-2027 Record: 1W - 3L (25.0%)<br>&nbsp;&nbsp;&nbsp;██████▎░░░░░░░░░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L 116-123 @ WES (Jan 1, 2027)
 ✅ W 113-104 @ GRD (Dec 27, 2026)
 ❌ L  93-111 @ AUS (Dec 21, 2026)
 ❌ L  93-105 vs MNE (Dec 19, 2026)
@@ -63,9 +65,9 @@ Eastern Conference
 
 🏅 Standing: Eastern · 13
 
-📅 Next: @ WES (Jan 1, 2027)
+📅 Next: @ WES (Jan 3)
 
-📊 2026-2027 Record: 1W - 2L (33.3%)<br>&nbsp;&nbsp;&nbsp;████████▎░░░░░░░░░░░░░░░░
+📊 2026-2027 Record: 1W - 3L (25.0%)<br>&nbsp;&nbsp;&nbsp;██████▎░░░░░░░░░░░░░░░░░░
 
 
 

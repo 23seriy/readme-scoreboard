@@ -14,7 +14,7 @@ French Ligue 1 2026-27
 
 🏅 Standing (2026): French Ligue 1 2026-27 · 5
 
-📅 Next: vs NICE (Jan 2, 2027)
+📅 Next: vs NICE (Jan 2)
 
 📊 2026 Record: 6W - 3L - 5D  (23 pts)<br>&nbsp;&nbsp;&nbsp;███████████████▏░░░░░░░░░
 
@@ -41,7 +41,7 @@ French Ligue 1 2026-27
 
 🏅 Standing (2026): French Ligue 1 2026-27 · 5
 
-📅 Next: vs NICE (Jan 2, 2027)
+📅 Next: vs NICE (Jan 2)
 
 📊 2026 Record: 6W - 3L - 5D  (23 pts)<br>&nbsp;&nbsp;&nbsp;███████████████▏░░░░░░░░░
 
@@ -67,7 +67,7 @@ French Ligue 1 2026-27
 
 🏅 Standing (2026): French Ligue 1 2026-27 · 5
 
-📅 Next: vs NICE (Jan 2, 2027)
+📅 Next: vs NICE (Jan 2)
 
 📊 2026 Record: 6W - 3L - 5D  (23 pts)<br>&nbsp;&nbsp;&nbsp;███████████████▏░░░░░░░░░
 

@@ -14,12 +14,9 @@ Southeastern Conference
 
 🏅 Standing: Southeastern Conference · 4
 
-📊 2026 Season: 10W
+📊 2027 Season: 9W
 
-**📅 Recent Games:**
-```
-✅ W 37-27 @ CIN (Dec 18, 2026)
-```
+📅 No recent games found
 
 ## Custom title
 
@@ -35,12 +32,9 @@ Southeastern Conference
 
 🏅 Standing: Southeastern Conference · 4
 
-📊 2026 Season: 10W
+📊 2027 Season: 9W
 
-**📅 Recent Games:**
-```
-✅ W 37-27 @ CIN (Dec 18, 2026)
-```
+📅 No recent games found
 
 ## Compact mode
 
@@ -55,9 +49,9 @@ Southeastern Conference
 
 🏅 Standing: Southeastern Conference · 4
 
-📊 2026 Season: 10W
+📊 2027 Season: 9W
 
-
+📅 No recent games found
 
 ## Badge mode
 

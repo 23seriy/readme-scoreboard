@@ -14,7 +14,7 @@ AFC · AFC East
 
 🏅 Standing: AFC · 1
 
-📅 Next: @ MIA (Jan 3, 2027)
+📅 Next: @ MIA (Jan 3)
 
 📊 2026 Season: 13W - 2L (86.7%)<br>&nbsp;&nbsp;&nbsp;█████████████████████▋░░░
 
@@ -41,7 +41,7 @@ AFC · AFC East
 
 🏅 Standing: AFC · 1
 
-📅 Next: @ MIA (Jan 3, 2027)
+📅 Next: @ MIA (Jan 3)
 
 📊 2026 Season: 13W - 2L (86.7%)<br>&nbsp;&nbsp;&nbsp;█████████████████████▋░░░
 
@@ -67,7 +67,7 @@ AFC · AFC East
 
 🏅 Standing: AFC · 1
 
-📅 Next: @ MIA (Jan 3, 2027)
+📅 Next: @ MIA (Jan 3)
 
 📊 2026 Season: 13W - 2L (86.7%)<br>&nbsp;&nbsp;&nbsp;█████████████████████▋░░░
 

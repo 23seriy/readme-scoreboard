@@ -12,15 +12,17 @@ Team: **BC** · Category: Hockey · Data source: ESPN public API
 Hockey East Conference
 🟢 Season in progress
 
-📊 2026-2027 Record: 9W - 6L (60.0%)<br>&nbsp;&nbsp;&nbsp;███████████████░░░░░░░░░░
+📅 Next: @ PROV (Jan 15)
+
+📊 2027-2028 Record: 9W - 6L (60.0%)<br>&nbsp;&nbsp;&nbsp;███████████████░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
-❌ L   3-4   @ CONN (Mar 20, 2026)
-✅ W   5-0   vs ME  (Mar 13, 2026)
-❌ L   2-4   vs NE  (Mar 7, 2026)
-❌ L   1-2   @ MASS (Mar 5, 2026)
-❌ L   1-5   vs BU  (Feb 28, 2026)
+✅ W   8-2   @ UML (Dec 5, 2026)
+✅ W   5-1   vs UML (Dec 4, 2026)
+❌ L   3-4   @ HARV (Nov 29, 2026)
+✅ W   9-4   @ ND  (Nov 27, 2026)
+✅ W   4-3   @ ME  (Nov 21, 2026)
 ```
 
 ## Custom title
@@ -35,15 +37,17 @@ The `title:` input replaces the default heading.
 Hockey East Conference
 🟢 Season in progress
 
-📊 2026-2027 Record: 9W - 6L (60.0%)<br>&nbsp;&nbsp;&nbsp;███████████████░░░░░░░░░░
+📅 Next: @ PROV (Jan 15)
+
+📊 2027-2028 Record: 9W - 6L (60.0%)<br>&nbsp;&nbsp;&nbsp;███████████████░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
-❌ L   3-4   @ CONN (Mar 20, 2026)
-✅ W   5-0   vs ME  (Mar 13, 2026)
-❌ L   2-4   vs NE  (Mar 7, 2026)
-❌ L   1-2   @ MASS (Mar 5, 2026)
-❌ L   1-5   vs BU  (Feb 28, 2026)
+✅ W   8-2   @ UML (Dec 5, 2026)
+✅ W   5-1   vs UML (Dec 4, 2026)
+❌ L   3-4   @ HARV (Nov 29, 2026)
+✅ W   9-4   @ ND  (Nov 27, 2026)
+✅ W   4-3   @ ME  (Nov 21, 2026)
 ```
 
 ## Compact mode
@@ -57,7 +61,9 @@ The `compact: true` input drops the logo and recent-game details.
 Hockey East Conference
 🟢 Season in progress
 
-📊 2026-2027 Record: 9W - 6L (60.0%)<br>&nbsp;&nbsp;&nbsp;███████████████░░░░░░░░░░
+📅 Next: @ PROV (Jan 15)
+
+📊 2027-2028 Record: 9W - 6L (60.0%)<br>&nbsp;&nbsp;&nbsp;███████████████░░░░░░░░░░
 
 
 

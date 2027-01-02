@@ -14,7 +14,7 @@ First Phase
 
 🏅 Standing (2026): First Phase · 2
 
-📅 Next: @ RAN (Jan 3, 2027)
+📅 Next: @ RAN (Jan 3)
 
 📊 2026 Record: 15W - 3L - 2D  (47 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████░░░░░
 
@@ -41,7 +41,7 @@ First Phase
 
 🏅 Standing (2026): First Phase · 2
 
-📅 Next: @ RAN (Jan 3, 2027)
+📅 Next: @ RAN (Jan 3)
 
 📊 2026 Record: 15W - 3L - 2D  (47 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████░░░░░
 
@@ -67,7 +67,7 @@ First Phase
 
 🏅 Standing (2026): First Phase · 2
 
-📅 Next: @ RAN (Jan 3, 2027)
+📅 Next: @ RAN (Jan 3)
 
 📊 2026 Record: 15W - 3L - 2D  (47 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████░░░░░
 

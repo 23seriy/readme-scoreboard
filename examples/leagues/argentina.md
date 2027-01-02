@@ -10,11 +10,11 @@ Team: **CABJ** · Category: Soccer · Data source: ESPN public API
 
 ### 🔵 Boca Juniors (CABJ)
 Group A
-🟢 Season in progress
+🔴 Off-season · Next season starts February 1, 2027
 
 🏅 Standing (2026): Group A · 1
 
-📅 Next: @ EST (Jan 24, 2027)
+📅 Next: @ EST (Jan 24)
 
 📊 2026 Record: 9W - 1L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
 
@@ -37,11 +37,11 @@ The `title:` input replaces the default heading.
 
 ### 🔵 Boca Juniors (CABJ)
 Group A
-🟢 Season in progress
+🔴 Off-season · Next season starts February 1, 2027
 
 🏅 Standing (2026): Group A · 1
 
-📅 Next: @ EST (Jan 24, 2027)
+📅 Next: @ EST (Jan 24)
 
 📊 2026 Record: 9W - 1L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
 
@@ -63,11 +63,11 @@ The `compact: true` input drops the logo and recent-game details.
 
 ### 🔵 Boca Juniors (CABJ)
 Group A
-🟢 Season in progress
+🔴 Off-season · Next season starts February 1, 2027
 
 🏅 Standing (2026): Group A · 1
 
-📅 Next: @ EST (Jan 24, 2027)
+📅 Next: @ EST (Jan 24)
 
 📊 2026 Record: 9W - 1L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
 

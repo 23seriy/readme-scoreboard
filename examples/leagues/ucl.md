@@ -14,7 +14,7 @@ League Phase
 
 🏅 Standing (2026): League Phase · 1
 
-📅 Next: vs LAS (Jan 19, 2027)
+📅 Next: vs LAS (Jan 19)
 
 📊 2026 Record: 6W - 0L - 0D  (18 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████████████
 
@@ -41,7 +41,7 @@ League Phase
 
 🏅 Standing (2026): League Phase · 1
 
-📅 Next: vs LAS (Jan 19, 2027)
+📅 Next: vs LAS (Jan 19)
 
 📊 2026 Record: 6W - 0L - 0D  (18 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████████████
 
@@ -67,7 +67,7 @@ League Phase
 
 🏅 Standing (2026): League Phase · 1
 
-📅 Next: vs LAS (Jan 19, 2027)
+📅 Next: vs LAS (Jan 19)
 
 📊 2026 Record: 6W - 0L - 0D  (18 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████████████
 

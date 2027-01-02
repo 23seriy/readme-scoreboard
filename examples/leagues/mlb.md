@@ -12,17 +12,19 @@ Team: **BOS** · Category: Baseball · Data source: official league API
 American League · AL East
 🔴 Off-season · Next season starts March 25, 2027
 
-🏅 Standing: AL East · 3
+🏅 Standing: AL East · 4
 
-📊 2026 Record: 87W - 75L (53.7%)<br>&nbsp;&nbsp;&nbsp;█████████████▍░░░░░░░░░░░
+📅 Next: vs SEA (Jan 6, 2026)
+
+📊 2027 Record: 42W - 28L (60.0%)<br>&nbsp;&nbsp;&nbsp;███████████████░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
-❌ L  2-9  @ NYY (Sep 30, 2026) [Playoffs]
-❌ L  0-9  @ NYY (Sep 29, 2026) [Playoffs]
-❌ L  2-6  vs CHC (Sep 27, 2026)
-✅ W  4-3  vs CHC (Sep 25, 2026)
-✅ W  2-0  vs CHC (Sep 25, 2026)
+✅ W  2-0  @ CLE (Jan 4, 2026)
+❌ L  3-14 @ LAD (Dec 28, 2025)
+✅ W  6-0  @ SD  (Dec 21, 2025)
+❌ L  8-17 @ HOU (Dec 14, 2025)
+✅ W  4-0  vs MIL (Dec 7, 2025)
 ```
 
 ## Custom title
@@ -37,17 +39,19 @@ The `title:` input replaces the default heading.
 American League · AL East
 🔴 Off-season · Next season starts March 25, 2027
 
-🏅 Standing: AL East · 3
+🏅 Standing: AL East · 4
 
-📊 2026 Record: 87W - 75L (53.7%)<br>&nbsp;&nbsp;&nbsp;█████████████▍░░░░░░░░░░░
+📅 Next: vs SEA (Jan 6, 2026)
+
+📊 2027 Record: 42W - 28L (60.0%)<br>&nbsp;&nbsp;&nbsp;███████████████░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
-❌ L  2-9  @ NYY (Sep 30, 2026) [Playoffs]
-❌ L  0-9  @ NYY (Sep 29, 2026) [Playoffs]
-❌ L  2-6  vs CHC (Sep 27, 2026)
-✅ W  4-3  vs CHC (Sep 25, 2026)
-✅ W  2-0  vs CHC (Sep 25, 2026)
+✅ W  2-0  @ CLE (Jan 4, 2026)
+❌ L  3-14 @ LAD (Dec 28, 2025)
+✅ W  6-0  @ SD  (Dec 21, 2025)
+❌ L  8-17 @ HOU (Dec 14, 2025)
+✅ W  4-0  vs MIL (Dec 7, 2025)
 ```
 
 ## Compact mode
@@ -61,9 +65,11 @@ The `compact: true` input drops the logo and recent-game details.
 American League · AL East
 🔴 Off-season · Next season starts March 25, 2027
 
-🏅 Standing: AL East · 3
+🏅 Standing: AL East · 4
 
-📊 2026 Record: 87W - 75L (53.7%)<br>&nbsp;&nbsp;&nbsp;█████████████▍░░░░░░░░░░░
+📅 Next: vs SEA (Jan 6, 2026)
+
+📊 2027 Record: 42W - 28L (60.0%)<br>&nbsp;&nbsp;&nbsp;███████████████░░░░░░░░░░
 
 
 

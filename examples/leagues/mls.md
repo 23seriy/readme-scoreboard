@@ -14,7 +14,7 @@ Eastern Conference
 
 🏅 Standing (2026): Eastern Conference · 12
 
-📅 Next: vs TOR (Feb 20, 2027)
+📅 Next: vs TOR (Feb 20)
 
 📊 2026 Record: 9W - 19L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;████████▊░░░░░░░░░░░░░░░░
 
@@ -41,7 +41,7 @@ Eastern Conference
 
 🏅 Standing (2026): Eastern Conference · 12
 
-📅 Next: vs TOR (Feb 20, 2027)
+📅 Next: vs TOR (Feb 20)
 
 📊 2026 Record: 9W - 19L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;████████▊░░░░░░░░░░░░░░░░
 
@@ -67,7 +67,7 @@ Eastern Conference
 
 🏅 Standing (2026): Eastern Conference · 12
 
-📅 Next: vs TOR (Feb 20, 2027)
+📅 Next: vs TOR (Feb 20)
 
 📊 2026 Record: 9W - 19L - 6D  (33 pts)<br>&nbsp;&nbsp;&nbsp;████████▊░░░░░░░░░░░░░░░░
 

@@ -14,7 +14,7 @@ Team: **AEK** · Category: Soccer · Data source: ESPN public API
 
 🏅 Standing (2026): 2026-27 Greek Super League · 3
 
-📅 Next: vs ATRO (Jan 9, 2027)
+📅 Next: vs ATRO (Jan 9)
 
 📊 2026 Record: 10W - 1L - 4D  (34 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████░░░░░
 
@@ -41,7 +41,7 @@ The `title:` input replaces the default heading.
 
 🏅 Standing (2026): 2026-27 Greek Super League · 3
 
-📅 Next: vs ATRO (Jan 9, 2027)
+📅 Next: vs ATRO (Jan 9)
 
 📊 2026 Record: 10W - 1L - 4D  (34 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████░░░░░
 
@@ -67,7 +67,7 @@ The `compact: true` input drops the logo and recent-game details.
 
 🏅 Standing (2026): 2026-27 Greek Super League · 3
 
-📅 Next: vs ATRO (Jan 9, 2027)
+📅 Next: vs ATRO (Jan 9)
 
 📊 2026 Record: 10W - 1L - 4D  (34 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████░░░░░
 
