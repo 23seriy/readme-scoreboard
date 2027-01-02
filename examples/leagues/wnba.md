@@ -9,23 +9,12 @@ Team: **DAL** · Category: Basketball · Data source: ESPN public API
 <img src="https://a.espncdn.com/i/teamlogos/wnba/500/dal.png" alt="Dallas Wings logo" width="72" align="right" />
 
 ### 🪽 Dallas Wings (DAL)
-Western Conference
+ Conference
 🔴 Off-season · Next season starts May 8, 2027
 
-🏅 Standing: Western · 4
+📅 Next: @ GS (May 8)
 
-📅 Next: vs NY (Jul 16)
-
-📊 2026 Record: 27W - 17L (61.4%)<br>&nbsp;&nbsp;&nbsp;███████████████▎░░░░░░░░░
-
-**📅 Recent Games:**
-```
-❌ L  73-77  @ GS  (Oct 2, 2026) [Playoffs]
-✅ W 108-100 vs GS  (Sep 30, 2026) [Playoffs]
-❌ L  80-104 @ GS  (Sep 27, 2026) [Playoffs]
-✅ W 103-91  @ SEA (Sep 23, 2026)
-❌ L  86-87  @ PHX (Sep 21, 2026)
-```
+📅 No recent games found
 
 ## Custom title
 
@@ -36,23 +25,12 @@ The `title:` input replaces the default heading.
 <img src="https://a.espncdn.com/i/teamlogos/wnba/500/dal.png" alt="Dallas Wings logo" width="72" align="right" />
 
 ### 🪽 Dallas Wings (DAL)
-Western Conference
+ Conference
 🔴 Off-season · Next season starts May 8, 2027
 
-🏅 Standing: Western · 4
+📅 Next: @ GS (May 8)
 
-📅 Next: vs NY (Jul 16)
-
-📊 2026 Record: 27W - 17L (61.4%)<br>&nbsp;&nbsp;&nbsp;███████████████▎░░░░░░░░░
-
-**📅 Recent Games:**
-```
-❌ L  73-77  @ GS  (Oct 2, 2026) [Playoffs]
-✅ W 108-100 vs GS  (Sep 30, 2026) [Playoffs]
-❌ L  80-104 @ GS  (Sep 27, 2026) [Playoffs]
-✅ W 103-91  @ SEA (Sep 23, 2026)
-❌ L  86-87  @ PHX (Sep 21, 2026)
-```
+📅 No recent games found
 
 ## Compact mode
 
@@ -62,16 +40,12 @@ The `compact: true` input drops the logo and recent-game details.
 
 
 ### 🪽 Dallas Wings (DAL)
-Western Conference
+ Conference
 🔴 Off-season · Next season starts May 8, 2027
 
-🏅 Standing: Western · 4
+📅 Next: @ GS (May 8)
 
-📅 Next: vs NY (Jul 16)
-
-📊 2026 Record: 27W - 17L (61.4%)<br>&nbsp;&nbsp;&nbsp;███████████████▎░░░░░░░░░
-
-
+📅 No recent games found
 
 ## Badge mode
 

@@ -14,7 +14,7 @@ Team: **BFC** · Category: Soccer · Data source: ESPN public API
 
 🏅 Standing (2026): 2026-27 ISL · 1
 
-📅 Next: vs KER (Jan 3, 2027)
+📅 Next: vs KER (Jan 3)
 
 📊 2026 Record: 6W - 0L - 3D  (21 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 
@@ -41,7 +41,7 @@ The `title:` input replaces the default heading.
 
 🏅 Standing (2026): 2026-27 ISL · 1
 
-📅 Next: vs KER (Jan 3, 2027)
+📅 Next: vs KER (Jan 3)
 
 📊 2026 Record: 6W - 0L - 3D  (21 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 
@@ -67,7 +67,7 @@ The `compact: true` input drops the logo and recent-game details.
 
 🏅 Standing (2026): 2026-27 ISL · 1
 
-📅 Next: vs KER (Jan 3, 2027)
+📅 Next: vs KER (Jan 3)
 
 📊 2026 Record: 6W - 0L - 3D  (21 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 

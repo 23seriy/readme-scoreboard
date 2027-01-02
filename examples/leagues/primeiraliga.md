@@ -14,7 +14,7 @@ Team: **FCP** · Category: Soccer · Data source: ESPN public API
 
 🏅 Standing (2026): 2026-2027 Portuguese Liga · 1
 
-📅 Next: @ SCB (Jan 10, 2027)
+📅 Next: @ SCB (Jan 10)
 
 📊 2026 Record: 15W - 0L - 1D  (46 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████████▏
 
@@ -41,7 +41,7 @@ The `title:` input replaces the default heading.
 
 🏅 Standing (2026): 2026-2027 Portuguese Liga · 1
 
-📅 Next: @ SCB (Jan 10, 2027)
+📅 Next: @ SCB (Jan 10)
 
 📊 2026 Record: 15W - 0L - 1D  (46 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████████▏
 
@@ -67,7 +67,7 @@ The `compact: true` input drops the logo and recent-game details.
 
 🏅 Standing (2026): 2026-2027 Portuguese Liga · 1
 
-📅 Next: @ SCB (Jan 10, 2027)
+📅 Next: @ SCB (Jan 10)
 
 📊 2026 Record: 15W - 0L - 1D  (46 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████████▏
 

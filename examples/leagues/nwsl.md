@@ -14,7 +14,7 @@ NWSL Regular Season
 
 🏅 Standing (2026): NWSL Regular Season · 1
 
-📅 Next: @ SD (Feb 13, 2027)
+📅 Next: @ SD (Feb 13)
 
 📊 2026 Record: 18W - 5L - 7D  (61 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▉░░░░░░░
 
@@ -41,7 +41,7 @@ NWSL Regular Season
 
 🏅 Standing (2026): NWSL Regular Season · 1
 
-📅 Next: @ SD (Feb 13, 2027)
+📅 Next: @ SD (Feb 13)
 
 📊 2026 Record: 18W - 5L - 7D  (61 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▉░░░░░░░
 
@@ -67,7 +67,7 @@ NWSL Regular Season
 
 🏅 Standing (2026): NWSL Regular Season · 1
 
-📅 Next: @ SD (Feb 13, 2027)
+📅 Next: @ SD (Feb 13)
 
 📊 2026 Record: 18W - 5L - 7D  (61 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▉░░░░░░░
 

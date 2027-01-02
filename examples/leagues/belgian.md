@@ -14,7 +14,7 @@ Pro League
 
 🏅 Standing (2026): Pro League · 4
 
-📅 Next: @ LOM (Jan 16, 2027)
+📅 Next: @ LOM (Jan 16)
 
 📊 2026 Record: 10W - 3L - 3D  (33 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▉░░░░░░░
 
@@ -41,7 +41,7 @@ Pro League
 
 🏅 Standing (2026): Pro League · 4
 
-📅 Next: @ LOM (Jan 16, 2027)
+📅 Next: @ LOM (Jan 16)
 
 📊 2026 Record: 10W - 3L - 3D  (33 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▉░░░░░░░
 
@@ -67,7 +67,7 @@ Pro League
 
 🏅 Standing (2026): Pro League · 4
 
-📅 Next: @ LOM (Jan 16, 2027)
+📅 Next: @ LOM (Jan 16)
 
 📊 2026 Record: 10W - 3L - 3D  (33 pts)<br>&nbsp;&nbsp;&nbsp;█████████████████▉░░░░░░░
 

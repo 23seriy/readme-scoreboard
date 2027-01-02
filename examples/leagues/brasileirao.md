@@ -14,7 +14,7 @@ Brasileirão
 
 🏅 Standing (2026): Brasileirão · 12
 
-📅 Next: @ VAS (Jan 27, 2027)
+📅 Next: @ VAS (Jan 27)
 
 📊 2026 Record: 12W - 15L - 11D  (47 pts)<br>&nbsp;&nbsp;&nbsp;███████████▌░░░░░░░░░░░░░
 
@@ -41,7 +41,7 @@ Brasileirão
 
 🏅 Standing (2026): Brasileirão · 12
 
-📅 Next: @ VAS (Jan 27, 2027)
+📅 Next: @ VAS (Jan 27)
 
 📊 2026 Record: 12W - 15L - 11D  (47 pts)<br>&nbsp;&nbsp;&nbsp;███████████▌░░░░░░░░░░░░░
 
@@ -67,7 +67,7 @@ Brasileirão
 
 🏅 Standing (2026): Brasileirão · 12
 
-📅 Next: @ VAS (Jan 27, 2027)
+📅 Next: @ VAS (Jan 27)
 
 📊 2026 Record: 12W - 15L - 11D  (47 pts)<br>&nbsp;&nbsp;&nbsp;███████████▌░░░░░░░░░░░░░
 

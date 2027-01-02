@@ -14,7 +14,7 @@ Team: **ATM** · Category: Soccer · Data source: ESPN public API
 
 🏅 Standing (2026): 2026-27 LALIGA · 3
 
-📅 Next: @ RAY (Jan 2, 2027)
+📅 Next: @ RAY (Jan 2)
 
 📊 2026 Record: 12W - 4L - 2D  (38 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████░░░░░░░
 
@@ -41,7 +41,7 @@ The `title:` input replaces the default heading.
 
 🏅 Standing (2026): 2026-27 LALIGA · 3
 
-📅 Next: @ RAY (Jan 2, 2027)
+📅 Next: @ RAY (Jan 2)
 
 📊 2026 Record: 12W - 4L - 2D  (38 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████░░░░░░░
 
@@ -67,7 +67,7 @@ The `compact: true` input drops the logo and recent-game details.
 
 🏅 Standing (2026): 2026-27 LALIGA · 3
 
-📅 Next: @ RAY (Jan 2, 2027)
+📅 Next: @ RAY (Jan 2)
 
 📊 2026 Record: 12W - 4L - 2D  (38 pts)<br>&nbsp;&nbsp;&nbsp;██████████████████░░░░░░░
 

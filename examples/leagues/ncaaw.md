@@ -12,17 +12,19 @@ Team: **CONN** · Category: Basketball · Data source: ESPN public API
 Big East Conference Conference
 🟢 Season in progress
 
-🏅 Standing: Big East Conference · 1
+🏅 Standing: Big East Conference · 2
 
-📊 2025-2026 Record: 38W - 1L (97.4%)<br>&nbsp;&nbsp;&nbsp;████████████████████████▎
+📅 Next: @ DEP (Jan 3)
+
+📊 2026-2027 Record: 11W - 5L (68.8%)<br>&nbsp;&nbsp;&nbsp;█████████████████▏░░░░░░░
 
 **📅 Recent Games:**
 ```
-❌ L  48-62  vs SC  (Apr 3, 2026)
-✅ W  70-52  vs ND  (Mar 29, 2026)
-✅ W  63-42  vs UNC (Mar 27, 2026)
-✅ W  98-45  vs SYR (Mar 23, 2026)
-✅ W  90-52  vs UTSA (Mar 21, 2026)
+✅ W  94-44  @ XAV (Dec 31, 2026)
+✅ W  99-79  @ VILL (Dec 23, 2026)
+❌ L  73-83  @ LSU (Dec 20, 2026)
+✅ W  85-52  vs CREI (Dec 16, 2026)
+✅ W  86-78  vs TENN (Dec 12, 2026)
 ```
 
 ## Custom title
@@ -37,17 +39,19 @@ The `title:` input replaces the default heading.
 Big East Conference Conference
 🟢 Season in progress
 
-🏅 Standing: Big East Conference · 1
+🏅 Standing: Big East Conference · 2
 
-📊 2025-2026 Record: 38W - 1L (97.4%)<br>&nbsp;&nbsp;&nbsp;████████████████████████▎
+📅 Next: @ DEP (Jan 3)
+
+📊 2026-2027 Record: 11W - 5L (68.8%)<br>&nbsp;&nbsp;&nbsp;█████████████████▏░░░░░░░
 
 **📅 Recent Games:**
 ```
-❌ L  48-62  vs SC  (Apr 3, 2026)
-✅ W  70-52  vs ND  (Mar 29, 2026)
-✅ W  63-42  vs UNC (Mar 27, 2026)
-✅ W  98-45  vs SYR (Mar 23, 2026)
-✅ W  90-52  vs UTSA (Mar 21, 2026)
+✅ W  94-44  @ XAV (Dec 31, 2026)
+✅ W  99-79  @ VILL (Dec 23, 2026)
+❌ L  73-83  @ LSU (Dec 20, 2026)
+✅ W  85-52  vs CREI (Dec 16, 2026)
+✅ W  86-78  vs TENN (Dec 12, 2026)
 ```
 
 ## Compact mode
@@ -61,9 +65,11 @@ The `compact: true` input drops the logo and recent-game details.
 Big East Conference Conference
 🟢 Season in progress
 
-🏅 Standing: Big East Conference · 1
+🏅 Standing: Big East Conference · 2
 
-📊 2025-2026 Record: 38W - 1L (97.4%)<br>&nbsp;&nbsp;&nbsp;████████████████████████▎
+📅 Next: @ DEP (Jan 3)
+
+📊 2026-2027 Record: 11W - 5L (68.8%)<br>&nbsp;&nbsp;&nbsp;█████████████████▏░░░░░░░
 
 
 

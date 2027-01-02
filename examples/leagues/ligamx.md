@@ -12,7 +12,7 @@ Team: **AME** · Category: Soccer · Data source: ESPN public API
 2026 Torneo Clausura
 🟢 Season in progress
 
-📅 Next: vs NCX (Jan 9, 2027)
+📅 Next: vs NCX (Jan 9)
 
 **📅 Recent Games:**
 ```
@@ -35,7 +35,7 @@ The `title:` input replaces the default heading.
 2026 Torneo Clausura
 🟢 Season in progress
 
-📅 Next: vs NCX (Jan 9, 2027)
+📅 Next: vs NCX (Jan 9)
 
 **📅 Recent Games:**
 ```
@@ -57,7 +57,7 @@ The `compact: true` input drops the logo and recent-game details.
 2026 Torneo Clausura
 🟢 Season in progress
 
-📅 Next: vs NCX (Jan 9, 2027)
+📅 Next: vs NCX (Jan 9)
 
 
 

@@ -14,7 +14,7 @@ Team: **INT** · Category: Soccer · Data source: ESPN public API
 
 🏅 Standing (2026): 2026-2027 Italian Serie A · 2
 
-📅 Next: vs SAS (Jan 3, 2027)
+📅 Next: vs SAS (Jan 3)
 
 📊 2026 Record: 11W - 1L - 4D  (37 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▎░░░░
 
@@ -41,7 +41,7 @@ The `title:` input replaces the default heading.
 
 🏅 Standing (2026): 2026-2027 Italian Serie A · 2
 
-📅 Next: vs SAS (Jan 3, 2027)
+📅 Next: vs SAS (Jan 3)
 
 📊 2026 Record: 11W - 1L - 4D  (37 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▎░░░░
 
@@ -67,7 +67,7 @@ The `compact: true` input drops the logo and recent-game details.
 
 🏅 Standing (2026): 2026-2027 Italian Serie A · 2
 
-📅 Next: vs SAS (Jan 3, 2027)
+📅 Next: vs SAS (Jan 3)
 
 📊 2026 Record: 11W - 1L - 4D  (37 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▎░░░░
 

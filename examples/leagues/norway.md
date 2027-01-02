@@ -14,7 +14,7 @@ Team: **BODO** · Category: Soccer · Data source: ESPN public API
 
 🏅 Standing (2026): 2026 Norwegian Eliteserien · 1
 
-📅 Next: @ VAL (Mar 13, 2027)
+📅 Next: @ VAL (Mar 13)
 
 📊 2026 Record: 24W - 4L - 2D  (74 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 
@@ -41,7 +41,7 @@ The `title:` input replaces the default heading.
 
 🏅 Standing (2026): 2026 Norwegian Eliteserien · 1
 
-📅 Next: @ VAL (Mar 13, 2027)
+📅 Next: @ VAL (Mar 13)
 
 📊 2026 Record: 24W - 4L - 2D  (74 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 
@@ -67,7 +67,7 @@ The `compact: true` input drops the logo and recent-game details.
 
 🏅 Standing (2026): 2026 Norwegian Eliteserien · 1
 
-📅 Next: @ VAL (Mar 13, 2027)
+📅 Next: @ VAL (Mar 13)
 
 📊 2026 Record: 24W - 4L - 2D  (74 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▊░░░░
 

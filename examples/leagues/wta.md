@@ -11,11 +11,11 @@ Player: **SAB** · Category: Tennis · Data source: ESPN public API
 ### 🇧🇾 Aryna Sabalenka (SAB)
 WTA · World Ranking
 
-🏆 World No. 3 · 📈 Movement: — (was No. 3)
+🏆 World No. 1 · 📈 Movement: — (was No. 1)
 
 **📅 Last Match:**
 ```
-❌ L vs Elina Svitolina (Nov 13, 2026) 3-6, 6-3, 1-6
+✅ W vs Elena Rybakina (Aug 30, 2026) 6-3, 4-6, 6-2
 ```
 
 
@@ -30,11 +30,11 @@ The `title:` input replaces the default heading.
 ### 🇧🇾 Aryna Sabalenka (SAB)
 WTA · World Ranking
 
-🏆 World No. 3 · 📈 Movement: — (was No. 3)
+🏆 World No. 1 · 📈 Movement: — (was No. 1)
 
 **📅 Last Match:**
 ```
-❌ L vs Elina Svitolina (Nov 13, 2026) 3-6, 6-3, 1-6
+✅ W vs Elena Rybakina (Aug 30, 2026) 6-3, 4-6, 6-2
 ```
 
 
@@ -48,11 +48,11 @@ The `compact: true` input drops the logo and recent-game details.
 ### 🇧🇾 Aryna Sabalenka (SAB)
 WTA · World Ranking
 
-🏆 World No. 3 · 📈 Movement: — (was No. 3)
+🏆 World No. 1 · 📈 Movement: — (was No. 1)
 
 **📅 Last Match:**
 ```
-❌ L vs Elina Svitolina (Nov 13, 2026) 3-6, 6-3, 1-6
+✅ W vs Elena Rybakina (Aug 30, 2026) 6-3, 4-6, 6-2
 ```
 
 

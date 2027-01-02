@@ -12,17 +12,19 @@ Team: **ARIZ** · Category: Basketball · Data source: ESPN public API
 Big 12 Conference Conference
 🟢 Season in progress
 
-🏅 Standing: Big 12 Conference · 1
+🏅 Standing: Big 12 Conference · 5
 
-📊 2025-2026 Record: 36W - 3L (92.3%)<br>&nbsp;&nbsp;&nbsp;███████████████████████░░
+📅 Next: @ ISU (Jan 2)
+
+📊 2026-2027 Record: 12W - 2L (85.7%)<br>&nbsp;&nbsp;&nbsp;█████████████████████▍░░░
 
 **📅 Recent Games:**
 ```
-✅ W  79-74  vs HOU (Mar 14, 2026)
-✅ W  82-80  vs ISU (Mar 13, 2026)
-✅ W  81-59  vs UCF (Mar 12, 2026)
-✅ W  89-79  @ COLO (Mar 7, 2026)
-✅ W  73-57  vs ISU (Mar 2, 2026)
+✅ W  91-61  vs UIW (Dec 28, 2026)
+✅ W  91-60  vs NIU (Dec 21, 2026)
+✅ W  81-72  vs ARK (Dec 19, 2026)
+✅ W 132-101 vs TNTC (Dec 12, 2026)
+❌ L  62-64  @ SJU (Dec 5, 2026)
 ```
 
 ## Custom title
@@ -37,17 +39,19 @@ The `title:` input replaces the default heading.
 Big 12 Conference Conference
 🟢 Season in progress
 
-🏅 Standing: Big 12 Conference · 1
+🏅 Standing: Big 12 Conference · 5
 
-📊 2025-2026 Record: 36W - 3L (92.3%)<br>&nbsp;&nbsp;&nbsp;███████████████████████░░
+📅 Next: @ ISU (Jan 2)
+
+📊 2026-2027 Record: 12W - 2L (85.7%)<br>&nbsp;&nbsp;&nbsp;█████████████████████▍░░░
 
 **📅 Recent Games:**
 ```
-✅ W  79-74  vs HOU (Mar 14, 2026)
-✅ W  82-80  vs ISU (Mar 13, 2026)
-✅ W  81-59  vs UCF (Mar 12, 2026)
-✅ W  89-79  @ COLO (Mar 7, 2026)
-✅ W  73-57  vs ISU (Mar 2, 2026)
+✅ W  91-61  vs UIW (Dec 28, 2026)
+✅ W  91-60  vs NIU (Dec 21, 2026)
+✅ W  81-72  vs ARK (Dec 19, 2026)
+✅ W 132-101 vs TNTC (Dec 12, 2026)
+❌ L  62-64  @ SJU (Dec 5, 2026)
 ```
 
 ## Compact mode
@@ -61,9 +65,11 @@ The `compact: true` input drops the logo and recent-game details.
 Big 12 Conference Conference
 🟢 Season in progress
 
-🏅 Standing: Big 12 Conference · 1
+🏅 Standing: Big 12 Conference · 5
 
-📊 2025-2026 Record: 36W - 3L (92.3%)<br>&nbsp;&nbsp;&nbsp;███████████████████████░░
+📅 Next: @ ISU (Jan 2)
+
+📊 2026-2027 Record: 12W - 2L (85.7%)<br>&nbsp;&nbsp;&nbsp;█████████████████████▍░░░
 
 
 

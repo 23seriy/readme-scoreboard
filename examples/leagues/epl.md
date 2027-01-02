@@ -14,7 +14,7 @@ Team: **ARS** · Category: Soccer · Data source: ESPN public API
 
 🏅 Standing (2026): 2026-27 English Premier League · 1
 
-📅 Next: vs IPS (Jan 2, 2027)
+📅 Next: vs IPS (Jan 2)
 
 📊 2026 Record: 12W - 1L - 5D  (41 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▏░░░░
 
@@ -41,7 +41,7 @@ The `title:` input replaces the default heading.
 
 🏅 Standing (2026): 2026-27 English Premier League · 1
 
-📅 Next: vs IPS (Jan 2, 2027)
+📅 Next: vs IPS (Jan 2)
 
 📊 2026 Record: 12W - 1L - 5D  (41 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▏░░░░
 
@@ -67,7 +67,7 @@ The `compact: true` input drops the logo and recent-game details.
 
 🏅 Standing (2026): 2026-27 English Premier League · 1
 
-📅 Next: vs IPS (Jan 2, 2027)
+📅 Next: vs IPS (Jan 2)
 
 📊 2026 Record: 12W - 1L - 5D  (41 pts)<br>&nbsp;&nbsp;&nbsp;████████████████████▏░░░░
 
